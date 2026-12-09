@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_BBR" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Blackbody Radiation</title>
+  <introduction>
+
+ <image source = "bbr2.png" width ="40%"/>
+
+  <p> 
+    Every object above absolute zero emits electromagnetic radiation. A blackbody is an idealized body that absorbs 
+    all radiation incident upon it. At thermal equilibrium, it also emits radiation with a spectrum determined only 
+    by its temperature. A small hole in the wall of a closed cavity provides a close experimental approximation, 
+    because radiation entering the hole is almost entirely absorbed after many internal reflections.  
+     <ul>
+      <li>
+        <p>       
+        <term>Stefan-Boltzmann law:</term> the total power radiated per unit area is
+        <m>j^{*} = \sigma T^{4}</m>, with
+        <m>\sigma = 5.670 \times 10^{-8}\ \text{W m}^{-2}\text{K}^{-4}</m>.
+              </p>
+      </li>
+      <li>
+        <p>
+            <term>Wien's displacement law:</term> the peak of the spectrum shifts to shorter
+        wavelengths as temperature rises, according to
+        <m>\lambda_{\max}T = 2.898 \times 10^{-3}\ \text{m K}</m>.
+               </p>
+      </li>
+      <li>
+        <p>
+           <term>Shape:</term> the spectrum rises, reaches a peak, and falls off smoothly at long and
+        short wavelengths.
+        </p>
+      </li>
+    </ul>
+       </p> 
+    <p>
+    <ol>
+      <li>
+         <image source = "bbr.png" width="40%"/>
+        <p>
+          The Classical Failure (''Ultraviolet Catastrophe''): A blackbody is an idealized
+                    object that absorbs all incident electromagnetic radiation and emits thermal
+                    radiation depending only on its temperature <m>T</m>. Treating the radiation 
+                    inside a heated cavity as classical electromagnetic waves
+                    with equipartition of energy (<m>k_{B} T</m> per mode) led to the
+                    Rayleigh-Jeans law:
+                    <md>
+                        u(\nu, T)\,d\nu = \frac{8\pi \nu^{2}}{c^{3}}k_{B} T\,d\nu
+                    </md>
+                    At high frequencies (ultraviolet), this predicts energy density diverging as
+                    <m>\nu^{2}</m>,  contradicting experimental curves that peak at a
+                    temperature-dependent frequency (Wien's displacement law) and fall back toward
+                    zero at high frequency.
+        </p>
+      </li>
+      <li>
+        <p>
+          <em>Planck's Quantization &amp; The Birth of Photons:</em> In 1900, Max Planck fit the
+                    experimental spectrum across all frequencies by restricting oscillator energies
+                    to discrete multiples of <m>h\nu</m>:
+                    <md>
+                        E_{n} = n h\nu \qquad (n = 0, 1, 2, \dots)
+                    </md>
+                    This yielded Planck's law for spectral energy density:
+                    <md>
+                        u(\nu, T)\,d\nu = \frac{8\pi h \nu^{3}}{c^{3}}\,\frac{1}{e^{h\nu / (k_B T)}- 1}\,d\nu
+                    </md>
+                    <em>At low frequencies (<m>h\nu \ll k_{B} T</m>):</em> 
+                    Expanding
+                    <md>e^{h\nu/(k_B T)}- 1 \approx \frac{h\nu}{k_{B} T}</md> recovers the classical
+                    Rayleigh-Jeans law showing why classical wave physics works in the low-energy
+                    limit. At high frequencies (<m>h\nu \gg k_{B} T</m>): The exponential suppression
+                    <md>e^{-h\nu/(k_B T)}</md> cuts off high-energy modes because thermal energy
+                    <m>k_{B} T</m> is usually too small to excite a single quantum <m>h\nu</m>,
+                    resolving the ultraviolet catastrophe.
+        </p>
+      </li>
+    </ol>
+    Planck vs. Einstein: Planck originally quantized the material oscillators in the cavity
+        walls rather than the light field itself. 
+        Five years later (1905), Einstein assumed the radiation itself as quantized packets of photons and explaining the 
+        photoelectric effect. Later Bose and Einstein derive Planck's law from photon statistics
+        (Bose-Einstein statistics). Bridge to matter waves: Once electromagnetic waves
+        were shown to carry quantized energy <m>h\nu</m> and momentum <m>h/\lambda</m>,
+        de Broglie asked whether the reverse symmetry holds for matter particles,
+        leading to <md>\lambda = h/p</md> and matter waves.
+     </p>
+  </introduction>
+
+     <subsection xml:id="subsec-ws_law_derivation">
+      <title>Derivation of Wien's Law and the Stefan-Boltzmann Law from Planck's Law</title>
+      <p>
+        <ol>
+          <li>
+            <p>
+               <em>Wien's Displacement Law (Peak Wavelength &amp; Peak Frequency)</em> 
+               Expressing Planck's Law in Terms of Wavelength (<m>\lambda</m>) Using
+                              <m>\nu = \frac{c}{\lambda}</m> and
+                              <m>\left\vert{}\frac{d\nu}{d\lambda}\right\vert{}= \frac{c}{\lambda^{2}}</m>,
+                              the energy density per unit wavelength interval <m>d\lambda</m> is:
+                              <md>
+                                  u(\lambda, T)\,d\lambda = u(\nu(\lambda), T)\left\vert{}\frac{d\nu}{d\lambda}\right\vert{}d\lambda = \frac{8\pi h c}{\lambda^{5}}\,\frac{1}{e^{hc / (\lambda k_B T)}- 1}\,d\lambda
+                              </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              Finding the Wavelength at Maximum Energy Density (<m>\lambda_{\max}</m>) Define
+                            the dimensionless variable:
+                            <md>
+                                x \equiv \frac{hc}{\lambda k_{B} T}\implies \lambda = \frac{hc}{k_{B} T}\,x^{-1}
+                            </md>
+                            Substituting <m>\lambda</m> into <m>u(\lambda, T)</m> gives:
+                            <md>
+                                u(\lambda, T) = \frac{8\pi h c}{\left(\frac{hc}{k_B T}\right)^{5}}\frac{x^{5}}{e^{x} - 1}
+                            </md>
+                            To locate the maximum of <m>u(\lambda, T)</m> at fixed temperature <m>T</m>,
+                            take the derivative with respect to <m>\lambda</m> and set it to zero:
+                            <md>
+                                \frac{\partial u(\lambda, T)}{\partial \lambda}= \frac{\partial u}{\partial x}\frac{dx}{d\lambda}= 0
+                            </md>
+                            Since <m>\frac{dx}{d\lambda}= -\frac{hc}{\lambda^{2} k_{B} T}\neq 0</m> for
+                            finite <m>\lambda</m>, the condition reduces to:
+                            <md>
+                                \frac{d}{dx}\left(\frac{x^{5}}{e^{x} - 1}\right) = 0
+                            </md>
+                            Apply the quotient rule:
+                            <md>
+                                \frac{5x^{4}(e^{x} - 1) - x^{5} e^{x}}{(e^{x} - 1)^{2}}= 0
+                            </md>
+                            For <m>x \gt 0</m>, the denominator is finite and nonzero, so the numerator
+                            must vanish:
+                            <md>
+                                x^{4}\left[5(e^{x} - 1) - x e^{x}\right] = 0 \implies 5(e^{x} - 1) - x e^{x} = 0
+                            </md>
+                            Rearranging terms:
+                            <md>
+                                (5 - x)e^{x} = 5 \implies 5 - x = 5e^{-x}\implies x = 5\left(1 - e^{-x}\right)
+                            </md>
+                            Solving this transcendental equation numerically gives:
+                            <md>
+                                x_{\max}\approx 4.96511423
+                            </md>
+                            Substituting <m>x_{\max}= \frac{hc}{\lambda_{\max}k_{B} T}</m> back and solving
+                            for <m>\lambda_{\max}T</m>:
+                            <md>
+                                \lambda_{\max}T = \frac{hc}{x_{\max}k_{B}}\approx 2.8978 \times 10^{-3}\text{ m}\cdot\text{K}
+                            </md>
+                            This is Wien's displacement law in wavelength.
+            </p>
+          </li>
+          <li>
+            <p>
+              Peak in Frequency (<m>\nu_{\max}</m>) If you instead maximize <m>u(\nu, T)</m>
+                            with respect to <m>\nu</m> using <m>y \equiv \frac{h\nu}{k_{B} T}</m>, the
+                            exponent is <m>3</m> instead of <m>5</m>, leading to:
+                            <md>
+                                \frac{d}{dy}\left(\frac{y^{3}}{e^{y} - 1}\right) = 0 \implies y = 3\left(1 - e^{-y}\right) \implies y_{\max}\approx 2.82143937
+                            </md>
+                            which yields:
+                            <md>
+                                \frac{\nu_{\max}}{T}= \frac{y_{\max}k_{B}}{h}\approx 5.879 \times 10^{10}\text{ Hz}\cdot\text{K}^{-1}
+                            </md>
+                            (Note: <m>\lambda_{\max}</m> and <m>c/\nu_{\max}</m> differ because
+                            <m>u(\lambda)\,d\lambda</m> and <m>u(\nu)\,d\nu</m> represent energy densities
+                            per unit wavelength vs.
+                            unit frequency, related by the Jacobian factor <m>c/\lambda^{2}</m>.)
+            </p>
+          </li>
+          <li>
+            <p>
+              Wien's Distribution Law (High-Frequency / Short-Wavelength Limit)
+              When
+                            <m>\frac{h\nu}{k_{B} T}\gg 1</m> (high frequencies, short wavelengths, or low
+                            temperatures), the exponential term satisfies:
+                            <md>
+                                e^{h\nu / (k_B T)}\gg 1
+                            </md>
+                            Therefore, subtracting <m>1</m> in the denominator has negligible effect:
+                            <md>
+                                e^{h\nu / (k_B T)}- 1 \approx e^{h\nu / (k_B T)}
+                            </md>
+                            Substituting this into Planck's formula gives Wien's distribution law (Wien's
+                            approximation):
+                            <md>
+                                u(\nu, T)\,d\nu \approx \frac{8\pi h \nu^{3}}{c^{3}}\,e^{-h\nu / (k_B T)}\,d\nu
+                            </md>
+                            (or in terms of wavelength,
+                            <m>u(\lambda, T)\,d\lambda \approx \frac{8\pi h c}{\lambda^{5}}\,e^{-hc/(\lambda k_B T)}\,d\lambda</m>).
+            </p>
+          </li>
+        </ol>
+       
+      </p>
+      <p>
+        Energy Quanta and the Constant <m>h</m>: 
+        The constant <m>h</m> sets the scale at which quantum effects become important.
+                The energy of a quantum at visible frequency, say
+                <m>f = 5 \times 10^{14}\ \text{Hz}</m>, is
+                <md>
+                    E = hf \approx 3.3 \times 10^{-19}\ \text{J}\approx 2.07\ \text{eV}
+                </md>
+                This is comparable to the energies of chemical bonds and atomic transitions.
+                In everyday macroscopic systems, quanta are so small that the discreteness is
+                invisible, which is why classical physics works well at large scales.
+      </p>
+     </subsection>
+
+
+  
+    
+
+
+</section>

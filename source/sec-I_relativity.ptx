@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-I_relativity" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Relativity</title>
+  <introduction>
+    <p>
+        <term>Frames of Reference:</term> A frame of reference is a coordinate system (or set of coordinate systems) 
+    with respect to which positions, motion, and physical laws are formulated. Frames of reference fall into two categories:
+    <ul>
+      <li>
+        <p>
+          Inertial Frame of Reference: A coordinate system in which objects obey Newton's laws of motion remaining at rest 
+          or moving with constant velocity unless acted upon by a net external force. Inertial frames move at constant 
+          velocity relative to one another; any frame at rest or moving with constant velocity relative to an inertial 
+          frame is itself inertial. The principle of relativity requires that the laws of mechanics take the same form in all 
+          inertial frames.
+        </p>
+      </li>
+      <li>
+        <p>
+          Non-Inertial Frame of Reference: An accelerated frame of reference in which Newton's laws do not directly hold 
+          without introducing pseudo forces (such as centrifugal and Coriolis forces). Because of the frame's acceleration, 
+          an object may appear accelerated even when no real physical force causes it. Any rotating frame is an example of a 
+          non-inertial frame.
+        </p>
+      </li>
+    </ul>
+    <em>Ball Thrown in a Moving Train:</em> Consider an observer inside a train moving at constant velocity along a 
+    straight track. When the observer throws a ball straight up vertically, the ball returns directly into the observer's 
+    hand after a short time interval even though the train (and the ball's horizontal motion) has carried them forward over 
+    a substantial distance during the flight.
+     </p>
+   <image source = "observer_1.png" width="30%"/>
+   <p>
+    <em>
+      Relativity of Trajectory vs. Invariance of Physical Laws: 
+    </em> Suppose a girl standing on the ground observes that same vertical ball toss from the moving train.
+        To her, the ball follows a parabolic path rather than moving straight up and down because it possesses both a vertical 
+        velocity component and a horizontal velocity component inherited from the train's motion. 
+        Newton's laws of motion accurately describe the experiment in both frames: both
+        observers agree that the laws of physics hold, even though they disagree on the
+        shape of the trajectory.
+           </p>
+           <p>
+            This equivalence shows that no mechanical experiment can single out one inertial
+        frame over another. <term>Event:</term> In relativity and kinematics, an event is a physical
+        occurrence at a specific place and a specific instant in time such as a 
+        firecracker bursting at a particular location and moment. Within a given reference frame, an event <m>P</m> is specified 
+        by three spatial coordinates <m>(x, y, z)</m> identifying where it happens and one time coordinate <m>t</m> identifying 
+        when it happens.
+           </p>
+    
+  </introduction>
+          <subsection xml:id="subsec-gallilian_transform">
+            <title>Gallilian Transformation:</title>
+               <image source = "relgr1.jpeg" width="30%"/>
+            <p>
+              The Gallilian transformation relates coordinates in two inertial frames moving at constant velocity 
+              relative to each other. It shows how positions and times transform between frames.  
+                      <em>Coordinates of an Event in Two Inertial Frames:</em> Consider two inertial frames of reference, <m>S</m> and <m>S'</m> (with
+                            corresponding aligned coordinate axes), where <m>S</m> is at rest and <m>S'</m>
+                            moves with constant velocity <m>v</m> relative to <m>S</m>.
+                            Suppose the origins of both frames coincide at the initial instant
+                            <m>t = t' = 0</m>, and an event takes place at a point <m>P</m> after a time
+                            interval measured as <m>t</m> in frame <m>S</m> and <m>t'</m> in frame
+                            <m>S'</m>.
+                            Observers <m>O</m> and <m>O'</m> remain stationary at the origins of frames
+                            <m>S</m> and <m>S'</m>, respectively, recording the event in their own
+                            coordinates <m>(x, y, z, t)</m> in <m>S</m> and <m>(x', y', z', t')</m> in
+                            <m>S'</m>.                            
+                                </p>
+ 
+    <p>
+      In frame <m>S</m>:
+            <md number="yes">
+               <mrow xml:id="I_eq1">  x = x' + vt \quad \,    y = y' \quad \,    z = z'  \quad \,    t = t'
+               </mrow> 
+            </md>     
+                   In frame <m>S'</m>
+            <md number="yes">
+              <mrow xml:id="I_eq2">  x' = x - vt \quad \,    y' = y \quad \,    z' = z \quad \,    t' = t
+              </mrow>
+            </md>
+          
+           These equations show how coordinates change between frames. 
+           These equations are known as the <em>Galilean space-time transformation equations</em>.
+                      Under them, the time coordinates <m>t</m> and <m>t'</m> are identical regardless
+                      of the relative velocity between observers. 
+                      Classical physics assumes that all clocks tick at the same rate independent of
+                      their motion; accordingly, observers <m>O</m> and <m>O'</m> record the
+                      occurrence of event <m>P</m> at the exact same instant (<m>t = t'</m>), with no
+                      relativistic correction from the relative velocity <m>v</m> between frames
+                      <m>S</m> and <m>S'</m>.
+                      Likewise, the time interval <m>\Delta t</m> between any two successive events is
+                      the same for both observers. 
+                      However, as the relative speed <m>v</m> approaches the speed of light <m>c</m>,
+                      this assumption of universal simultaneity and identical time readings breaks
+                      down in experiments with different observers.
+    </p>
+           <p>
+            The Galilean transformation works well for low speeds, but fails at high speeds. 
+            <em>Galilean Velocity Transformations:</em> If a moving particle or point <m>P</m> is
+                        observed in both inertial frames <m>S</m> and <m>S'</m> (where <m>S'</m> moves
+                        with constant velocity <m>v</m> along the positive <m>x</m>-axis relative to
+                        <m>S</m>), its velocity components along the <m>x</m>-direction are found by
+                        differentiating the spatial transformation equations with respect to time (using
+                        <m>dt = dt'</m>):
+                        <md number="yes">
+                          <mrow xml:id="I_eq3">   u_{x} = \frac{dx}{dt}= \frac{dx'}{dt'}+ v = u_{x'}+ v
+                          </mrow>
+                        </md>
+                        <md number="yes">
+                        <mrow xml:id="I_eq4">     u_{x'}= \frac{dx'}{dt'}= \frac{dx}{dt}- v = u_{x} - v
+                        </mrow>
+                        </md>
+                        (with <m>u_{y} = u_{y'}</m> and <m>u_{z} = u_{z'}</m> for components
+                        perpendicular to the relative motion). Thus, the velocity of a moving object
+                        measured in the two frames differs by the relative velocity <m>v</m> between the
+                        frames meaning velocity is not invariant under Galilean transformations.
+                        However, because <m>v</m> is constant (<m>\frac{dv}{dt}= 0</m>), differentiating
+                        once more shows that acceleration remains invariant across inertial frames
+                        (<m>a_{x} = a_{x'}</m>).
+           </p> 
+           <p>
+            Differentiating the velocity transformation equations once more with respect to
+                        time using <m>t = t'</m> (so <m>dt = dt'</m>) and noting that the relative
+                        velocity <m>v</m> between inertial frames is constant 
+                        (<m>\frac{dv}{dt}= 0</m>) gives:
+                        <md number="yes">
+                          <mrow xml:id="I_eq5">   a_{x} = \frac{d^{2} x}{dt^{2}}= \frac{du_{x}}{dt}= \frac{d}{dt}(u_{x'}+ v) = \frac{du_{x'}}{dt'}= \frac{d^{2} x'}{dt'^{2}}= a_{x'}
+                          </mrow>
+                        </md>
+                        <md number="yes">
+                          <mrow xml:id="I_eq6">   a_{x'}= \frac{d^{2} x'}{dt'^{2}}= \frac{du_{x'}}{dt'}= \frac{d}{dt'}(u_{x} - v) = \frac{du_{x}}{dt}= \frac{d^{2} x}{dt^{2}}= a_{x}
+                          </mrow>
+                        </md>
+                        Thus, <m>a_{x} = a_{x'}</m>: observers in both inertial frames measure the same
+                        acceleration. Because mass and spatial intervals (distances) are invariant under Galilean
+                        transformations, both observers obtain the same force <m>\vec{F}= m\vec{a}</m>.
+                        Newton's second and third laws therefore take the same form in both frames,
+                        confirming that the laws of mechanics are consistent under Galilean relativity.
+           </p>                    
+            
+          </subsection>
+
+        <subsection xml:id="subsec-lorentz_transform">
+          <title>Lorentz Transformation:</title>
+          <p>
+            The Lorentz transformation relates coordinates in two inertial frames moving at constant velocity relative to each other. 
+            It accounts for time dilation and length contraction.  
+            <url href="https://sklkarn.github.io/Lab_anim/lorentz_contraction.html">Lorentz Contraction</url>
+            <term>Postulates of Special Relativity and the Spherical Wavefront:</term> According to
+                        Einstein, Galilean velocity addition conflicts with the principle of relativity
+                        when applied to light. 
+                        Einstein therefore based special relativity on two postulates:
+          </p>
+             <image source = "lortr1.jpeg" width="30%"/>
+          <p>
+            <ol>
+              <li>
+                <p>
+                  Principle of Relativity: The laws of physics take the same form in all inertial frames of reference.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Constancy of the Speed of Light: The speed of light in vacuum (<m>c</m>) is constant and independent of the 
+                  motion of the light source or the observer.
+                </p>
+              </li>
+            </ol>
+            Under Galilean velocity transformation, a light pulse traveling along
+                        the <m>x</m>-axis at speed <m>c</m> in frame <m>S</m> would appear to move at
+                        speed <m>c - v</m> in a frame <m>S'</m> moving at speed <m>v</m> along the
+                        positive <m>x</m>-axis contradicting the second postulate. Instead, consider a
+                        spherical light wavefront emitted when the origins of <m>S</m> and <m>S'</m>
+                        coincide at <m>t = t' = 0</m>. 
+                        In frame <m>S</m>, the wavefront expands as a sphere of radius <m>r = ct</m>
+                        after time <m>t</m>; in frame <m>S'</m>, it expands as a sphere of radius
+                        <m>r' = c't'</m> (with <m>c' = c</m> by the second postulate) after time
+                        <m>t'</m>.
+                        Using the general equation of a sphere centered at <m>(h, k, l)</m> with radius
+                        <m>R</m>,
+                        <md>
+                            (x - h)^{2} + (y - k)^{2} + (z - l)^{2} = r^{2}
+                        </md>
+                        with the wavefront centered at the respective origin <m>(0, 0, 0)</m> at
+                        <m>t = t' = 0</m>, the Cartesian wavefront equations are:In frame <m>S</m>:
+                        <md number="yes">
+                         <mrow xml:id="I_eq7">    x^{2} + y^{2} + z^{2} = c^{2} t^{2}
+                         </mrow>
+                        </md>
+                        In frame <m>S'</m>:
+                        <md number="yes">
+                         <mrow xml:id="I_eq8">    x'^{2} + y'^{2} + z'^{2} = c^{2} t'^{2}
+                        </mrow>
+                        </md>
+                      </p>
+          <p>
+            Since <m>y = y'</m> and <m>z = z'</m>, as given by Eqs. <xref ref="I_eq7"/> and <xref ref="I_eq8"/>, 
+            the spatial coordinates perpendicular to the direction of motion remain unchanged. 
+            Therefore, combining these relations with the invariance of the speed of light leads to 
+            <md number="yes">
+               <mrow xml:id="I_eq9">   x^{2}-c^{2}t^{2}=x'^{\,2}-c^{2}t'^{\,2}.
+               </mrow>
+            </md>
+        
+                            If the relative velocity <m>v</m> between two inertial frames is nonzero, then Eq. <xref ref="I_eq9"/>
+                             cannot be satisfied under the Galilean transformation, where <m>t=t'</m> and <m>x=x'+vt'</m>.
+                        </p>
+                                            
+                        <p>
+                            In Galilean relativity, both observers agree on the measurements of time
+                            interval  <m>\Delta t</m>, mass <m>m</m>, and acceleration <m>a</m>.
+                            However, they do not agree on the position <m>x</m> or the velocity <m>v</m> of an object.
+                            Consequently, the speed of light cannot remain the same in all inertial frames within the 
+                            framework of Galilean transformations.
+                        </p>
+                        <p>
+                          To obtain the correct transformation equations, the Galilean transformation must be modified. 
+                         Consider a light pulse emitted from the common origin <m>O</m> at the instant when the two 
+                         inertial frames <m>S</m> and <m>S'</m> coincide, that is, at  <m>t=t'=0</m>. 
+                         To ensure that both observers measure the speed of light to be <m>c</m>, we introduce a 
+                         multiplicative factor <m>\gamma</m>, known as the <alert>Lorentz factor</alert>. 
+                         The transformation equations then become 
+                         <md>x=\gamma (x' + vt')</md>, and <md>x'=\gamma (x-vt)</md>.
+                        </p>
+                        <p>
+                          Unlike the Galilean transformation, time is no longer assumed to be the same in both reference frames. 
+                          Therefore, the time coordinate <m>t</m> in frame <m>S</m> is allowed to differ from the time coordinate 
+                          <m>t'</m> in frame <m>S'</m>.  This modification ensures that a light pulse satisfies 
+                          <m>x=ct</m> and in frame <m>S</m> and <m>x'=ct'</m> in frame <m>S'</m>, thereby preserving the 
+                          constancy of the speed of light for all inertial observers. Consequently, the Galilean transformation 
+                          is replaced by the Lorentz transformation, which forms the foundation of Einstein's Special Theory of 
+                          Relativity.
+                        </p>
+                        <p>
+                          This is because the light pulse takes a time <m>t</m> to reach a given point in frame <m>S</m>, 
+                          while it takes a time <m>t'</m> to reach the same point in frame <m>S'</m>. Multiplying the 
+                          above transformation equations gives 
+                          <md>
+                          xx'=\gamma^2(x'+vt')(x-vt) =\gamma^2\left(xx'+xvt'-x'vt-v^2tt'\right)
+                          </md> 
+                          Since a light pulse satisfies <m>x=ct</m> and <m>x'=ct'</m>, we get 
+                          <md>xx'=\gamma^2(c^2tt'-v^2tt')</md>
+                          which gives 
+                          <md number="yes">
+                         <mrow xml:id="I_eq10">\therefore \, \gamma=1/\sqrt{1-v^2/c^2} 
+                           </mrow>
+                          </md>
+                          This factor <m>\gamma</m>, known as the <term>Lorentz factor</term>, ensures that the speed of light remains the same in all 
+                          inertial reference frames.
+                        </p>
+                        <p>
+                          Hence the Galilean transformation equations can now turned as
+                          <md number="yes">
+                         <mrow xml:id="I_eq11">  x=\gamma (x' + vt')
+                          </mrow>
+                          </md> and 
+                          <md number="yes">
+                         <mrow xml:id="I_eq12">  t=\gamma (t' + vx'/c^2)
+                         </mrow>
+                          </md>
+                          According to frame <m>S'</m> , this equations appear as
+                          <md number="yes">
+                         <mrow xml:id="I_eq13">  x'=\gamma (x - vt)
+                          </mrow>
+                          </md> and 
+                          <md number="yes">
+                         <mrow xml:id="I_eq14">  t'=\gamma (t - vx/c^2)
+                          </mrow>
+                          </md> 
+                          If we consider two events at some point <m>P</m> and <m>Q</m> then the coordinate differences obey
+                          <md number="yes">
+                         <mrow xml:id="I_eq15">  \Delta x=\gamma (\Delta x' + v\Delta t')
+                          </mrow>
+                          </md> and 
+                          <md number="yes">
+                         <mrow xml:id="I_eq16">  \Delta t=\gamma (\Delta t' + v\Delta x'/c^2)
+                          </mrow>
+                          </md>
+                          For the frame <m>S</m> it could be obtained by replacing <m>v</m> to <m>-v</m>.
+                        </p>
+        <p>
+          <term>Spacetime:</term> It is a space which is interconnected with time. It cannot be separable.
+        </p>
+
+        </subsection>
+
+      <subsection xml:id="subsec-time_dialation">
+        <title>Time Dialation</title>
+        <introduction>
+         
+        <p>
+          Time appears slower for moving observers. This is called time dilation. 
+          In relativity, time dialation means a moving clock slows down. Let the clock is at rest and 
+          <m>\Delta t' = \Delta \tau = \tau_o</m> time apart for any two successive clicks in a moving frame <m>S'</m> , 
+          then
+          <md number="yes">
+          <mrow xml:id="I_eq17">  \Delta t= \frac{\Delta t'+ \frac{v\times 0}{c^2}}{\sqrt{1-v^2/c^2}} =\frac{\tau_o}{\sqrt{1-v^2/c^2}}= \gamma \tau_o
+         </mrow>
+         </md> 
+         In the clock's rest frame, its position is unchanged <m>(∆x' = 0)</m>. The time measured in the frame where clock 
+         is at rest is called the "<alert>proper time</alert>", <m>\tau_o</m> . An observer in frame <m>S</m> in motion with 
+         respect to <m>S'</m> sees the ticking time of the moving clock in frame <m>S</m> has a longer interval thus the 
+         moving clock seems slower.
+        </p>
+        </introduction>
+
+        <subsubsection xml:id="subsubsec-proper_time">
+          <title>Proper Time</title>
+          <sidebyside widths="25% 50%">
+             <image source = "proper_t1.png" />
+          <image source = "proper_t2.png" />
+          </sidebyside>
+         
+          <p>
+              Proper time is the time measured in the clock's rest frame. If time is measured in different inertial frames, 
+              then the time interval between the same two successive events need not be the same for all observers. 
+              In other words, the elapsed time between two events depends on the state of motion of the observer. 
+              To illustrate this, consider a spacecraft moving with a constant velocity <m>v</m> parallel to the x-axis. 
+              In the spacecraft's rest frame <m>S'</m>, a light pulse is emitted from the floor, reflected by a mirror 
+              mounted on the ceiling, and returns to the floor. The observer inside the spacecraft measures the time interval 
+              between the emission and return of the pulse to be <m>\Delta\tau</m>, often called the proper time. 
+              In frame <m>S'</m>, the light travels vertically upward and downward along a straight path. 
+              The total distance traveled by the light is therefore <m>D=c\Delta\tau</m>, where <m>c</m> is the speed of light. 
+              Since the clock used to measure <m>\Delta\tau</m> is at rest relative to the observer in <m>S'</m>, 
+              this measurement represents the proper time interval between the two events. Now consider an observer in the 
+              stationary frame <m>S</m>. To this observer, the spacecraft is moving with velocity <m>v</m>, and the light 
+              pulse follows a diagonal path while traveling to the mirror and back. Consequently, the light travels a longer 
+              distance than it does in frame <m>S'</m>. As a result, the observer in frame <m>S</m> measures a longer time 
+              interval <m>\Delta t</m> between the emission and return of the pulse. For the observer in frame <m>S</m>, 
+              the light travels a distance <m>2s</m> while going up to the mirror and coming back to the floor surface. 
+              Here <m>s</m> is the length of the diagonal path traversed during one half of the journey. 
+              Hence, <md>s^2 = d^2 + l^2</md> 
+              or, <md> \left(\frac{c\Delta t}{2}\right)^2 =  \left(\frac{c\Delta \tau}{2}\right)^2 + (\frac{v\Delta t}{2})^2 \\
+               \left(c^2 -v^2\right) \left(\Delta t \right)^2 =c^2 \left(\Delta \tau \right)^2 \\ 
+               \Delta t = \frac{\Delta \tau}{\sqrt{1-v^2/c^2}}  = \gamma \Delta \tau = \gamma \tau_o
+              </md>
+            Time dialation is lengthening the time interval <m>\Delta t</m> between two events for an observer in an inertial 
+            frame that is moving with respect to the rest frame of the events.
+               </p>
+        </subsubsection>
+
+      <subsubsection xml:id="subsubsec-twin_paradox">
+        <title>Twin Paradox</title>
+        <p>
+          The twin paradox is a classic thought experiment in special relativity showing why two identical clocks or 
+          twins can record different elapsed times between the same two meeting events. Imagine identical twins on Earth: 
+          Twin A stays on Earth (approximately an inertial reference frame). 
+          Twin B boards a high-speed rocket, travels to a distant star at a large fraction of the speed of light <m>c</m>, 
+          turns around, and returns to Earth. When they reunite, Twin B has aged less than Twin A. 
+          The apparent paradox comes from symmetry: if motion is relative, why can't Twin B treat the rocket as 
+          stationary and argue that Twin A moved away and returned, making Twin A younger instead?
+        </p>
+        <p>
+          Why the Situation Is Not Symmetric: The symmetry is broken because their paths
+                    through spacetime are different: Non-inertial turnaround: Twin A remains in a
+                    single inertial frame from departure to reunion.
+                    Twin B must decelerate, reverse velocity, and accelerate back changing
+                    reference frames and experiencing proper acceleration. Relativity of
+                    simultaneity: During the outbound leg, Twin B's lines of simultaneity tilt one
+                    way; during the inbound leg, they tilt the other way.
+                    At turnaround, Twin B's definition of ''now'' on Earth jumps forward in time,
+                    accounting for the age difference without contradicting special
+                    relativity.Proper time is path-dependent: In relativity, a clock measures proper
+                    time (<m>\tau</m>) along its worldline (its path through spacetime).
+                    In Minkowski spacetime, the proper time along a worldline is:
+                    <md>
+                        \Delta \tau = \int \sqrt{1 - \frac{v(t)^{2}}{c^{2}}}\,dt
+                    </md>
+                    Because a straight worldline through spacetime maximizes proper time between two
+                    events (the reverse of the Euclidean ''straight line is shortest'' rule), Twin
+                    A's inertial worldline accumulates more elapsed time than Twin B's bent worldline.
+        </p>
+        <example>
+          <p>
+            Suppose Twin B travels to a star 4 light-years away at <m>v = 0.8c</m> and
+                        immediately returns at <m>0.8c</m>: Earth time (Twin A): Each leg takes
+                        <m>\frac{4\text{ ly}}{0.8c}= 5\text{ years}</m>, so Twin A ages
+                        <m>10\text{ years}</m>. Lorentz factor (<m>\gamma</m>):
+                        <md>
+                            \gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{0.6}\approx 1.667
+                        </md>
+                        Rocket time (Twin B): Ignoring the brief turnaround, Twin B experiences
+                        <m>\frac{10\text{ years}}{\gamma}= 10 \times 0.6 = \mathbf{6\text{ years}}</m>
+                        (3 years out, 3 years back).
+          </p>
+          <p>
+            Does It Require General Relativity? 
+            No. Special relativity alone resolves the twin paradox because spacetime is flat in the standard 
+            setup and acceleration can be handled using successive inertial frames or radar/Doppler signals. 
+            However, general relativity handles the same problem naturally using curved coordinates or accelerated 
+            frames and extends the idea to gravitational time dilation—for example, a clock held near a massive body 
+            also ticks slower relative to a distant clock.
+          </p>
+        </example>
+      </subsubsection>
+
+      <subsubsection xml:id="subsubsec-length_contraction">
+        <title>Length Contraction:</title>
+        <p>
+           Length contraction is the shortening of the length of an object as measured by an observer moving relative to it.
+          The proper length is measured in the object's rest frame. Moving observers see it shorter.  
+            Moving object appears smaller to the observer at rest. Suppose an observer at rest relative to a rod measured its 
+          length <m>L_0</m> and another observer measured the length of the same rod <m>L</m> from stationary frame then 
+         <m>L_0</m> is called the proper length and <m>L</m> is called a length contraction. Proper length is the real 
+         length measured by an observer at rest relative to the object and length contraction is a reduced length of an 
+         object measured by an observer moving relative to the rod's frame. This implies that the distance depends upon 
+         observer's relative speed. We know that their relative speed must be the same. For example, suppose an observer 
+         on earth measures decay time to a muon travelling at <m>0.95c</m> to be <m>7.05 \, \mu s</m> and <m>2.2 \,\mu s</m> 
+         from muon's frame, then 
+               <md>L_{0} = v\Delta t = 0.95(3 \times 10^{8})(7.05 \times 10^{-6}) \approx 2009.25\text{ m}\approx 2.01\text{ km}</md>
+               <md>L = v\tau_{0} \approx 627.4\text{ m}\approx 0.627\text{ km}</md>
+               Hence, the distance appears differently depends upon who measures it and how they are moving relative to it. 
+               From above eqns. we can write
+              <md>
+                                 v = \frac{L_{0}}{\Delta t}= \frac{L}{\tau_{0}} \\
+                                  \therefore \quad L = \frac{L_{0}}{\gamma}= L_{0}\sqrt{1 - \frac{v^{2}}{c^{2}}}
+                             </md>
+                        The length <m>L</m> of an object or distance measured in a frame where it is in
+                 motion is shorter than its proper length <m>L_{0}</m>, measured in the frame where its endpoints are stationary. 
+                  In the example above, because the creation and decay points are fixed relative to Earth, the Earth
+                  frame measures the proper distance <m>L_{0} \approx 2.01\text{ km}</m>.
+                  In the muon's frame, those two reference points (and the atmosphere between them) are moving at <m>0.95c</m>, 
+                  giving the contracted distance <m>L \approx 0.627\text{ km}</m>.
+                                      </p>
+      </subsubsection>
+
+    <subsubsection xml:id="subsubsec-special_relativity">
+      <title>Special Relativity</title>
+      <p>
+        At the end of the <m>19^{th}</m> century, physics had two well-established theories: 
+        Newtonian mechanics and Maxwell's electromagnetism that did not appear to agree. 
+        Light, known to be an electromagnetic phenomenon, did not obey the same velocity-addition rules of Newtonian 
+        mechanics as matter, as indicated by the Michelson-Morley experiment and the constancy of the speed of light. 
+        Lorentz proposed that the apparatus contracted along its direction of motion to explain the null result, while 
+        Poincare explored the notion of local time and relativity of motion. Einstein later postulated that the laws of 
+        physics and the speed of light in vacuum are the same for all inertial (uniformly moving) observers. 
+        For this to hold, space and time cannot be strictly independent; instead, measurements of space and time 
+        transform together across inertial frames leading to length contraction and time dilation forming the basis of 
+        special relativity ("special" referring to uniform, non-accelerating motion).
+      </p>
+    </subsubsection>
+      </subsection>
+
+    <subsection xml:id="subsec-relativistic_energy">
+      <title>Relativistic Energy and Momentum</title>
+      <p>
+       In special relativity, relativistic energy generalizes classical kinetic energy
+               so that the laws of conservation of energy and momentum hold across all inertial
+               frames at speeds approaching the speed of light <m>c</m>.
+               <term>Total relativistic energy:</term>
+                              <md>
+                                  E = \gamma m c^{2}, \qquad \gamma = \frac{1}{\sqrt{1 - v^{2}/c^{2}}}
+                              </md>
+                              where <m>m</m> is the invariant (rest) mass of the particle and <m>v</m> is its
+                              speed. 
+                              <term>Rest energy (<m>v = 0</m>, <m>\gamma = 1</m>)</term>:
+                              <md>
+                                  E_{0} = m c^{2}
+                              </md>
+                              Mass itself represents an intrinsic form of energy even when an object is at
+                              rest. 
+                              <term>Relativistic kinetic energy:</term>
+                              <md>
+                                  K = E - E_{0} = (\gamma - 1) m c^{2}
+                              </md>
+                              At low speeds (<m>v \ll c</m>), expanding <m>\gamma</m> gives
+                              <m>K \approx \frac{1}{2}mv^{2}</m>, recovering Newtonian kinetic
+                              energy. 
+                              <term>Energy momentum relation:</term>
+                              <md>
+                                  E^{2} = (pc)^{2} + (mc^{2})^{2}
+                              </md>
+                              For a massless particle (<m>m = 0</m>, such as a photon), this simplifies to
+                              <m>E = pc</m>.
+      </p>
+      <p>
+        Unlike classical mechanics where kinetic energy and mass are treated separately 
+        relativistic energy unites rest mass and motion into a single quantity <m>E</m>.
+                As a massive particle's speed <m>v</m> approaches <m>c</m>,
+                <m>\gamma \to \infty</m>, meaning an unbounded amount of energy would be
+                required to accelerate it to <m>c</m>.
+      </p>
+      <p>
+        Deriving the Energy-Momentum Relation: <m>E^{2} = (pc)^{2} + (mc^{2})^{2}</m> In
+                special relativity, relativistic momentum is:
+                <md>
+                    p = \gamma m v
+                </md>
+                Starting from the total energy <m>E = \gamma m c^{2}</m> and momentum magnitude
+                <m>p = \gamma m v</m>, square both and relate them using
+                <m>\gamma^{2} - \gamma^{2}\beta^{2} = 1</m> (where <m>\beta = v/c</m>):
+                <md>
+                    \begin{aligned} E^{2} - (pc)^{2} &amp;= (\gamma m c^{2})^{2} - (\gamma m v c)^{2} \\ &amp;= \gamma^{2} m^{2} c^{4} \left(1 - \frac{v^2}{c^2}\right)\end{aligned}
+                </md>
+                Since <m>\gamma^{2} = \dfrac{1}{1 - v^2/c^2}</m>, the factor
+                <m>\gamma^{2}\left(1 - \dfrac{v^2}{c^2}\right)</m> equals <m>1</m>:
+                <md>
+                    E^{2} - (pc)^{2} = (mc^{2})^{2} \implies E^{2} = (pc)^{2} + (mc^{2})^{2}
+                </md>
+                Low-speed limit (<m>p \approx mv \ll mc</m>): Expanding
+                <m>\sqrt{(pc)^{2} + (mc^{2})^{2}}= mc^{2}\sqrt{1 + \frac{p^{2}}{m^{2} c^{2}}}</m>
+                gives
+                <m>E \approx mc^{2} + \frac{p^{2}}{2m}= mc^{2} + \frac{1}{2}mv^{2}</m>. Massless
+                limit (<m>m = 0</m>): <m>E = pc</m>, which matches photons in electromagnetism.
+      </p>
+
+      <example>
+        <p>
+         Electron at <m>v = 0.8c</m>Take an electron with rest mass 
+                    <m>m = 9.11 \times 10^{-31}\text{ kg}</m> (rest energy
+                    <m>E_{0} = mc^{2} \approx 0.511\text{ MeV}</m>) moving at
+                    <m>v = 0.8c</m>:
+                    Lorentz factor:
+                    <md>
+                        \gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{\sqrt{0.36}}= \frac{1}{0.6}\approx 1.667
+                    </md>
+                    Total energy:
+                    <md>
+                        E = \gamma E_{0} \approx 1.667 \times 0.511\text{ MeV}\approx 0.852\text{ MeV}
+                    </md>
+                    Relativistic kinetic energy:
+                    <md>
+                        K = E - E_{0} \approx 0.852\text{ MeV}- 0.511\text{ MeV}= 0.341\text{ MeV}
+                    </md>
+                    (By contrast, the non-relativistic formula
+                    <m>\frac{1}{2}mv^{2} = \frac{1}{2}\beta^{2} mc^{2} = 0.5 \times 0.64 \times 0.511\text{ MeV}\approx 0.164\text{ MeV}</m>
+                    underestimates the kinetic energy by more than a factor of two at
+                    <m>0.8c</m>.) 
+                    Momentum (in natural units of <m>\text{MeV}/c</m>):
+                    <md>
+                        pc = \sqrt{E^{2} - (mc^{2})^{2}}= \gamma\beta mc^{2} \approx 1.667 \times 0.8 \times 0.511\text{ MeV}\approx 0.681\text{ MeV}
+                    </md>
+        </p>
+      </example>
+    </subsection>
+</section>

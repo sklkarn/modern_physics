@@ -1,0 +1,10 @@
+{
+    "xml.fileAssociations": [
+        {
+            "pattern": "**/source/**.ptx",
+            "systemId": "/home/sk/.vscode/extensions/oscarlevin.pretext-tools-1.6.1/assets/schema/pretext.rng"
+        }
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

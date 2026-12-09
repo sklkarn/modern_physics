@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_photo_ee" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Photoelectric Effect</title>
+
+      <introduction>
+      
+      <p>
+        In 1887, Heinrich Hertz noticed that a spark gap discharged more readily when ultraviolet light fell 
+        on its electrodes. Subsequent experiments, notably by Philipp Lenard in 1902, showed that light striking 
+        a metal surface ejects electrons. The observed features were puzzling in terms of classical wave theory:
+      </p>
+      <p>
+        <ul>
+          <li>
+            <p>
+              Threshold frequency.
+                Electrons are emitted only if the light frequency exceeds a cutoff <m>f_{0}</m>,
+                which depends on the metal.
+                Increasing the intensity of dim red light does not produce emission, while even
+                weak ultraviolet light does.
+            </p>
+          </li>
+          <li>
+            <p>
+              Kinetic energy.
+                The maximum kinetic energy of the ejected electrons depends on the light
+                frequency, not on its intensity.
+                Intensity affects only the number of electrons emitted.
+            </p>
+          </li>
+          <li>
+            <p>
+              Instantaneous emission.
+                Emission begins essentially immediately, with no measurable delay, even at very
+                low intensity.
+            </p>
+          </li>
+        </ul>
+        A classical wave of sufficient intensity should eventually deliver enough energy to any electron, 
+        regardless of frequency, and the energy should depend on intensity. None of this matches observation.
+         </p>
+   
+      </introduction>
+      
+         <subsection xml:id="subsec-einstein_explanation">
+          <title>Einstein's Explanation</title>
+          <p>
+           In 1905, Albert Einstein proposed that light consists of quanta of energy
+                       <m>hf</m>, which were later named photons. 
+                       <url href="https://sklkarn.github.io/Lab_anim/photoelectric_effect.html">Photoelectric Effect</url>
+                       A photon is absorbed entirely by a single electron.
+                       If the electron is to escape from the metal, it must overcome the binding energy
+                       <m>\phi</m>, called the work function.
+                       The energy balance gives Einstein's photoelectric equation: 
+                       <md>
+                           K_{\max}= hf - \phi
+                       </md>
+                       where <m>K_{\max}</m> is the maximum kinetic energy of an emitted electron.
+                       The most energetic electrons come from the surface, where they lose no energy in
+                       escaping.
+                       The equation explains every observation: 
+                       <ol>
+                        <li>
+                          <p>
+                            Emission occurs only when
+                       <m>hf \gt \phi</m>, so the threshold frequency is <m>f_{0} = \phi/h</m>.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                             <m>K_{\max}</m> depends on frequency, linearly, with slope <m>h</m>.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            Intensity determines the number of photons per second, and hence the number of
+                       electrons, but not the energy of each electron.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            Absorption of a single photon is nearly instantaneous, so there is no delay.
+                                                </p>
+                        </li>
+                       </ol>
+                      Einstein's work on the photoelectric effect was the basis of his Nobel Prize in
+                       Physics, awarded in 1921.
+                       He received the prize for the photoelectric law, not for relativity, which the
+                       committee considered too controversial at the time.
+          </p>
+          <p>
+            <term>Stopping Potential</term> 
+            The kinetic energy of photoelectrons can be measured by applying a retarding
+                        voltage <m>V_{s}</m> between the emitter and a collector.
+                        The current stops when
+                        <md>
+                            eV_{s} = K_{\max}= hf - \phi
+                        </md>
+                        Plotting the stopping voltage against frequency gives a straight line with slope
+                        <m>h/e</m> and intercept <m>\phi/e</m> on the frequency axis.
+                        Robert Millikan performed this measurement carefully in 1914-1916.
+                        Although he had initially hoped to disprove Einstein's interpretation, his data
+                        confirmed the equation and allowed him to determine <m>h</m> to within about
+                        half a percent.
+                        He received the Nobel Prize in 1923, partly for this work.
+          </p>
+
+          <example>
+            <p>
+              Sodium has a work function of about 2.28 eV.
+                            Its threshold wavelength is
+                            <md>
+                                \lambda_{0} = \frac{hc}{\phi}= \frac{1240\ \text{eV nm}}{2.28\ \text{eV}}\approx 544\ \text{nm}
+                            </md>
+                            Light at <m>400 \, nm</m> has photon energy <m>1240/400 = 3.10</m> eV, so the maximum
+                            kinetic energy of the ejected electrons is
+                            <md>
+                                K_{\max}= 3.10 - 2.28 = 0.82\ \text{eV}
+                            </md>
+                            Light at <m>600 \, nm</m>, which is below threshold, produces no photoelectrons regardless
+                            of its intensity.
+            </p>
+          </example>
+         </subsection>
+   
+
+  <subsection xml:id="subsec-compton_effect">
+    <title>Momentum of a Photon</title>
+   <introduction>
+    <p>
+      Maxwell's electromagnetic theory implies that light carries momentum, and the
+            momentum flux of a beam can be measured as a radiation pressure.
+            For a photon, combining <m>E = hf</m> with <m>E = pc</m> for a massless particle
+            gives
+            <md>
+                p = \frac{hf}{c}= \frac{h}{\lambda}
+            </md>
+            A <m>500 \,nm</m> photon has momentum
+            <m>p = 1.33 \times 10^{-27}\ \text{kg m s}^{-1}</m>.
+            The momentum is tiny, but it is measurable, and radiation pressure has been
+            demonstrated in laboratory experiments and used to propel spacecraft sails.
+    </p>
+
+   </introduction>
+
+
+    <subsubsection xml:id="subsubsec-compton_effect">
+      <title></title>
+      <p>
+        In 1922, Arthur Compton studied the scattering of X-rays from electrons in
+                graphite.
+                Classical Thomson scattering predicted that the scattered X-rays would have the
+                same wavelength as the incident radiation.
+                Compton observed a second, longer wavelength in the scattered beam, and the
+                shift increased with scattering angle.
+                Compton treated the photon as a particle colliding with an electron initially at
+                rest.
+                Applying conservation of energy and momentum, and using the relativistic
+                relation for the electron, gives
+                <md>
+                    \Delta\lambda = \lambda' - \lambda = \frac{h}{m_{e} c}(1 - \cos\theta) = \lambda_{C}(1 - \cos\theta)
+                </md>
+                where <m>\lambda_{C} = h/(m_{e} c) = 2.426\ \text{pm}</m> is the Compton
+                wavelength of the electron, and <m>\theta</m> is the scattering angle.
+                The shift is independent of the incident wavelength and depends only on the
+                angle.
+                At <m>\theta = 90°</m>, the shift is 2.43 pm.
+                For an X-ray of wavelength 0.0710 nm, this is a change of about <m>3\%</m>, easily measurable.
+               
+               The Compton shift cannot be explained by classical
+                wave theory, which predicts no change in wavelength.
+                It is direct evidence that light scatters from electrons as particles with
+                energy and momentum.
+                Compton shared the 1927 Nobel Prize in Physics for this discovery.
+      </p>
+      <p>
+        <term>Energy of the Scattered Photon</term>
+        Energy conservation gives the scattered photon energy as
+                <md>
+                    E' = \frac{E}{1 + \dfrac{E}{m_e c^2}(1 - \cos\theta)}
+                </md>
+                For a 100 keV photon, the scattered energy at <m>\theta = 90°</m> is about <m>
+                  72 \,  keV  </m>, and the recoil electron carries the difference.
+                This is important in radiation dosimetry and medical imaging, where Compton
+                scattering is a major source of energy deposition in tissue.
+      </p>
+    </subsubsection>
+  </subsection>
+
+<subsection xml:id="subsec-matter_waves">
+  <title>Matter Waves</title>
+    <introduction>
+     <p>
+    <term>The de Broglie Hypothesis</term> 
+    In 1923 and 1924, Louis de Broglie, in his doctoral thesis, proposed a symmetry
+        between light and matter.
+        If light, which had long been regarded as a wave, has a particle aspect given by
+        <m>E = hf</m> and <m>p = h/\lambda</m>, then particles such as electrons might
+        have a wave aspect with the same relations.
+        The de Broglie wavelength of a particle with momentum <m>p</m> is
+        <md>
+            \lambda = \frac{h}{p}
+        </md>
+        For a non-relativistic particle of mass <m>m</m> and kinetic energy <m>K</m>,
+        <m>p = \sqrt{2mK}</m>, so
+        <md>
+            \lambda = \frac{h}{\sqrt{2mK}}
+        </md>
+        De Broglie's idea was initially a conjecture, and Einstein's endorsement helped
+        bring it to wide attention.
+        It explained the Bohr quantization condition <m>mvr = n\hbar</m> as the
+        requirement that the electron's wave fit an integer number of wavelengths around
+        its orbit: <m>2\pi r = n\lambda</m>.
+        This is a reformulation of Bohr's rule, not a replacement for it, but it gave
+        the first physical picture of why the orbits are quantized.
+  </p>
+    </introduction>
+
+  <subsubsection xml:id="subsubsec-wavelengths_of_matter">
+    <title>Wavelengths of Matter</title>
+    <p>
+      Matter waves are negligible for everyday objects because their wavelengths are
+            extremely small.
+            A 0.15 kg baseball moving at 40 m/s has
+            <md>
+                \lambda = \frac{6.626 \times 10^{-34}}{0.15 \times 40}\approx 1.1 \times 10^{-34}\ \text{m}
+            </md>
+            which is far below anything that could be detected.
+            For an electron accelerated through a potential difference <m>V</m>, the kinetic
+            energy is <m>eV</m>, and
+            <md>
+                \lambda = \frac{h}{\sqrt{2m_{e} eV}}\approx \frac{1.226\ \text{nm}}{\sqrt{V}}
+            </md>
+            with <m>V</m> in volts.
+            An electron accelerated through 100 V has a wavelength of about 0.123 nm,
+            comparable to atomic spacings in crystals.
+            This is why electron waves can be diffracted by crystals.
+            For thermal neutrons at room temperature, <m>\lambda</m> is about 0.15 nm, which
+            is also comparable to crystal spacings.
+            Neutron diffraction is now a standard technique for determining the positions of
+            light atoms and magnetic structures.
+    </p>
+  </subsubsection>
+
+<subsubsection xml:id="subsubsec-electron-diffraction">
+  <title>Electron Diffraction</title>
+  <p>
+     In 1927, Clinton Davisson and Lester Germer, working at
+        Bell Laboratories, directed a beam of low-energy electrons at a nickel crystal
+        and observed an angular distribution of scattered electrons with peaks at
+        specific angles.
+        The pattern matched the Bragg diffraction condition
+        <m>n\lambda = 2d\sin\theta</m> for the de Broglie wavelength of the electrons.
+        Independently, George Paget Thomson, son of J.
+        J.
+        Thomson, observed diffraction of electrons transmitted through thin metal foils.
+        Thomson's father had discovered the electron as a particle in 1897, and the son
+        demonstrated that it also behaves as a wave.
+        The two shared the 1937 Nobel Prize in Physics.
+        The Davisson--Germer experiment confirmed de Broglie's hypothesis
+        quantitatively.
+        The observed diffraction angles matched the calculated wavelength to within
+        experimental error.
+         </p>
+         <p>
+         <term>Diffraction of Single Particles</term>
+          Diffraction of electrons, neutrons, atoms, and even large molecules has since been observed.
+        Ultracold atoms, buckminsterfullerene (<m>C_{60}</m>), and molecules with
+        several thousand atoms have all produced interference patterns in two-slit or
+        grating experiments.
+        In these experiments, one particle arrives at a time, and the pattern builds up
+        gradually.
+        This is the strongest demonstration that wave behavior is a property of
+        individual particles, not of collections of them.
+         </p>
+</subsubsection>
+</subsection>
+
+<subsection xml:id="subsec-wave-particle-duality">
+  <title>Wave-Particle Duality </title>
+  <p>
+    <term>Two-Slit Interference with Single Particles</term> Consider a beam of electrons
+        directed at a screen with two narrow slits, with a detector behind it.
+        Each electron arrives at a single point on the detector, a localized event
+        characteristic of a particle.
+        But as more electrons arrive, the pattern of hits forms an interference pattern
+        with bright and dark fringes, a characteristic of waves.
+        The quantum description resolves this by assigning a complex probability
+        amplitude <m>\psi(x)</m> to the electron at each point on the detector.
+        The probability of detection is <m>|\psi|^{2}</m>.
+        For two slits, the amplitude is the sum of the amplitudes from each slit:
+        <md>
+            \psi = \psi_{1} + \psi_{2}, \qquad P = |\psi_{1} + \psi_{2}|^{2} = |\psi_{1}|^{2} + |\psi_{2}|^{2} + 2\,\text{Re}(\psi_{1}^{*}\psi_{2})
+        </md>
+        The cross term produces the interference. Attempts to determine which slit each electron passes through destroy the interference, 
+        because the measurement changes the state of the system. This is the essence of complementarity: wave and particle 
+        descriptions are mutually exclusive in a given experiment, but both are needed to describe the full set of observations.
+  </p>
+
+  <p>
+    Wave Packets and Particle Localization
+A monochromatic plane wave extends over all space, which is inconsistent with a localized particle. A localized 
+particle is represented by a wave packet, a superposition of plane waves with a spread of wavelengths. 
+The group velocity of the packet is the velocity of the particle, and the packet's width is determined by 
+the range of wavelengths included. Narrow packets require a broad range of momenta, a relationship made 
+precise by the uncertainty principle.
+  </p>
+</subsection>
+
+<subsection xml:id="subsec-uncertainty-principle">
+  <title>Uncertainty Principle</title>
+  <p>
+   Werner Heisenberg showed in 1927 that the position and momentum of a particle
+       cannot both be specified with arbitrary precision.
+       For position <m>x</m> and momentum <m>p_{x}</m>, the standard deviations
+       <m>\Delta x</m> and <m>\Delta p_{x}</m> satisfy
+       <md>
+           \Delta x\,\Delta p_{x} \ge \frac{\hbar}{2}
+       </md>
+       with <m>\hbar = h/2\pi = 1.055 \times 10^{-34}\ \text{J s}</m>.
+       The inequality follows from the properties of Fourier transforms.
+       A localized wave packet necessarily contains a range of wavenumbers, and hence
+       of momenta.
+       The uncertainty relation is not a statement about measurement disturbance,
+       although it is often explained that way.
+       It reflects a property of the quantum state itself.
+       A particle does not have a precisely defined position and momentum at the same
+       time.
+  </p>
+  <p>
+    <em>Energy-Time Uncertainty</em> A similar relation holds for energy and time:
+        <md>
+            \Delta E\,\Delta t \ge \frac{\hbar}{2}
+        </md>
+        This relation has a different character, because time is a parameter in quantum
+        mechanics rather than an observable with a corresponding operator.
+        It is nonetheless useful.
+        A state with lifetime <m>\Delta t</m> has an energy spread
+        <m>\Delta E \sim \hbar/\Delta t</m>.
+        This explains the natural linewidth of spectral lines, discussed in Chapter 9,
+        and the finite width of resonances in nuclear and particle physics.
+  </p>
+
+  <p>
+    The uncertainty principle explains why the electron does not collapse into the
+        nucleus.
+        If the electron were localized within a radius <m>r</m>, its momentum would be
+        at least of order <m>\hbar/r</m>, giving a kinetic energy of order
+        <m>\hbar^{2}/(2mr^{2})</m>.
+        The total energy <m>E(r) \approx \hbar^{2}/(2mr^{2}) - ke^{2}/r</m> has a
+        minimum at a finite radius, which is of order the Bohr radius.
+        This argument gives the correct order of magnitude for the size of the hydrogen
+        atom and the ground-state energy, without any detailed wave equation.
+        Similarly, the zero-point motion of bound particles, such as the atoms of a
+        solid at absolute zero or the electrons in a potential well, is a direct
+        consequence of the uncertainty principle.
+        A particle confined to a box of width <m>L</m> has a minimum kinetic energy of
+        order <m>\hbar^{2}/(8mL^{2})</m>, a result that the Schrödinger equation
+        confirms in detail.
+  </p>
+  <example>
+    <p>
+      Take <m>\Delta x \approx 0.1\ \text{nm}</m> as a typical atomic dimension.
+            The minimum momentum spread is
+            <md>
+                \Delta p \approx \frac{\hbar}{2\Delta x}= \frac{1.055 \times 10^{-34}}{2 \times 10^{-10}}\approx 5 \times 10^{-25}\ \text{kg m s}^{-1}
+            </md>
+            The corresponding kinetic energy is
+            <m>(\Delta p)^{2}/2m_{e} \approx 1.5\ \text{eV}</m>, which is of the same order
+            as the binding energies of valence electrons, as expected.
+    </p>
+  </example>
+
+
+<p>
+  <b>Summary</b>
+  <ul>
+    <li>
+      <p>
+        Classical physics failed to explain blackbody radiation, leading to the
+    ultraviolet catastrophe.
+    Planck's quantum hypothesis, <m>E = nhf</m>, reproduces the measured spectrum
+    and derives both Wien's law and the Stefan-Boltzmann law.
+      </p>
+    </li>
+    <li>
+      <p>
+        The photoelectric effect shows that light energy is absorbed in discrete
+    quanta.
+    Einstein's relation <m>K_{\max}= hf - \phi</m> gives a threshold frequency and a
+    linear dependence of electron energy on frequency.
+      </p>
+    </li>
+    <li>
+      <p>
+         Photons carry momentum <m>p = h/\lambda</m>.
+    The Compton effect, with shift
+    <m>\Delta\lambda = \lambda_{C}(1 - \cos\theta)</m>, confirms their particle
+    behavior in scattering.
+      </p>
+    </li>
+    <li>
+      <p>
+        De Broglie proposed that particles have wavelength <m>\lambda = h/p</m>.
+    Davisson, Germer, and Thomson confirmed this by electron diffraction, and
+    neutron and atom diffraction have since extended the result.
+      </p>
+    </li>
+    <li>
+      <p>
+        Wave and particle descriptions are complementary.
+    The probability amplitude <m>\psi</m> provides a unified description, with
+    interference arising from the superposition of amplitudes.
+      </p>
+    </li>
+    <li>
+      <p>
+        The Heisenberg uncertainty principle, <m>\Delta x\,\Delta p \ge \hbar/2</m>
+    and <m>\Delta E\,\Delta t \ge \hbar/2</m>, expresses the limits on simultaneous
+    knowledge of conjugate quantities.  It explains the stability and size of atoms and the natural width of spectral
+    lines.
+      </p>
+    </li>
+  </ul>
+  </p>
+
+</subsection>
+
+
+</section>

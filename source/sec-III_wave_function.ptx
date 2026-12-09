@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-III_wave_function" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Wave Function</title>
+
+  <introduction>
+  
+  <p> 
+    The state of a particle in one dimension is described by a complex function
+        <m>\psi(x,t)</m>.
+        Max Born proposed in 1926 that the probability of finding the particle in an
+        interval <m>[x, x + dx]</m> at time <m>t</m> is
+        <md>
+            P(x,t)\,dx = |\psi(x,t)|^{2}\,dx
+        </md>
+        This is the Born rule.
+        The wave function itself is not a measurable quantity; it is a probability
+        amplitude, and it is the squared magnitude that corresponds to a probability.
+        Because the particle must be found somewhere, the wave function is normalized:
+        <md>
+            \int_{-\infty}^{\infty}|\psi(x,t)|^{2}\,dx = 1
+        </md>
+        The phase of <m>\psi</m> carries no direct probability information, but it
+        matters for interference, and it determines the momentum of the state, as shown
+        below.
+        In three dimensions, <m>|\psi(\mathbf{r},t)|^{2}\,d^{3}r</m> gives the
+        probability of finding the particle in a volume element <m>d^{3}r</m>.
+         </p>
+  <p>
+    For a physically acceptable wave function, the following conditions are imposed: 
+    <ul>
+      <li>
+        <p>
+          <m>\psi</m> is single-valued, so that it gives a unique probability at each
+        point.
+        </p>
+      </li>
+      <li>
+        <p>
+          <m>\psi</m> is continuous, and so is <m>\partial\psi/\partial x</m> wherever
+        the potential is finite.
+        A discontinuous derivative would require an infinite kinetic energy.  
+        </p>
+      </li>
+      <li>
+        <p>
+          <m>\psi</m> is square-integrable, so that the normalization integral exists
+        and the state has finite norm.    
+        </p>
+      </li>
+    </ul>   
+    Where the potential has a finite step, <m>\psi</m> and
+        <m>\partial\psi/\partial x</m> are continuous across the step.
+        Where the potential is infinite, as in an impenetrable wall, <m>\psi</m> itself
+        must vanish.  
+  </p>
+  </introduction>
+
+  <subsection xml:id="subsec-expectation_values_and_operators">
+    <title>Expectation Values and Operators</title>
+    <p>
+      The average position of a particle in state <m>\psi</m> is
+            <md>
+                \langle x \rangle = \int_{-\infty}^{\infty}\psi^{*}(x,t)\,x\,\psi(x,t)\,dx
+            </md>
+            Quantum mechanics associates each observable with an operator.
+            Position is represented by multiplication by <m>x</m>.
+            Momentum is represented by the differential operator
+            <md>
+                \hat{p}= -i\hbar\frac{\partial}{\partial x}
+            </md>
+            so that
+            <md>
+                \langle p \rangle = \int_{-\infty}^{\infty}\psi^{*}\left(-i\hbar\frac{\partial\psi}{\partial x}\right)dx
+            </md>
+            The spread of a measurement is measured by the standard deviation.
+            For position,
+            <md>
+                \Delta x = \sqrt{\langle x^{2}\rangle - \langle x\rangle^{2}}
+            </md>
+            and similarly for <m>\Delta p</m>.
+            To check that <m>\hat{p}</m> gives the momentum of a plane wave, take
+            <m>\psi = e^{ikx}</m>.
+            Then <m>\hat{p}\,\psi = \hbar k\,\psi</m>, so the momentum is <m>\hbar k</m>,
+            consistent with the de Broglie relation.
+    </p>
+  </subsection>
+
+<subsection xml:id="subsec-time_dependent_schrodinger_equation">
+  <title>The Time-Dependent Schrödinger Equation</title>
+  <introduction>
+   
+  <p>
+    The wave function evolves according to
+        <md>
+            i\hbar\frac{\partial\psi}{\partial t}= \hat{H}\psi, \qquad \hat{H}= -\frac{\hbar^{2}}{2m}\frac{\partial^{2}}{\partial x^{2}}+ V(x)
+        </md>
+        This equation is first order in time, which means that the state at one moment
+        determines the state at all later times.
+        It is linear in <m>\psi</m>, so any superposition of solutions is also a
+        solution.
+        This linearity underlies interference.
+        A few features follow directly.
+        If <m>\psi</m> is normalized at <m>t = 0</m>, it remains normalized, because the
+        Hamiltonian is Hermitian.
+        The expectation value of position obeys
+        <md>
+            \frac{d\langle x\rangle}{dt}= \frac{\langle p\rangle}{m}
+        </md>
+        which is Ehrenfest's theorem.
+        Averages of quantum quantities follow classical equations of motion, although
+        the individual outcomes are probabilistic.
+  </p>
+ 
+  </introduction>
+
+
+  <subsubsection xml:id="subsubsec-stationary_states">
+    <title>Stationary States</title>
+    <p>
+      Separating variables, <m>\psi(x,t) = \phi(x)\,e^{-iEt/\hbar}</m>, gives the
+            time-independent Schrödinger equation
+            <md>
+                -\frac{\hbar^{2}}{2m}\frac{d^{2}\phi}{dx^{2}}+ V(x)\phi = E\,\phi
+            </md>
+            Solutions with definite energy <m>E</m> are called stationary states, because
+            <m>|\psi|^{2}</m> does not depend on time.
+            The chapters on the hydrogen atom and the harmonic oscillator are built on this
+            equation.
+    </p>
+  </subsubsection>
+
+<subsubsection xml:id="subsubsec-free_particle">
+  <title>A Free Particle and Its Plane Waves</title>
+  <p>
+    For a free particle, <m>V = 0</m>, and the time-independent equation has the
+        solutions
+        <md>
+            \phi(x) = A\,e^{ikx}+ B\,e^{-ikx}, \qquad E = \frac{\hbar^{2}k^{2}}{2m}
+        </md>
+        The state <m>e^{ikx}</m> has momentum <m>+\hbar k</m> and the state
+        <m>e^{-ikx}</m> has momentum <m>-\hbar k</m>.
+        These are not normalizable, because <m>|e^{ikx}|^{2} = 1</m> everywhere, so
+        <m>\int|\psi|^{2}dx</m> diverges.
+        Physical particles are described by superpositions of plane waves with a range
+        of <m>k</m> values.
+  </p>
+</subsubsection>
+
+<subsubsection xml:id="subsubsec-superposition">
+  <title>Superposition of Stationary States</title>
+  <p>
+    If a particle is in a superposition <m>\psi = c_{1}\phi_{1} + c_{2}\phi_{2}</m>
+        of two stationary states with energies <m>E_{1}</m> and <m>E_{2}</m>, a
+        measurement of energy yields <m>E_{1}</m> with probability <m>|c_{1}|^{2}</m>
+        and <m>E_{2}</m> with probability <m>|c_{2}|^{2}</m>, provided <m>\phi_{1}</m>
+        and <m>\phi_{2}</m> are normalized and the coefficients satisfy
+        <m>|c_{1}|^{2} + |c_{2}|^{2} = 1</m>.
+        Immediately after measurement, the state is found to be <m>\phi_{1}</m> or
+        <m>\phi_{2}</m> according to the outcome.
+        This projection, sometimes called collapse, is an additional postulate of the
+        theory, and its physical interpretation remains a subject of debate.
+        The mathematics of the postulate is unambiguous.
+  </p>
+</subsubsection>
+</subsection>
+</section>

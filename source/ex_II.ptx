@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_II" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 2 </title>
+  
+   <exercise>
+    <statement>
+      <p>
+        <ol>
+          <li>
+            <p>
+             Using Wien's displacement law, estimate the peak wavelength of radiation 
+             from the Sun, whose surface temperature is about 5800 K. In what part of the spectrum does it lie?
+            </p>
+          </li>
+          <li>
+            <p>
+              Show that the Planck formula reduces to the Rayleigh-Jeans law when
+                            <m>hf \ll kT</m>, and find the leading correction at high temperature.
+            </p>
+          </li>
+          <li>
+            <p>
+             Light of wavelength <m>300 \,nm</m> falls on a metal with a work function of <m>4.0 \,eV</m>. 
+             Calculate the maximum kinetic energy of the emitted electrons and the stopping potential.
+            </p>
+          </li>
+          <li>
+            <p>
+              The threshold wavelength for a photoelectric surface is 620 nm. 
+              Calculate its work function in eV, and the maximum speed of electrons emitted by light of wavelength 400 nm.
+            </p>
+          </li>
+          <li>
+            <p>
+              An X-ray photon of wavelength <m>0.0500 \,nm</m> scatters through <m>180^o</m> from a free electron. 
+              Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.
+            </p>
+          </li>
+          <li>
+            <p>
+              Calculate the de Broglie wavelength of a proton with kinetic energy 1.0 MeV.
+                            Use the non-relativistic formula and check that it is valid.
+                            Compare the result with the size of a nucleus, about <m>10^{-15}</m> m.
+            </p>
+          </li>
+          <li>
+            <p>
+              A particle is confined to a region of width 0.20 nm. Use the uncertainty principle to estimate its 
+              minimum kinetic energy for (a) an electron and (b) a proton. Comment on the result in relation to atomic energies.
+            </p>
+          </li>
+          <li>
+            <p>
+              Explain why an interference pattern disappears when a detector is placed at one of the two 
+              slits to determine which path each particle takes, and state how this illustrates complementarity.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+
+ 
+  
+ 
+ </exercises>
+

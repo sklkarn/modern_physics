@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-IV_H_atom" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Hydrogen Atom</title>
+  <introduction>
+   
+  <p> 
+    The hydrogen atom is the simplest and most important atom in modern physics. 
+    It consists of a single proton in the nucleus and one electron moving around it. 
+    Because of its simple structure, hydrogen serves as the foundation for understanding atomic structure, 
+    quantum mechanics, and spectroscopy. Classical physics could not explain why the electron in a hydrogen atom 
+    does not continuously lose energy and spiral into the nucleus. This problem was resolved by quantum mechanics, 
+    which showed that electrons can exist only in certain allowed energy states, called quantized energy levels. 
+    In the quantum-mechanical model, the electron is described by a wave function rather than a definite orbit. 
+    The wave function provides the probability of finding the electron in a particular region around the nucleus. 
+    These regions are known as atomic orbitals.
+      <url href="https://sklkarn.github.io/Lab_anim/Hatom.html">Hydrogen Atom</url>
+     </p>
+
+  </introduction>
+
+  <subsection xml:id="subsec-spectral_lines">
+    <title>Spectral Lines:</title>           
+         <p>
+          When hydrogen gas is excited by an electrical discharge, it emits light only at specific wavelengths. 
+          In the visible region, these form the Balmer series: 
+          <url href="https://sklkarn.github.io/Lab_anim/spectral_series.html">Spectral Series</url>
+           </p>
+           <image source="H_lines.png" width ="30%"/>  
+              <p>
+              <md>
+    \begin{array}{c|c|c} 
+   Transition &amp; Wavelength &amp; Color \\ \hline 
+   n = 3 \to 2 \, H_\alpha &amp; 656 \, nm &amp; Red   \\
+   n = 4 \to 2 \, H_\beta &amp; 486 \, nm &amp; Blue   \\
+   n = 5 \to 2 \, H_\gamma &amp; 434 \, nm &amp; Violet \\  
+   n = 6 \to 2 \, H_\delta &amp; 410 \, nm &amp; Violet
+   \end{array}
+  </md>   
+         In 1885, Johann Balmer found that these wavelengths fit a simple formula. Johannes Rydberg generalized it in 1888:
+                    <md>
+                        \frac{1}{\lambda}= R_{H} \left( \frac{1}{n_{1}^{2}}- \frac{1}{n_{2}^{2}}\right), \qquad n_{2} \gt n_{1}
+                    </md>
+                    where <m>R_H ≈ 1.097 \times 10^7 \, m^{-1} </m> is the <em>Rydberg constant</em> for hydrogen.
+                    Other series were discovered later: the Lyman series (<m>n_1 = 1</m>, ultraviolet), the
+                    Paschen series (<m>n_1 = 3</m>, infrared), and the Brackett and Pfund series further into the infrared.
+                    The formula worked, but nobody knew why. Explaining it required a new theory of the atom.  
+                     </p>
+                    
+          </subsection>
+
+        <subsection xml:id="subsec-bohr_model">
+          <title>Bohr Model</title>
+             <introduction>
+           <p>
+              The Bohr Model Bohr's 1913 model made three assumptions:
+                                <ol>
+                                    <li>
+                                        <p>
+                                            The electron moves in circular orbits around the proton, held by
+                                            the Coulomb attraction.
+                                        </p>
+                                    </li>
+              
+                                    <li>
+                                        <p>
+                                            Only orbits with angular momentum equal to an integer multiple
+                                            of <m>\hbar = \frac{h}{2\pi}</m> are allowed: <m>mvr = n\hbar</m>. where 
+                                            <m>h</m> is Planck's constant.
+                                        </p>
+                                    </li>
+              
+                                    <li>
+                                        <p>
+                                            An electron emits or absorbs a photon only when it jumps between allowed orbits, 
+                                            with photon energy equal to the energy difference: <m>E_photon = h\nu</m>.
+                                        </p>
+                                    </li>
+                                </ol>
+                                </p>
+                                 <image source = "h-atom.jpeg" width="40%"/>
+                                  <p>
+                                Combining the Coulomb force with the quantization condition gives the orbital
+                                                                radii and energies: 
+                                                                 <md>
+                                                                    r_{n} = n^{2} a_{0}, \qquad a_{0} = \frac{4\pi\varepsilon_{0} \hbar^{2}}{m_{e} e^{2}}\approx 0.529\ \text{Å} 
+                                                                </md>                 
+                                                                <md>
+                                                                    E_{n} = -\frac{13.6\ \text{eV}}{n^{2}}
+                                                                </md>
+                          The quantity <m>a_o</m> is the Bohr radius, the most probable distance of the electron
+                                                    from the proton in the ground state.
+                                                    The negative energies indicate a bound electron.
+                                                    The energy required to remove the electron from the ground state, <m>13.6 \,eV</m>, is
+                                                    the ionization energy of hydrogen.
+                                                    When an electron drops from level <m>n_2</m> to <m>n_1</m>, the emitted photon has 
+                                                    energy
+                                                    <md>
+                                                        \Delta E = 13.6\ \text{eV}\left( \frac{1}{n_{1}^{2}}- \frac{1}{n_{2}^{2}}\right)
+                                                    </md>
+                                                    Dividing by <m>hc</m> gives exactly the Rydberg formula, with <m>R_H</m> derived from
+                                                    fundamental constants rather than fitted to data. 
+                                                    </p>
+                                                  
+     <note>
+      <p>
+           To get <m>r_{n} = n^{2} a_{0}</m> in the Bohr model for hydrogen (<m>Z = 1</m>), combine Coulomb attraction 
+           with quantized angular momentum and solve for the orbital radius <m>r</m>. 
+           <ol>
+            <li>
+              <p>
+                 <em>Balance Electrostatic and Centripetal Forces:</em> An electron of mass <m>m_{e}</m> and
+                                          charge <m>-e</m> moves at speed <m>v</m> in a circular orbit of radius <m>r</m>
+                                         around a fixed proton of charge <m>+e</m>.
+                                           Setting the inward Coulomb force equal to the centripetal force gives:
+                                                 <md>
+                                            \frac{1}{4\pi\varepsilon_{0}}\frac{e^{2}}{r^{2}}= \frac{m_{e} v^{2}}{r}
+                                                  </md>
+                              Multiply both sides by <m>r</m>:
+                                                    <md>
+                                              m_{e} v^{2} = \frac{e^{2}}{4\pi\varepsilon_{0} r}\qquad (1)
+                                      </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                 <em>Apply Angular Momentum Quantization:</em> Bohr's quantization condition sets the orbital angular momentum equal 
+                 to an integer multiple of the reduced Planck constant <m>\hbar = \frac{h}{2\pi}</m>: 
+                  <md>
+                     L = m_{e} v r = n\hbar, \qquad n = 1, 2, 3, \dots
+                       </md>
+                        Solve for <m>v</m>:
+                       <md>
+                            v = \frac{n\hbar}{m_{e} r}\qquad (2)
+                        </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <em>Solve for the Quantized Radius <m>r_{n}</m>:</em> Substitute Equation <m>(2)</m> into
+               Equation <m>(1)</m>:
+       <md>
+       m_{e} \left(\frac{n\hbar}{m_{e} r}\right)^{2} = \frac{e^{2}}{4\pi\varepsilon_{0} r}
+           </md>
+          <md>
+             \frac{n^{2} \hbar^{2}}{m_{e} r^{2}}= \frac{e^{2}}{4\pi\varepsilon_{0} r}
+          </md>
+        Multiply both sides by <m>r^{2}</m> and solve for <m>r = r_{n}</m>:
+          <md>
+          r_{n} = n^{2} \left(\frac{4\pi\varepsilon_{0} \hbar^{2}}{m_{e} e^{2}}\right)
+       </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                <em>Define the Bohr Radius <m>a_{0}</m>:</em> Group the constant terms into the Bohr radius
+                 <m>a_{0}</m>:
+             <md>
+              a_{0} = \frac{4\pi\varepsilon_{0} \hbar^{2}}{m_{e} e^{2}}\approx 5.29177 \times 10^{-11}\text{ m}\approx 0.529\text{ \AA}
+               </md>
+                  Substituting <m>a_{0}</m> back into the radius expression yields:
+                   <md>
+                    r_{n} = n^{2} a_{0}
+                   </md>
+                  For the ground state (<m>n = 1</m>),
+                   <md>r_{1} = a_{0} \approx 0.529\text{ \AA}</md>; for excited states, the radius
+                   scales as <m>n^{2}</m> (<m>4a_{0}</m>, <m>9a_{0}</m>, and so on).      
+              </p>
+            </li>
+           </ol>                                                                                                         
+      </p>
+     </note>
+
+        </introduction>
+
+            
+            <subsubsection xml:id="subsubsec-deriv_Ridburg_constant">
+              <title>Derivation of Rydberg Constant</title>
+              <p>
+                The Rydberg constant (<m>R_{\infty}</m>) relates the wavenumbers of spectral
+                                lines in hydrogen-like atoms to discrete electronic transitions between
+                                quantized energy levels.
+                                In the non-relativistic Bohr model (assuming an infinitely massive nucleus), it
+                                is given by:
+                                <md>
+                                    R_{\infty} = \frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{3} c}\approx 1.097373 \times 10^{7}\text{ m}^{-1}
+                                </md>
+              </p>
+               <image source = "spectral_lines.jpeg" width="40%"/>
+               <p>
+                <ol>
+                  <li>
+                    <p>
+                       <em>Circular Orbit Force Balance:</em> Consider a single electron of mass <m>m_{e}</m> and
+                                charge <m>-e</m> orbiting a stationary nucleus of charge <m>+Ze</m> (for
+                                hydrogen, <m>Z = 1</m>) in a circular orbit of radius <m>r</m> at speed
+                                <m>v</m>.
+                                Equating the electrostatic Coulomb attraction to the required centripetal force
+                                gives:
+                                <md>
+                                    \frac{1}{4\pi\varepsilon_{0}}\frac{Z e^{2}}{r^{2}}= \frac{m_{e} v^{2}}{r}
+                                </md>
+                                Multiplying both sides by <m>r</m> yields an expression for the electron's
+                                kinetic energy term:
+                                <md>
+                                    m_{e} v^{2} = \frac{Z e^{2}}{4\pi\varepsilon_{0} r}\qquad (1)
+                                </md>
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <em>Angular Momentum Quantization:</em> Bohr postulated that the orbital angular momentum
+                                <m>L</m> of the electron is restricted to integer multiples of the reduced
+                                Planck constant <m>\hbar = \frac{h}{2\pi}</m>:
+                                <md>
+                                    L = m_{e} v r = n \hbar = \frac{n h}{2\pi}, \qquad n = 1, 2, 3, \dots
+                                </md>
+                                Solving for velocity <m>v</m>:
+                                <md>
+                                    v = \frac{n h}{2\pi m_{e} r}\qquad (2)
+                                </md>
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                       <em>Quantized Orbital Radii:</em> Substitute Equation <m>(2)</m> into Equation <m>(1)</m>
+                                to eliminate <m>v</m>:
+                                <md>
+                                    m_{e} \left( \frac{n h}{2\pi m_{e} r}\right)^{2} = \frac{Z e^{2}}{4\pi\varepsilon_{0} r}
+                                </md>
+                                <md>
+                                    \frac{n^{2} h^{2}}{4\pi^{2} m_{e} r^{2}}= \frac{Z e^{2}}{4\pi\varepsilon_{0} r}
+                                </md>
+                                Solving for the allowed radius <m>r_{n}</m> of the <m>n</m>-th orbit gives:
+                                <md>
+                                    r_{n} = \frac{\varepsilon_{0} h^{2} n^{2}}{\pi m_{e} Z e^{2}}\qquad (3)
+                                </md>
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <em>Total Energy of the <m>n</m>-th State:</em> The total mechanical energy <m>E_{n}</m> is
+                                the sum of kinetic energy <m>K_{n}</m> and electrostatic potential energy
+                                <m>U_{n}</m>:
+                                <md>
+                                    E_{n} = K_{n} + U_{n} = \frac{1}{2}m_{e} v^{2} - \frac{Z e^{2}}{4\pi\varepsilon_{0} r_{n}}
+                                </md>
+                                Using Equation <m>(1)</m>, replace <m>\frac{1}{2}m_{e} v^{2}</m> with
+                                <m>\frac{Z e^{2}}{8\pi\varepsilon_{0} r_{n}}</m>:
+                                <md>
+                                    E_{n} = \frac{Z e^{2}}{8\pi\varepsilon_{0} r_{n}}- \frac{Z e^{2}}{4\pi\varepsilon_{0} r_{n}}= -\frac{Z e^{2}}{8\pi\varepsilon_{0} r_{n}}
+                                </md>
+                                Substitute the quantized radius <m>r_{n}</m> from Equation <m>(3)</m> into the
+                                energy expression:
+                                <md>
+                                    E_{n} = -\frac{Z e^{2}}{8\pi\varepsilon_{0}}\left( \frac{\pi m_{e} Z e^{2}}{\varepsilon_{0} h^{2} n^{2}}\right) = -\frac{m_{e} Z^{2} e^{4}}{8 \varepsilon_{0}^{2} h^{2}}\frac{1}{n^{2}}\qquad (4)
+                                </md>
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      <em>Photon Emission and the Rydberg Constant:</em> When an electron transitions from an
+                                initial higher energy level <m>n_{i}</m> to a final lower energy level
+                                <m>n_{f}</m> (<m>n_{i} &gt; n_{f}</m>), it emits a photon of energy
+                                <m>h\nu = \frac{hc}{\lambda}</m>:
+                                <md>
+                                    \frac{hc}{\lambda}= E_{n_i}- E_{n_f}
+                                </md>
+                                Substitute Equation <m>(4)</m> for both levels (setting <m>Z = 1</m> for
+                                hydrogen):
+                                <md>
+                                    \frac{hc}{\lambda}= -\frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{2}}\frac{1}{n_{i}^{2}}- \left( -\frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{2}}\frac{1}{n_{f}^{2}}\right)
+                                </md>
+                                <md>
+                                    \frac{hc}{\lambda}= \frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{2}}\left( \frac{1}{n_{f}^{2}}- \frac{1}{n_{i}^{2}}\right)
+                                </md>
+                                Dividing both sides by <m>hc</m> isolates the wavenumber
+                                <m>\tilde{\nu}= \frac{1}{\lambda}</m>:
+                                <md>
+                                    \frac{1}{\lambda}= \frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{3} c}\left( \frac{1}{n_{f}^{2}}- \frac{1}{n_{i}^{2}}\right)
+                                </md>
+                                Comparing this directly to the empirical Rydberg formula
+                                <md>\frac{1}{\lambda}= R_{\infty} \left( \frac{1}{n_{f}^{2}}- \frac{1}{n_{i}^{2}}\right)</md>
+                                identifies the Rydberg constant:
+                                <md>
+                                    R_{\infty} = \frac{m_{e} e^{4}}{8 \varepsilon_{0}^{2} h^{3} c}
+                                </md>
+                    </p>
+                  </li>
+                </ol>
+                   </p>
+                   <p>
+                    <term>Finite Nuclear Mass Correction:</term> Because a real nucleus has finite mass <m>M</m>
+                                        rather than infinite mass, both the electron and nucleus orbit their common
+                                        center of mass.
+                                        Replacing the electron rest mass <m>m_{e}</m> with the system's reduced mass
+                                        <m>\mu = \frac{m_{e} M}{m_{e} + M}</m> yields the isotope-specific Rydberg
+                                        constant <m>R_{M}</m>:
+                                        <md>
+                                            R_{M} = R_{\infty} \left( \frac{1}{1 + m_{e} / M}\right)
+                                        </md>
+                                        For standard protium hydrogen (<m>^{1}\text{H}</m>), this shifts the constant
+                                        slightly to <m>R_{H} \approx 1.096776 \times 10^{7}\text{ m}^{-1}</m>.
+                   </p>
+            </subsubsection>
+
+          <subsubsection xml:id="subsubsec-bohr_limit">
+            <title>Limitations of the Bohr Model</title>
+            <p>
+              The Bohr model works for hydrogen and hydrogen-like ions, but it fails in important ways:
+              <ul>
+                <li>
+                  <p>
+                    It treats the electron as a classical particle with a definite orbit, which conflicts with the uncertainty principle.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                     It cannot explain the fine structure of spectral lines, which splits into closely spaced components.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    It fails for atoms with more than one electron, such as helium.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    It has no explanation for why the angular momentum must be quantized in the way assumed.
+                  </p>
+                </li>
+              </ul>
+                These failures motivated the full quantum mechanical treatment.
+            </p>
+          </subsubsection>
+         
+        </subsection>
+
+      <subsection xml:id="subsec-Quantum_hydrogen_atom">
+        <title>The Quantum Mechanical Hydrogen Atom</title>
+        <p>
+          In the Schrodinger treatment, the electron is described by a wave function <m>\psi(r,\theta, \phi)</m> 
+          that depends on position. The time-independent Schrödinger equation for a particle in the Coulomb potential 
+          <md>V(r) = -e^2/(4\pi\epsilon_0 r)</md> is solved using separation of variables in spherical coordinates. 
+                    The solutions are the product of a radial function and an angular function:
+                    <md>
+                        \psi_{n\ell m_\ell}(r,\theta,\phi) = R_{n\ell}(r)\, Y_{\ell}^{m_\ell}(\theta,\phi)
+                    </md>
+                    The angular functions <m>Y_{\ell}^{m_\ell}</m> are the spherical harmonics.
+                    They determine the orbital shapes: <m>s</m> orbitals (<m>\ell = 0</m>) are spherically symmetric,
+                    <m>p</m> orbitals (<m>\ell = 1</m>) are dumbbell-shaped along the <m>x, y,</m> and <m>z</m> axes, 
+                    and <m>d</m> and <m>f</m> orbitals have increasingly complex lobed shapes.
+                    The radial functions <m>R_{n\ell}</m> contain radial nodes, spherical surfaces where the
+                    probability of finding the electron is zero.
+                    The number of radial nodes is <m>n - \ell - 1</m>, and the number of angular nodes is <m>\ell</m>.
+                    The total number of nodes is <m>n - 1</m>.
+                    The energies that emerge from the solution are exactly the Bohr energies:
+                    <md>
+                        E_{n} = -\frac{13.6\ \text{eV}}{n^{2}}
+                    </md>
+                    The quantum mechanical result agrees with Bohr's energies, but for a different
+                    reason. 
+        </p>
+        <p>
+          The quantization arises naturally from the boundary condition that the wave
+                    function must remain finite and single-valued, not from an ad hoc assumption
+                    about angular momentum.
+                    Several features distinguish the quantum treatment:
+                    <ul>
+                      <li>
+                        <p>
+                          <em>Degeneracy: </em>
+                    For a given n, all states with <m>\ell = 0 to n - 1</m> and all allowed <m>m\ell</m> have the same energy.
+                       The degeneracy is <m>2n^2</m> (including spin).
+                    The <m>2s</m> and <m>2p</m> states of hydrogen have identical energies in the simple
+                    Schrodinger model.
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <em>Ground state:</em>
+                    The 1s state has the lowest energy, <m>-13.6 \,eV</m>.
+                    Its wave function is <md>\psi_{100} \propto e^{-r/a_o}</md>.
+                    It has no radial or angular nodes.
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <em>No definite orbit:</em>
+                    The electron has a probability distribution, not a trajectory.
+                    The most probable radius for the <m>1s</m> state is <m>a_o</m>, consistent with Bohr's result,
+                    but the electron is found at a range of distances.
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          <em>Angular momentum:</em>
+                    The magnitude of orbital angular momentum is <md>\sqrt{(\ell(\ell+1))\hbar}</md>, which differs from
+                    Bohr's <m>n\hbar</m>.
+                    Bohr's quantization was an approximation that happened to give the correct
+                    energies.
+                        </p>
+                      </li>
+                    </ul>
+               </p>
+      </subsection>
+
+    <subsection xml:id="subsec-fine_struc">
+      <title>Fine Structure and Spin</title>
+      <introduction>
+      
+      <p>
+        Experiments showed that spectral lines split into closely spaced components when examined with high resolution. 
+        Dirac's relativistic quantum theory accounts for this fine structure, which arises from the interaction of 
+        the electron's spin with its orbital motion (spin-orbit coupling) and from relativistic corrections to the 
+        kinetic energy. These effects shift energies by about one part in 10⁵ relative to the simple Schrödinger result. 
+        The Lamb shift, a small splitting between <m>2s</m> and <m>2p</m> states, was discovered experimentally by Willis 
+        Lamb and Robert Retherford in 1947. 
+      </p>
+  
+      </introduction>
+
+      <subsubsection xml:id="subsubsec-selection">
+        <title>Transitions and Selection Rules</title>
+          <image source = "emision_lines.jpeg" width="40%"/>
+        <p>
+           Not every transition between hydrogen states is allowed.
+                    For electric dipole radiation, the selection rules require:
+                    <md>
+                        \Delta \ell = \pm 1, \qquad \Delta m_{\ell} = 0, \pm 1
+                    </md>
+                    Thus the <m>2p \to 1s</m> transition (<m>Lyman-\alpha, 121.6 \,nm</m>) is allowed, but 
+                    <m>2s \to 1s</m> is forbidden in the dipole approximation.
+                    The <m>2s</m> state decays predominantly through a much slower two-photon process,
+                    which is why it has a comparatively long lifetime.
+        </p>
+         <image source = "electron_transition.jpeg" width="40%"/>
+         <p>
+          A transition happens when an electron jumps between two energy levels inside an atom, either absorbing a 
+          photon to move up or emitting a photon to drop down. Selection rules are the "traffic rules" that decide 
+          which jumps are easy and bright (allowed) and which ones are blocked by symmetry or conservation laws (forbidden).
+         </p>
+         <p>
+          <term>What Is a Transition?</term>
+          Think of an atom's allowed energies like rungs on a
+                    ladder:Absorption (jumping up): An electron absorbs a photon whose energy
+                    matches the gap between a lower rung and a higher rung
+                    (<m>\Delta E = h\nu</m>).Emission (dropping down): An electron falls from a
+                    higher rung to a lower rung and releases a photon carrying away that exact
+                    energy difference.Even if the energy gap is exact, an electron cannot always
+                    make the jump with a single light particle.
+         </p>
+         <p>
+          <term>Why Selection Rules Exist</term>
+          When an atom emits or absorbs a single photon via the
+                    standard electric dipole process, the photon itself carries spin/angular
+                    momentum and flips spatial symmetry (''parity'').
+                    For the jump to happen cleanly in one step, the atom and the photon must balance
+                    their books: Spin / angular momentum must match: A single photon carries one unit
+                    of angular momentum.
+                    The electron's orbital shape/angular momentum must change in a compatible way
+                    (<m>\Delta \ell = \pm 1</m> for simple single-electron orbitals). Symmetry
+                    (parity) must flip: In a single electric-dipole jump, the electron's state must
+                    switch from symmetric (even) to antisymmetric (odd), or odd to even.
+                    If both states have the same parity, a single dipole photon cannot bridge them
+                    directly.
+         </p>
+         <p>
+          <term>Allowed vs. Forbidden in Plain Terms</term>
+          <em>Allowed transitions:</em> Fast and bright.
+                    The electron can drop in roughly nanoseconds, producing strong, sharp spectral
+                    lines (such as the <m>2p \to 1s</m> jump in hydrogen).
+                    <em>Forbidden transitions:</em> Not
+                    impossible, just heavily suppressed by the simplest rulebook.
+                    An atom stuck in a ''forbidden'' state may wait a long time (metastable state),
+                    find a slower backup route (like emitting two photons instead of one), or use a
+                    much weaker magnetic or quadrupole channel.
+                    In dense gas, collisions often knock the electron loose before it radiates; in
+                    very thin space (like nebulae), those slow lines finally get time to shine.
+         </p>
+      </subsubsection>
+    </subsection>
+
+</section>

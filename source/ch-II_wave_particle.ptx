@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-II_wave_particle" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Wave-Particle Duality</title>
+
+  <introduction>
+  <p>
+    Classical physics struggled to explain three key phenomena: the radiation spectrum of a hot body, 
+    the emission of electrons from light-illuminated metals, and sharp atomic spectral lines. 
+    Overcoming these puzzles required a major shift: energy is exchanged in discrete packets, 
+    and light already known as a wave also exhibits particle-like behavior.
+    Building on this, Louis de Broglie proposed in 1924 that matter has wave properties as well. 
+    Wave-particle duality is the central theme of this chapter.
+  </p>
+    <p> 
+            <ol>
+        <li>
+          <p>
+            <term>Photons</term> (Particle Nature of Light): In classical electromagnetism, light is a
+                        continuous wave described by Maxwell's equations.
+                        At the turn of the <m>20^{th}</m> century, experiments revealed energy exchange in
+                        discrete packets: 
+                        <ul>
+                          <li>
+                            <p>
+                              Planck's quantum hypothesis (1900): To resolve the blackbody
+                        radiation problem, Max Planck proposed that oscillators emit or absorb energy in
+                        discrete quanta proportional to frequency: 
+                        <md>
+                            E = h\nu = \hbar\omega
+                        </md>
+                        where <m>h</m> is Planck's constant, <m>\nu</m> is frequency,
+                        <m>\omega = 2\pi\nu</m> is angular frequency, and
+                        <m>\hbar = h/(2\pi)</m>.
+                            </p>
+                          </li>
+                          <li>
+                            <p>
+                              <term>
+                                Einstein's light quantum &amp; photoelectric effect (1905): </term> 
+                                Albert Einstein extended quantization to the radiation field
+                        itself identifying light as localized energy packets later named photons.
+                        In the photoelectric effect, light ejects electrons from a metal only above a
+                        threshold frequency <m>\nu_{0}</m> (corresponding to work function
+                        <m>\Phi = h\nu_{0}</m>), with maximum kinetic energy:
+                        <md>
+                            K_{\max}= h\nu - \Phi
+                        </md>
+                        Increasing light intensity at fixed <m>\nu &lt; \nu_{0}</m> ejects no electrons
+                        at all, contradicting a purely classical wave picture.
+                            </p>
+                          </li>
+                          <li>
+                            <p>
+                              <term>Compton scattering (1923):</term>
+                        X-rays scattered off electrons showed a wavelength shift that matched elastic
+                        collision between a photon and an electron, confirming that a photon carries
+                        momentum:
+                        <md>
+                            p = \frac{E}{c}= \frac{h}{\lambda}
+                        </md>
+                            </p>
+                          </li>
+                          </ul>                       
+          </p>
+        </li>
+        <li>
+          <p>
+            <term>Matter Waves (Wave Nature of Particles):</term> Building on light's dual wave-particle
+                        nature, Louis de Broglie proposed in 1924 that particles of matter also have an
+                        associated wavelength: 
+                        <ul>
+                          <li>
+                            <p>
+                               De Broglie wavelength:
+                        <md>
+                            \lambda = \frac{h}{p}
+                        </md>
+                        where <m>p</m> is the particle's momentum (for a non-relativistic particle of
+                        mass <m>m</m> and speed <m>v</m>, <m>p \approx mv</m>, so
+                        <m>\lambda \approx \frac{h}{mv}</m>).
+                            </p>
+                          </li>
+                          <li>
+                            <p>
+                              <term>Experimental confirmation:</term> Electron diffraction experiments 
+                              (such as Davisson- Germer and G. P. Thomson) produced interference/diffraction patterns 
+                              analogous to waves, directly confirming that electrons behave as waves under the right conditions. 
+                            </p>
+                          </li>
+                          <li>
+                            <p>
+                              <term>Probability waves:</term> In modern quantum mechanics, a particle's state is 
+                              represented by a wavefunction <m>\psi(\mathbf{r}, t)</m> governed by the 
+                              Schrödinger equation (or relativistic wave equations). Rather than classical ripples in a 
+                              physical medium,   <m>\vert{}\psi(\mathbf{r}, t)\vert{}^{2}</m> gives the probability 
+                              density of detecting the particle at position <m>\mathbf{r}</m> and time <m>t</m> (Born rule).
+                            </p>
+                          </li>
+                        </ul>
+                          </p>
+        </li>
+      </ol>
+      Wave-particle duality does not mean a single object is simultaneously a billiard ball and a water wave in the same 
+      measurement. Instead, which aspect appears depends on the experimental setup: interference/diffraction experiments 
+      reveal wave-like phase and superposition, while localized detection events (clicks on a detector or screen) reveal 
+      quantized particle-like transfer of energy and momentum.
+       </p>
+  </introduction>
+
+  <!-- include sections -->
+  
+   <xi:include href="sec-II_BBR.ptx" />
+   <xi:include href="sec-II_photo_ee.ptx" />
+   <xi:include href="ex_II.ptx" />
+
+</chapter>

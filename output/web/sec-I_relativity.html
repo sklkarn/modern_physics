@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Relativity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta property="og:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta property="book:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta name="twitter:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta property="og:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.5';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="changeme" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="modern_physics.html"><span class="title">Modern Physics</span> <span class="subtitle">Relativity and Quantum Mechanics</span></a></div>
+<p class="byline">Sunil Karna</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-section-name.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-I_class_review.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-II_wave_particle.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-I_class_review.html" class="internal"><span class="codenumber">1</span> <span class="title">Review of Classical Physics</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-I_class_review">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-I_class_review-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Inadequacy of Classical Physics</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-I_relativity.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Relativity</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-I_relativity">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-gallilian_transform" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gallilian Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-lorentz_transform" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Lorentz Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-I_relativity.html#subsec-time_dialation" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Time Dialation</span></a></div>
+<ul id="ptx-toc-group-subsec-time_dialation" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-proper_time" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Proper Time</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-twin_paradox" class="internal"><span class="codenumber">1.2.3.2</span> <span class="title">Twin Paradox</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-length_contraction" class="internal"><span class="codenumber">1.2.3.3</span> <span class="title">Length Contraction:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-special_relativity" class="internal"><span class="codenumber">1.2.3.4</span> <span class="title">Special Relativity</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-relativistic_energy" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Relativistic Energy and Momentum</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-II_wave_particle.html" class="internal"><span class="codenumber">2</span> <span class="title">Wave-Particle Duality</span></a></div>
+<ul id="ptx-toc-group-ch-II_wave_particle" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-II_wave_particle-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_BBR.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Blackbody Radiation</span></a></div>
+<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law and the Stefan-Boltzmann Law from Planck’s Law</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_photo_ee.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Photoelectric Effect</span></a></div>
+<ul id="ptx-toc-group-sec-II_photo_ee" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-einstein_explanation" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Einstein’s Explanation</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-compton_effect" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Momentum of a Photon</span></a></div>
+<ul id="ptx-toc-group-subsec-compton_effect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-compton_effect" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title"></span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-matter_waves" class="internal"><span class="codenumber">2.2.3</span> <span class="title">Matter Waves</span></a></div>
+<ul id="ptx-toc-group-subsec-matter_waves" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-wavelengths_of_matter" class="internal"><span class="codenumber">2.2.3.1</span> <span class="title">Wavelengths of Matter</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-electron-diffraction" class="internal"><span class="codenumber">2.2.3.2</span> <span class="title">Electron Diffraction</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-wave-particle-duality" class="internal"><span class="codenumber">2.2.4</span> <span class="title">Wave-Particle Duality</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-uncertainty-principle" class="internal"><span class="codenumber">2.2.5</span> <span class="title">Uncertainty Principle</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_II.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercise 2</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-III_quantum.html" class="internal"><span class="codenumber">3</span> <span class="title">Quantum Mechanics</span></a></div>
+<ul id="ptx-toc-group-ch-III_quantum" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-III_quantum-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III_wave_function.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Wave Function</span></a></div>
+<ul id="ptx-toc-group-sec-III_wave_function" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-expectation_values_and_operators" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Expectation Values and Operators</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-time_dependent_schrodinger_equation" class="internal"><span class="codenumber">3.1.2</span> <span class="title">The Time-Dependent Schrödinger Equation</span></a></div>
+<ul id="ptx-toc-group-subsec-time_dependent_schrodinger_equation" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsubsec-stationary_states" class="internal"><span class="codenumber">3.1.2.1</span> <span class="title">Stationary States</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsubsec-free_particle" class="internal"><span class="codenumber">3.1.2.2</span> <span class="title">A Free Particle and Its Plane Waves</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsubsec-superposition" class="internal"><span class="codenumber">3.1.2.3</span> <span class="title">Superposition of Stationary States</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-IV_atomic_structure.html" class="internal"><span class="codenumber">4</span> <span class="title">Atomic Structure</span></a></div>
+<ul id="ptx-toc-group-ch-IV_atomic_structure" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-IV_atomic_structure-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_electron_config.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Quantum Numbers</span></a></div>
+<ul id="ptx-toc-group-sec-IV_electron_config" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_electron_config.html#subsec-electron_config" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Electron Configurations</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Hydrogen Atom</span></a></div>
+<ul id="ptx-toc-group-sec-IV_H_atom" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-spectral_lines" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Spectral Lines:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-bohr_model" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Bohr Model</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr_model" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-deriv_Ridburg_constant" class="internal"><span class="codenumber">4.2.2.1</span> <span class="title">Derivation of Rydberg Constant</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-bohr_limit" class="internal"><span class="codenumber">4.2.2.2</span> <span class="title">Limitations of the Bohr Model</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-Quantum_hydrogen_atom" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The Quantum Mechanical Hydrogen Atom</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-fine_struc" class="internal"><span class="codenumber">4.2.4</span> <span class="title">Fine Structure and Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-fine_struc" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-selection" class="internal"><span class="codenumber">4.2.4.1</span> <span class="title">Transitions and Selection Rules</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Section Title</span></a></div>
+<ul id="ptx-toc-group-sec-IV_OMM" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-bohr-magneton" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Bohr Magneton</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr-magneton" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-g-factor" class="internal"><span class="codenumber">4.3.1.1</span> <span class="title">The Orbital g-Factor</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-omha" class="internal"><span class="codenumber">4.3.1.2</span> <span class="title">Orbital Magnetic Moment of the Hydrogen Atom</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-zeeman_effect" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Zeeman Effect</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-aze" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Anomalous Zeeman Effect</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_spin.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Electron Spin</span></a></div>
+<ul id="ptx-toc-group-sec-IV_spin" class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_spin.html#subsec-discovery_spin" class="internal"><span class="codenumber">4.4.1</span> <span class="title">The Discovery of Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-discovery_spin" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-sam" class="internal"><span class="codenumber">4.4.1.1</span> <span class="title">Spin Angular Momentum and Its Magnetic Moment</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-smf" class="internal"><span class="codenumber">4.4.1.2</span> <span class="title">Spin in a Magnetic Field</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-soi" class="internal"><span class="codenumber">4.4.1.3</span> <span class="title">spin-orbit interaction</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-fsH" class="internal"><span class="codenumber">4.4.1.4</span> <span class="title">The Fine Structure of Hydrogen</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_IV.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Exercise 4</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Chapter Title</span></a></div></li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-I_relativity">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relativity</span>
+</h1>
+<section class="introduction" id="sec-I_relativity-2">
+<div class="para logical" id="sec-I_relativity-2-1">
+<div class="para">
+<dfn class="terminology">Frames of Reference:</dfn> A frame of reference is a coordinate system (or set of coordinate systems) with respect to which positions, motion, and physical laws are formulated. Frames of reference fall into two categories:</div>
+<ul class="disc" id="sec-I_relativity-2-1-2">
+<li id="sec-I_relativity-2-1-2-1">
+<div class="para" id="sec-I_relativity-2-1-2-1-1">Inertial Frame of Reference: A coordinate system in which objects obey Newton’s laws of motion remaining at rest or moving with constant velocity unless acted upon by a net external force. Inertial frames move at constant velocity relative to one another; any frame at rest or moving with constant velocity relative to an inertial frame is itself inertial. The principle of relativity requires that the laws of mechanics take the same form in all inertial frames.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I_relativity-2-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I_relativity-2-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-I_relativity-2-1-2-2">
+<div class="para" id="sec-I_relativity-2-1-2-2-1">Non-Inertial Frame of Reference: An accelerated frame of reference in which Newton’s laws do not directly hold without introducing pseudo forces (such as centrifugal and Coriolis forces). Because of the frame’s acceleration, an object may appear accelerated even when no real physical force causes it. Any rotating frame is an example of a non-inertial frame.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I_relativity-2-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I_relativity-2-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">
+<em class="emphasis">Ball Thrown in a Moving Train:</em> Consider an observer inside a train moving at constant velocity along a straight track. When the observer throws a ball straight up vertically, the ball returns directly into the observer’s hand after a short time interval even though the train (and the ball’s horizontal motion) has carried them forward over a substantial distance during the flight.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I_relativity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/observer_1.png" class="contained"></div>
+<div class="para" id="sec-I_relativity-2-3">
+<em class="emphasis">Relativity of Trajectory vs. Invariance of Physical Laws:</em> Suppose a girl standing on the ground observes that same vertical ball toss from the moving train. To her, the ball follows a parabolic path rather than moving straight up and down because it possesses both a vertical velocity component and a horizontal velocity component inherited from the train’s motion. Newton’s laws of motion accurately describe the experiment in both frames: both observers agree that the laws of physics hold, even though they disagree on the shape of the trajectory.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I_relativity-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-I_relativity-2-4">This equivalence shows that no mechanical experiment can single out one inertial frame over another. <dfn class="terminology">Event:</dfn> In relativity and kinematics, an event is a physical occurrence at a specific place and a specific instant in time such as a firecracker bursting at a particular location and moment. Within a given reference frame, an event <span class="process-math">\(P\)</span> is specified by three spatial coordinates <span class="process-math">\((x, y, z)\)</span> identifying where it happens and one time coordinate <span class="process-math">\(t\)</span> identifying when it happens.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I_relativity-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-gallilian_transform">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Gallilian Transformation:</span>
+</h2>
+<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/relgr1.jpeg" class="contained"></div>
+<div class="para" id="subsec-gallilian_transform-3">The Gallilian transformation relates coordinates in two inertial frames moving at constant velocity relative to each other. It shows how positions and times transform between frames. <em class="emphasis">Coordinates of an Event in Two Inertial Frames:</em> Consider two inertial frames of reference, <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\)</span> (with corresponding aligned coordinate axes), where <span class="process-math">\(S\)</span> is at rest and <span class="process-math">\(S'\)</span> moves with constant velocity <span class="process-math">\(v\)</span> relative to <span class="process-math">\(S\text{.}\)</span> Suppose the origins of both frames coincide at the initial instant <span class="process-math">\(t = t' = 0\text{,}\)</span> and an event takes place at a point <span class="process-math">\(P\)</span> after a time interval measured as <span class="process-math">\(t\)</span> in frame <span class="process-math">\(S\)</span> and <span class="process-math">\(t'\)</span> in frame <span class="process-math">\(S'\text{.}\)</span> Observers <span class="process-math">\(O\)</span> and <span class="process-math">\(O'\)</span> remain stationary at the origins of frames <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\text{,}\)</span> respectively, recording the event in their own coordinates <span class="process-math">\((x, y, z, t)\)</span> in <span class="process-math">\(S\)</span> and <span class="process-math">\((x', y', z', t')\)</span> in <span class="process-math">\(S'\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-gallilian_transform-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-gallilian_transform-4">
+<div class="para">In frame <span class="process-math">\(S\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-4-2">
+\begin{gather}
+x = x' + vt \quad \,    y = y' \quad \,    z = z'  \quad \,    t = t'\tag{1.2.1}
+\end{gather}
+</div>
+<div class="para">In frame <span class="process-math">\(S'\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-4-4">
+\begin{gather}
+x' = x - vt \quad \,    y' = y \quad \,    z' = z \quad \,    t' = t\tag{1.2.2}
+\end{gather}
+</div>
+<div class="para">These equations show how coordinates change between frames. These equations are known as the <em class="emphasis">Galilean space-time transformation equations</em>. Under them, the time coordinates <span class="process-math">\(t\)</span> and <span class="process-math">\(t'\)</span> are identical regardless of the relative velocity between observers. Classical physics assumes that all clocks tick at the same rate independent of their motion; accordingly, observers <span class="process-math">\(O\)</span> and <span class="process-math">\(O'\)</span> record the occurrence of event <span class="process-math">\(P\)</span> at the exact same instant (<span class="process-math">\(t = t'\)</span>), with no relativistic correction from the relative velocity <span class="process-math">\(v\)</span> between frames <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\text{.}\)</span> Likewise, the time interval <span class="process-math">\(\Delta t\)</span> between any two successive events is the same for both observers. However, as the relative speed <span class="process-math">\(v\)</span> approaches the speed of light <span class="process-math">\(c\text{,}\)</span> this assumption of universal simultaneity and identical time readings breaks down in experiments with different observers.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-gallilian_transform-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-gallilian_transform-5">
+<div class="para">The Galilean transformation works well for low speeds, but fails at high speeds. <em class="emphasis">Galilean Velocity Transformations:</em> If a moving particle or point <span class="process-math">\(P\)</span> is observed in both inertial frames <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\)</span> (where <span class="process-math">\(S'\)</span> moves with constant velocity <span class="process-math">\(v\)</span> along the positive <span class="process-math">\(x\)</span>-axis relative to <span class="process-math">\(S\)</span>), its velocity components along the <span class="process-math">\(x\)</span>-direction are found by differentiating the spatial transformation equations with respect to time (using <span class="process-math">\(dt = dt'\)</span>):</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-5-11">
+\begin{gather}
+u_{x} = \frac{dx}{dt}= \frac{dx'}{dt'}+ v = u_{x'}+ v\tag{1.2.3}
+\end{gather}
+</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-5-12">
+\begin{gather}
+u_{x'}= \frac{dx'}{dt'}= \frac{dx}{dt}- v = u_{x} - v\tag{1.2.4}
+\end{gather}
+</div>
+<div class="para">(with <span class="process-math">\(u_{y} = u_{y'}\)</span> and <span class="process-math">\(u_{z} = u_{z'}\)</span> for components perpendicular to the relative motion). Thus, the velocity of a moving object measured in the two frames differs by the relative velocity <span class="process-math">\(v\)</span> between the frames meaning velocity is not invariant under Galilean transformations. However, because <span class="process-math">\(v\)</span> is constant (<span class="process-math">\(\frac{dv}{dt}= 0\)</span>), differentiating once more shows that acceleration remains invariant across inertial frames (<span class="process-math">\(a_{x} = a_{x'}\)</span>).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-gallilian_transform-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-gallilian_transform-6">
+<div class="para">Differentiating the velocity transformation equations once more with respect to time using <span class="process-math">\(t = t'\)</span> (so <span class="process-math">\(dt = dt'\)</span>) and noting that the relative velocity <span class="process-math">\(v\)</span> between inertial frames is constant (<span class="process-math">\(\frac{dv}{dt}= 0\)</span>) gives:</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-6-5">
+\begin{gather}
+a_{x} = \frac{d^{2} x}{dt^{2}}= \frac{du_{x}}{dt}= \frac{d}{dt}(u_{x'}+ v) = \frac{du_{x'}}{dt'}= \frac{d^{2} x'}{dt'^{2}}= a_{x'}\tag{1.2.5}
+\end{gather}
+</div>
+<div class="displaymath process-math" id="subsec-gallilian_transform-6-6">
+\begin{gather}
+a_{x'}= \frac{d^{2} x'}{dt'^{2}}= \frac{du_{x'}}{dt'}= \frac{d}{dt'}(u_{x} - v) = \frac{du_{x}}{dt}= \frac{d^{2} x}{dt^{2}}= a_{x}\tag{1.2.6}
+\end{gather}
+</div>
+<div class="para">Thus, <span class="process-math">\(a_{x} = a_{x'}\text{:}\)</span> observers in both inertial frames measure the same acceleration. Because mass and spatial intervals (distances) are invariant under Galilean transformations, both observers obtain the same force <span class="process-math">\(\vec{F}= m\vec{a}\text{.}\)</span> Newton’s second and third laws therefore take the same form in both frames, confirming that the laws of mechanics are consistent under Galilean relativity.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-gallilian_transform-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.1: Gallilian Transformation:"><a tabindex="-1" href="#subsec-gallilian_transform" title="Copy heading and permalink for Subsection 1.2.1: Gallilian Transformation:" aria-label="Copy heading and permalink for Subsection 1.2.1: Gallilian Transformation:">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-lorentz_transform">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Lorentz Transformation:</span>
+</h2>
+<div class="para" id="subsec-lorentz_transform-2">The Lorentz transformation relates coordinates in two inertial frames moving at constant velocity relative to each other. It accounts for time dilation and length contraction. <a class="external" href="https://sklkarn.github.io/Lab_anim/lorentz_contraction.html" target="_blank">Lorentz Contraction</a> <dfn class="terminology">Postulates of Special Relativity and the Spherical Wavefront:</dfn> According to Einstein, Galilean velocity addition conflicts with the principle of relativity when applied to light. Einstein therefore based special relativity on two postulates:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/lortr1.jpeg" class="contained"></div>
+<div class="para logical" id="subsec-lorentz_transform-4">
+<ol class="decimal" id="subsec-lorentz_transform-4-1">
+<li id="subsec-lorentz_transform-4-1-1">
+<div class="para" id="subsec-lorentz_transform-4-1-1-1">Principle of Relativity: The laws of physics take the same form in all inertial frames of reference.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-lorentz_transform-4-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="subsec-lorentz_transform-4-1-2">
+<div class="para" id="subsec-lorentz_transform-4-1-2-1">Constancy of the Speed of Light: The speed of light in vacuum (<span class="process-math">\(c\)</span>) is constant and independent of the motion of the light source or the observer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-lorentz_transform-4-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="para">Under Galilean velocity transformation, a light pulse traveling along the <span class="process-math">\(x\)</span>-axis at speed <span class="process-math">\(c\)</span> in frame <span class="process-math">\(S\)</span> would appear to move at speed <span class="process-math">\(c - v\)</span> in a frame <span class="process-math">\(S'\)</span> moving at speed <span class="process-math">\(v\)</span> along the positive <span class="process-math">\(x\)</span>-axis contradicting the second postulate. Instead, consider a spherical light wavefront emitted when the origins of <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\)</span> coincide at <span class="process-math">\(t = t' = 0\text{.}\)</span> In frame <span class="process-math">\(S\text{,}\)</span> the wavefront expands as a sphere of radius <span class="process-math">\(r = ct\)</span> after time <span class="process-math">\(t\text{;}\)</span> in frame <span class="process-math">\(S'\text{,}\)</span> it expands as a sphere of radius <span class="process-math">\(r' = c't'\)</span> (with <span class="process-math">\(c' = c\)</span> by the second postulate) after time <span class="process-math">\(t'\text{.}\)</span> Using the general equation of a sphere centered at <span class="process-math">\((h, k, l)\)</span> with radius <span class="process-math">\(R\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-4-21">
+\begin{equation*}
+(x - h)^{2} + (y - k)^{2} + (z - l)^{2} = r^{2}
+\end{equation*}
+</div>
+<div class="para">with the wavefront centered at the respective origin <span class="process-math">\((0, 0, 0)\)</span> at <span class="process-math">\(t = t' = 0\text{,}\)</span> the Cartesian wavefront equations are:In frame <span class="process-math">\(S\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-4-25">
+\begin{gather}
+x^{2} + y^{2} + z^{2} = c^{2} t^{2}\tag{1.2.7}
+\end{gather}
+</div>
+<div class="para">In frame <span class="process-math">\(S'\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-4-27">
+\begin{gather}
+x'^{2} + y'^{2} + z'^{2} = c^{2} t'^{2}\tag{1.2.8}
+\end{gather}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-lorentz_transform-5">
+<div class="para">Since <span class="process-math">\(y = y'\)</span> and <span class="process-math">\(z = z'\text{,}\)</span> as given by Eqs. <a href="sec-I_relativity.html#subsec-lorentz_transform-4-25" class="xref" data-knowl="./knowl/xref/I_eq7.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.7">(1.2.7)</a> and <a href="sec-I_relativity.html#subsec-lorentz_transform-4-27" class="xref" data-knowl="./knowl/xref/I_eq8.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.8">(1.2.8)</a>, the spatial coordinates perpendicular to the direction of motion remain unchanged. Therefore, combining these relations with the invariance of the speed of light leads to</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/I_eq7.html ./knowl/xref/I_eq8.html ./knowl/xref/I_eq9.html" id="subsec-lorentz_transform-5-5">
+\begin{gather}
+x^{2}-c^{2}t^{2}=x'^{\,2}-c^{2}t'^{\,2}.\tag{1.2.9}
+\end{gather}
+</div>
+<div class="para">If the relative velocity <span class="process-math">\(v\)</span> between two inertial frames is nonzero, then Eq. <a href="sec-I_relativity.html#subsec-lorentz_transform-5-5" class="xref" data-knowl="./knowl/xref/I_eq9.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.2.9">(1.2.9)</a> cannot be satisfied under the Galilean transformation, where <span class="process-math">\(t=t'\)</span> and <span class="process-math">\(x=x'+vt'\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-lorentz_transform-6">In Galilean relativity, both observers agree on the measurements of time interval  <span class="process-math">\(\Delta t\text{,}\)</span> mass <span class="process-math">\(m\text{,}\)</span> and acceleration <span class="process-math">\(a\text{.}\)</span> However, they do not agree on the position <span class="process-math">\(x\)</span> or the velocity <span class="process-math">\(v\)</span> of an object. Consequently, the speed of light cannot remain the same in all inertial frames within the framework of Galilean transformations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-lorentz_transform-7">
+<div class="para">To obtain the correct transformation equations, the Galilean transformation must be modified. Consider a light pulse emitted from the common origin <span class="process-math">\(O\)</span> at the instant when the two inertial frames <span class="process-math">\(S\)</span> and <span class="process-math">\(S'\)</span> coincide, that is, at  <span class="process-math">\(t=t'=0\text{.}\)</span> To ensure that both observers measure the speed of light to be <span class="process-math">\(c\text{,}\)</span> we introduce a multiplicative factor <span class="process-math">\(\gamma\text{,}\)</span> known as the <em class="alert">Lorentz factor</em>. The transformation equations then become</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-7-8">
+\begin{equation*}
+x=\gamma (x' + vt')\text{,}
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-7-9">
+\begin{equation*}
+x'=\gamma (x-vt)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-lorentz_transform-8">Unlike the Galilean transformation, time is no longer assumed to be the same in both reference frames. Therefore, the time coordinate <span class="process-math">\(t\)</span> in frame <span class="process-math">\(S\)</span> is allowed to differ from the time coordinate <span class="process-math">\(t'\)</span> in frame <span class="process-math">\(S'\text{.}\)</span>  This modification ensures that a light pulse satisfies <span class="process-math">\(x=ct\)</span> and in frame <span class="process-math">\(S\)</span> and <span class="process-math">\(x'=ct'\)</span> in frame <span class="process-math">\(S'\text{,}\)</span> thereby preserving the constancy of the speed of light for all inertial observers. Consequently, the Galilean transformation is replaced by the Lorentz transformation, which forms the foundation of Einstein’s Special Theory of Relativity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-lorentz_transform-9">
+<div class="para">This is because the light pulse takes a time <span class="process-math">\(t\)</span> to reach a given point in frame <span class="process-math">\(S\text{,}\)</span> while it takes a time <span class="process-math">\(t'\)</span> to reach the same point in frame <span class="process-math">\(S'\text{.}\)</span> Multiplying the above transformation equations gives</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-9-5">
+\begin{equation*}
+xx'=\gamma^2(x'+vt')(x-vt) =\gamma^2\left(xx'+xvt'-x'vt-v^2tt'\right)
+\end{equation*}
+</div>
+<div class="para">Since a light pulse satisfies <span class="process-math">\(x=ct\)</span> and <span class="process-math">\(x'=ct'\text{,}\)</span> we get</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-9-8">
+\begin{equation*}
+xx'=\gamma^2(c^2tt'-v^2tt')
+\end{equation*}
+</div>
+<div class="para">which gives</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-9-9">
+\begin{gather}
+\therefore \, \gamma=1/\sqrt{1-v^2/c^2} \tag{1.2.10}
+\end{gather}
+</div>
+<div class="para">This factor <span class="process-math">\(\gamma\text{,}\)</span> known as the <dfn class="terminology">Lorentz factor</dfn>, ensures that the speed of light remains the same in all inertial reference frames.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-lorentz_transform-10">
+<div class="para">Hence the Galilean transformation equations can now turned as</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-1">
+\begin{gather}
+x=\gamma (x' + vt')\tag{1.2.11}
+\end{gather}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-2">
+\begin{gather}
+t=\gamma (t' + vx'/c^2)\tag{1.2.12}
+\end{gather}
+</div>
+<div class="para">According to frame <span class="process-math">\(S'\)</span> , this equations appear as</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-4">
+\begin{gather}
+x'=\gamma (x - vt)\tag{1.2.13}
+\end{gather}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-5">
+\begin{gather}
+t'=\gamma (t - vx/c^2)\tag{1.2.14}
+\end{gather}
+</div>
+<div class="para">If we consider two events at some point <span class="process-math">\(P\)</span> and <span class="process-math">\(Q\)</span> then the coordinate differences obey</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-8">
+\begin{gather}
+\Delta x=\gamma (\Delta x' + v\Delta t')\tag{1.2.15}
+\end{gather}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsec-lorentz_transform-10-9">
+\begin{gather}
+\Delta t=\gamma (\Delta t' + v\Delta x'/c^2)\tag{1.2.16}
+\end{gather}
+</div>
+<div class="para">For the frame <span class="process-math">\(S\)</span> it could be obtained by replacing <span class="process-math">\(v\)</span> to <span class="process-math">\(-v\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-lorentz_transform-11">
+<dfn class="terminology">Spacetime:</dfn> It is a space which is interconnected with time. It cannot be separable.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-lorentz_transform-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.2: Lorentz Transformation:"><a tabindex="-1" href="#subsec-lorentz_transform" title="Copy heading and permalink for Subsection 1.2.2: Lorentz Transformation:" aria-label="Copy heading and permalink for Subsection 1.2.2: Lorentz Transformation:">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-time_dialation">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Time Dialation</span>
+</h2>
+<section class="introduction" id="subsec-time_dialation-2">
+<div class="para logical" id="subsec-time_dialation-2-1">
+<div class="para">Time appears slower for moving observers. This is called time dilation. In relativity, time dialation means a moving clock slows down. Let the clock is at rest and <span class="process-math">\(\Delta t' = \Delta \tau = \tau_o\)</span> time apart for any two successive clicks in a moving frame <span class="process-math">\(S'\)</span> , then</div>
+<div class="displaymath process-math" id="subsec-time_dialation-2-1-3">
+\begin{gather}
+\Delta t= \frac{\Delta t'+ \frac{v\times 0}{c^2}}{\sqrt{1-v^2/c^2}} =\frac{\tau_o}{\sqrt{1-v^2/c^2}}= \gamma \tau_o\tag{1.2.17}
+\end{gather}
+</div>
+<div class="para">In the clock’s rest frame, its position is unchanged <span class="process-math">\((∆x' = 0)\text{.}\)</span> The time measured in the frame where clock is at rest is called the "<em class="alert">proper time</em>", <span class="process-math">\(\tau_o\)</span> . An observer in frame <span class="process-math">\(S\)</span> in motion with respect to <span class="process-math">\(S'\)</span> sees the ticking time of the moving clock in frame <span class="process-math">\(S\)</span> has a longer interval thus the moving clock seems slower.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-time_dialation-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsubsection" id="subsubsec-proper_time">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Proper Time</span>
+</h3>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:6.25%;margin-right:6.25%;grid-template-columns:28.5714285714286% 57.1428571428571%;column-gap:12.5%;">
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/proper_t1.png" class="contained"></div></div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/proper_t2.png" class="contained"></div></div>
+</div>
+</div>
+<div class="para logical" id="subsubsec-proper_time-3">
+<div class="para">Proper time is the time measured in the clock’s rest frame. If time is measured in different inertial frames, then the time interval between the same two successive events need not be the same for all observers. In other words, the elapsed time between two events depends on the state of motion of the observer. To illustrate this, consider a spacecraft moving with a constant velocity <span class="process-math">\(v\)</span> parallel to the x-axis. In the spacecraft’s rest frame <span class="process-math">\(S'\text{,}\)</span> a light pulse is emitted from the floor, reflected by a mirror mounted on the ceiling, and returns to the floor. The observer inside the spacecraft measures the time interval between the emission and return of the pulse to be <span class="process-math">\(\Delta\tau\text{,}\)</span> often called the proper time. In frame <span class="process-math">\(S'\text{,}\)</span> the light travels vertically upward and downward along a straight path. The total distance traveled by the light is therefore <span class="process-math">\(D=c\Delta\tau\text{,}\)</span> where <span class="process-math">\(c\)</span> is the speed of light. Since the clock used to measure <span class="process-math">\(\Delta\tau\)</span> is at rest relative to the observer in <span class="process-math">\(S'\text{,}\)</span> this measurement represents the proper time interval between the two events. Now consider an observer in the stationary frame <span class="process-math">\(S\text{.}\)</span> To this observer, the spacecraft is moving with velocity <span class="process-math">\(v\text{,}\)</span> and the light pulse follows a diagonal path while traveling to the mirror and back. Consequently, the light travels a longer distance than it does in frame <span class="process-math">\(S'\text{.}\)</span> As a result, the observer in frame <span class="process-math">\(S\)</span> measures a longer time interval <span class="process-math">\(\Delta t\)</span> between the emission and return of the pulse. For the observer in frame <span class="process-math">\(S\text{,}\)</span> the light travels a distance <span class="process-math">\(2s\)</span> while going up to the mirror and coming back to the floor surface. Here <span class="process-math">\(s\)</span> is the length of the diagonal path traversed during one half of the journey. Hence,</div>
+<div class="displaymath process-math" id="subsubsec-proper_time-3-17">
+\begin{equation*}
+s^2 = d^2 + l^2
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math" id="subsubsec-proper_time-3-18">
+\begin{equation*}
+\left(\frac{c\Delta t}{2}\right)^2 =  \left(\frac{c\Delta \tau}{2}\right)^2 + (\frac{v\Delta t}{2})^2 \\
+\left(c^2 -v^2\right) \left(\Delta t \right)^2 =c^2 \left(\Delta \tau \right)^2 \\ 
+\Delta t = \frac{\Delta \tau}{\sqrt{1-v^2/c^2}}  = \gamma \Delta \tau = \gamma \tau_o
+\end{equation*}
+</div>
+<div class="para">Time dialation is lengthening the time interval <span class="process-math">\(\Delta t\)</span> between two events for an observer in an inertial frame that is moving with respect to the rest frame of the events.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-proper_time-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.3.1: Proper Time"><a tabindex="-1" href="#subsubsec-proper_time" title="Copy heading and permalink for Subsubsection 1.2.3.1: Proper Time" aria-label="Copy heading and permalink for Subsubsection 1.2.3.1: Proper Time">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-twin_paradox">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Twin Paradox</span>
+</h3>
+<div class="para" id="subsubsec-twin_paradox-2">The twin paradox is a classic thought experiment in special relativity showing why two identical clocks or twins can record different elapsed times between the same two meeting events. Imagine identical twins on Earth: Twin A stays on Earth (approximately an inertial reference frame). Twin B boards a high-speed rocket, travels to a distant star at a large fraction of the speed of light <span class="process-math">\(c\text{,}\)</span> turns around, and returns to Earth. When they reunite, Twin B has aged less than Twin A. The apparent paradox comes from symmetry: if motion is relative, why can’t Twin B treat the rocket as stationary and argue that Twin A moved away and returned, making Twin A younger instead?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-twin_paradox-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-twin_paradox-3">
+<div class="para">Why the Situation Is Not Symmetric: The symmetry is broken because their paths through spacetime are different: Non-inertial turnaround: Twin A remains in a single inertial frame from departure to reunion. Twin B must decelerate, reverse velocity, and accelerate back changing reference frames and experiencing proper acceleration. Relativity of simultaneity: During the outbound leg, Twin B’s lines of simultaneity tilt one way; during the inbound leg, they tilt the other way. At turnaround, Twin B’s definition of ’’now’’ on Earth jumps forward in time, accounting for the age difference without contradicting special relativity.Proper time is path-dependent: In relativity, a clock measures proper time (<span class="process-math">\(\tau\)</span>) along its worldline (its path through spacetime). In Minkowski spacetime, the proper time along a worldline is:</div>
+<div class="displaymath process-math" id="subsubsec-twin_paradox-3-2">
+\begin{equation*}
+\Delta \tau = \int \sqrt{1 - \frac{v(t)^{2}}{c^{2}}}\,dt
+\end{equation*}
+</div>
+<div class="para">Because a straight worldline through spacetime maximizes proper time between two events (the reverse of the Euclidean ’’straight line is shortest’’ rule), Twin A’s inertial worldline accumulates more elapsed time than Twin B’s bent worldline.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-twin_paradox-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsubsec-twin_paradox-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsubsec-twin_paradox-4-1">
+<div class="para">Suppose Twin B travels to a star 4 light-years away at <span class="process-math">\(v = 0.8c\)</span> and immediately returns at <span class="process-math">\(0.8c\text{:}\)</span> Earth time (Twin A): Each leg takes <span class="process-math">\(\frac{4\text{ ly}}{0.8c}= 5\text{ years}\text{,}\)</span> so Twin A ages <span class="process-math">\(10\text{ years}\text{.}\)</span> Lorentz factor (<span class="process-math">\(\gamma\)</span>):</div>
+<div class="displaymath process-math" id="subsubsec-twin_paradox-4-1-6">
+\begin{equation*}
+\gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{0.6}\approx 1.667
+\end{equation*}
+</div>
+<div class="para">Rocket time (Twin B): Ignoring the brief turnaround, Twin B experiences <span class="process-math">\(\frac{10\text{ years}}{\gamma}= 10 \times 0.6 = \mathbf{6\text{ years}}\)</span> (3 years out, 3 years back).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-twin_paradox-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsubsec-twin_paradox-4-2">Does It Require General Relativity? No. Special relativity alone resolves the twin paradox because spacetime is flat in the standard setup and acceleration can be handled using successive inertial frames or radar/Doppler signals. However, general relativity handles the same problem naturally using curved coordinates or accelerated frames and extends the idea to gravitational time dilation—for example, a clock held near a massive body also ticks slower relative to a distant clock.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-twin_paradox-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.1"><a tabindex="-1" href="#subsubsec-twin_paradox-4" title="Copy heading and permalink for Example 1.2.1" aria-label="Copy heading and permalink for Example 1.2.1">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.3.2: Twin Paradox"><a tabindex="-1" href="#subsubsec-twin_paradox" title="Copy heading and permalink for Subsubsection 1.2.3.2: Twin Paradox" aria-label="Copy heading and permalink for Subsubsection 1.2.3.2: Twin Paradox">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-length_contraction">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Length Contraction:</span>
+</h3>
+<div class="para logical" id="subsubsec-length_contraction-2">
+<div class="para">Length contraction is the shortening of the length of an object as measured by an observer moving relative to it. The proper length is measured in the object’s rest frame. Moving observers see it shorter. Moving object appears smaller to the observer at rest. Suppose an observer at rest relative to a rod measured its length <span class="process-math">\(L_0\)</span> and another observer measured the length of the same rod <span class="process-math">\(L\)</span> from stationary frame then <span class="process-math">\(L_0\)</span> is called the proper length and <span class="process-math">\(L\)</span> is called a length contraction. Proper length is the real length measured by an observer at rest relative to the object and length contraction is a reduced length of an object measured by an observer moving relative to the rod’s frame. This implies that the distance depends upon observer’s relative speed. We know that their relative speed must be the same. For example, suppose an observer on earth measures decay time to a muon travelling at <span class="process-math">\(0.95c\)</span> to be <span class="process-math">\(7.05 \, \mu s\)</span> and <span class="process-math">\(2.2 \,\mu s\)</span> from muon’s frame, then</div>
+<div class="displaymath process-math" id="subsubsec-length_contraction-2-8">
+\begin{equation*}
+L_{0} = v\Delta t = 0.95(3 \times 10^{8})(7.05 \times 10^{-6}) \approx 2009.25\text{ m}\approx 2.01\text{ km}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-length_contraction-2-9">
+\begin{equation*}
+L = v\tau_{0} \approx 627.4\text{ m}\approx 0.627\text{ km}
+\end{equation*}
+</div>
+<div class="para">Hence, the distance appears differently depends upon who measures it and how they are moving relative to it. From above eqns. we can write</div>
+<div class="displaymath process-math" id="subsubsec-length_contraction-2-10">
+\begin{equation*}
+v = \frac{L_{0}}{\Delta t}= \frac{L}{\tau_{0}} \\
+\therefore \quad L = \frac{L_{0}}{\gamma}= L_{0}\sqrt{1 - \frac{v^{2}}{c^{2}}}
+\end{equation*}
+</div>
+<div class="para">The length <span class="process-math">\(L\)</span> of an object or distance measured in a frame where it is in motion is shorter than its proper length <span class="process-math">\(L_{0}\text{,}\)</span> measured in the frame where its endpoints are stationary. In the example above, because the creation and decay points are fixed relative to Earth, the Earth frame measures the proper distance <span class="process-math">\(L_{0} \approx 2.01\text{ km}\text{.}\)</span> In the muon’s frame, those two reference points (and the atmosphere between them) are moving at <span class="process-math">\(0.95c\text{,}\)</span> giving the contracted distance <span class="process-math">\(L \approx 0.627\text{ km}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-length_contraction-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.3.3: Length Contraction:"><a tabindex="-1" href="#subsubsec-length_contraction" title="Copy heading and permalink for Subsubsection 1.2.3.3: Length Contraction:" aria-label="Copy heading and permalink for Subsubsection 1.2.3.3: Length Contraction:">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-special_relativity">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Special Relativity</span>
+</h3>
+<div class="para" id="subsubsec-special_relativity-2">At the end of the <span class="process-math">\(19^{th}\)</span> century, physics had two well-established theories: Newtonian mechanics and Maxwell’s electromagnetism that did not appear to agree. Light, known to be an electromagnetic phenomenon, did not obey the same velocity-addition rules of Newtonian mechanics as matter, as indicated by the Michelson-Morley experiment and the constancy of the speed of light. Lorentz proposed that the apparatus contracted along its direction of motion to explain the null result, while Poincare explored the notion of local time and relativity of motion. Einstein later postulated that the laws of physics and the speed of light in vacuum are the same for all inertial (uniformly moving) observers. For this to hold, space and time cannot be strictly independent; instead, measurements of space and time transform together across inertial frames leading to length contraction and time dilation forming the basis of special relativity ("special" referring to uniform, non-accelerating motion).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-special_relativity-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.2.3.4: Special Relativity"><a tabindex="-1" href="#subsubsec-special_relativity" title="Copy heading and permalink for Subsubsection 1.2.3.4: Special Relativity" aria-label="Copy heading and permalink for Subsubsection 1.2.3.4: Special Relativity">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.3: Time Dialation"><a tabindex="-1" href="#subsec-time_dialation" title="Copy heading and permalink for Subsection 1.2.3: Time Dialation" aria-label="Copy heading and permalink for Subsection 1.2.3: Time Dialation">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-relativistic_energy">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relativistic Energy and Momentum</span>
+</h2>
+<div class="para logical" id="subsec-relativistic_energy-2">
+<div class="para">In special relativity, relativistic energy generalizes classical kinetic energy so that the laws of conservation of energy and momentum hold across all inertial frames at speeds approaching the speed of light <span class="process-math">\(c\text{.}\)</span> <dfn class="terminology">Total relativistic energy:</dfn>
+</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-2-3">
+\begin{equation*}
+E = \gamma m c^{2}, \qquad \gamma = \frac{1}{\sqrt{1 - v^{2}/c^{2}}}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(m\)</span> is the invariant (rest) mass of the particle and <span class="process-math">\(v\)</span> is its speed. <dfn class="terminology">Rest energy (<span class="process-math">\(v = 0\text{,}\)</span> <span class="process-math">\(\gamma = 1\)</span>)</dfn>:</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-2-7">
+\begin{equation*}
+E_{0} = m c^{2}
+\end{equation*}
+</div>
+<div class="para">Mass itself represents an intrinsic form of energy even when an object is at rest. <dfn class="terminology">Relativistic kinetic energy:</dfn>
+</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-2-9">
+\begin{equation*}
+K = E - E_{0} = (\gamma - 1) m c^{2}
+\end{equation*}
+</div>
+<div class="para">At low speeds (<span class="process-math">\(v \ll c\)</span>), expanding <span class="process-math">\(\gamma\)</span> gives <span class="process-math">\(K \approx \frac{1}{2}mv^{2}\text{,}\)</span> recovering Newtonian kinetic energy. <dfn class="terminology">Energy momentum relation:</dfn>
+</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-2-14">
+\begin{equation*}
+E^{2} = (pc)^{2} + (mc^{2})^{2}
+\end{equation*}
+</div>
+<div class="para">For a massless particle (<span class="process-math">\(m = 0\text{,}\)</span> such as a photon), this simplifies to <span class="process-math">\(E = pc\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relativistic_energy-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-relativistic_energy-3">Unlike classical mechanics where kinetic energy and mass are treated separately relativistic energy unites rest mass and motion into a single quantity <span class="process-math">\(E\text{.}\)</span> As a massive particle’s speed <span class="process-math">\(v\)</span> approaches <span class="process-math">\(c\text{,}\)</span> <span class="process-math">\(\gamma \to \infty\text{,}\)</span> meaning an unbounded amount of energy would be required to accelerate it to <span class="process-math">\(c\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relativistic_energy-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-relativistic_energy-4">
+<div class="para">Deriving the Energy-Momentum Relation: <span class="process-math">\(E^{2} = (pc)^{2} + (mc^{2})^{2}\)</span> In special relativity, relativistic momentum is:</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-4-2">
+\begin{equation*}
+p = \gamma m v
+\end{equation*}
+</div>
+<div class="para">Starting from the total energy <span class="process-math">\(E = \gamma m c^{2}\)</span> and momentum magnitude <span class="process-math">\(p = \gamma m v\text{,}\)</span> square both and relate them using <span class="process-math">\(\gamma^{2} - \gamma^{2}\beta^{2} = 1\)</span> (where <span class="process-math">\(\beta = v/c\)</span>):</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-4-7">
+\begin{equation*}
+\begin{aligned} E^{2} - (pc)^{2} &amp;= (\gamma m c^{2})^{2} - (\gamma m v c)^{2} \\ &amp;= \gamma^{2} m^{2} c^{4} \left(1 - \frac{v^2}{c^2}\right)\end{aligned}
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(\gamma^{2} = \dfrac{1}{1 - v^2/c^2}\text{,}\)</span> the factor <span class="process-math">\(\gamma^{2}\left(1 - \dfrac{v^2}{c^2}\right)\)</span> equals <span class="process-math">\(1\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-4-11">
+\begin{equation*}
+E^{2} - (pc)^{2} = (mc^{2})^{2} \implies E^{2} = (pc)^{2} + (mc^{2})^{2}
+\end{equation*}
+</div>
+<div class="para">Low-speed limit (<span class="process-math">\(p \approx mv \ll mc\)</span>): Expanding <span class="process-math">\(\sqrt{(pc)^{2} + (mc^{2})^{2}}= mc^{2}\sqrt{1 + \frac{p^{2}}{m^{2} c^{2}}}\)</span> gives <span class="process-math">\(E \approx mc^{2} + \frac{p^{2}}{2m}= mc^{2} + \frac{1}{2}mv^{2}\text{.}\)</span> Massless limit (<span class="process-math">\(m = 0\)</span>): <span class="process-math">\(E = pc\text{,}\)</span> which matches photons in electromagnetism.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relativistic_energy-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-relativistic_energy-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-relativistic_energy-5-1">
+<div class="para">Electron at <span class="process-math">\(v = 0.8c\)</span>Take an electron with rest mass <span class="process-math">\(m = 9.11 \times 10^{-31}\text{ kg}\)</span> (rest energy <span class="process-math">\(E_{0} = mc^{2} \approx 0.511\text{ MeV}\)</span>) moving at <span class="process-math">\(v = 0.8c\text{:}\)</span> Lorentz factor:</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-5-1-5">
+\begin{equation*}
+\gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{\sqrt{0.36}}= \frac{1}{0.6}\approx 1.667
+\end{equation*}
+</div>
+<div class="para">Total energy:</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-5-1-6">
+\begin{equation*}
+E = \gamma E_{0} \approx 1.667 \times 0.511\text{ MeV}\approx 0.852\text{ MeV}
+\end{equation*}
+</div>
+<div class="para">Relativistic kinetic energy:</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-5-1-7">
+\begin{equation*}
+K = E - E_{0} \approx 0.852\text{ MeV}- 0.511\text{ MeV}= 0.341\text{ MeV}
+\end{equation*}
+</div>
+<div class="para">(By contrast, the non-relativistic formula <span class="process-math">\(\frac{1}{2}mv^{2} = \frac{1}{2}\beta^{2} mc^{2} = 0.5 \times 0.64 \times 0.511\text{ MeV}\approx 0.164\text{ MeV}\)</span> underestimates the kinetic energy by more than a factor of two at <span class="process-math">\(0.8c\text{.}\)</span>) Momentum (in natural units of <span class="process-math">\(\text{MeV}/c\)</span>):</div>
+<div class="displaymath process-math" id="subsec-relativistic_energy-5-1-11">
+\begin{equation*}
+pc = \sqrt{E^{2} - (mc^{2})^{2}}= \gamma\beta mc^{2} \approx 1.667 \times 0.8 \times 0.511\text{ MeV}\approx 0.681\text{ MeV}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-relativistic_energy-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.2.2"><a tabindex="-1" href="#subsec-relativistic_energy-5" title="Copy heading and permalink for Example 1.2.2" aria-label="Copy heading and permalink for Example 1.2.2">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.4: Relativistic Energy and Momentum"><a tabindex="-1" href="#subsec-relativistic_energy" title="Copy heading and permalink for Subsection 1.2.4: Relativistic Energy and Momentum" aria-label="Copy heading and permalink for Subsection 1.2.4: Relativistic Energy and Momentum">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.2: Relativity"><a tabindex="-1" href="#sec-I_relativity" title="Copy heading and permalink for Section 1.2: Relativity" aria-label="Copy heading and permalink for Section 1.2: Relativity">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-section-name.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-II_wave_particle.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

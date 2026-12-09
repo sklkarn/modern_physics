@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-IV_atomic_structure" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Atomic Structure</title>
+
+  <introduction>
+    <p>      
+      An atom is the smallest unit of an element that retains the chemical properties of that element. 
+      It is the basic building block of all matter, meaning everything around us, including air, water, plants, 
+      animals, and stars, is made up of atoms. Atoms consist of three main types of subatomic particles: 
+      <ul>
+        <li>
+          <p>
+             Protons: Positively charged particles located in the nucleus. 
+          </p>
+        </li>
+        <li>
+          <p>
+             Neutrons: Neutral particles also found in the nucleus. 
+          </p>
+        </li>
+        <li>
+          <p>
+            Electrons: Negatively charged particles that move around the nucleus in specific energy levels or shells.  
+          </p>
+        </li>
+      </ul>
+    </p>
+    <p>
+       <md>
+    \begin{array}{c|c|c} 
+    Particle &amp; Symbol &amp; Charge &amp;  Mass &amp; Location \\ \hline 
+    Proton &amp; p^+ &amp; +1.602 \times 10^{-19} \,C  &amp; 1.673 \times 10^{-27} \,kg &amp; Nucleus \\
+    Electron &amp; e^- &amp; -1.602 \times 10^{-19} \,C &amp; 9.109 \times 10^{-31}\, kg &amp; Shells\\
+    Neutron &amp; n &amp; 0 &amp;  1.675 \times 10^{-27}\, kg &amp; Nucleus 
+    \end{array}
+  </md>   
+
+  The nucleus is the dense central region of an atom containing protons and neutrons, while electrons occupy the 
+      space surrounding the nucleus. Most of an atom's mass is concentrated in its nucleus. 
+      Atoms of different elements are distinguished by the number of protons in their nuclei, known as the atomic number. 
+      For example, a hydrogen atom contains one proton, whereas a carbon atom contains six protons. 
+        </p>
+        <p>
+           Modern atomic theory, based on quantum mechanics, describes electrons as existing in regions of probability called 
+      orbitals rather than following fixed paths around the nucleus. Understanding the structure and behavior of atoms has 
+      been fundamental to advances in chemistry, physics, medicine, electronics, and many other fields.
+        </p>
+        <p>
+          The atomic mass unit <m>(u)</m> is defined as one-twelfth of the mass of a carbon-12 atom. 
+          Since protons and neutrons are approximately <m>1840</m> times more massive than electrons, 
+          nearly all of an atom's mass is concentrated in its nucleus. Despite containing most of the atom's mass, 
+          the nucleus is extremely small, with a diameter of only about <m>10^{-14}</m> to <m>10^{-15}</m> m. 
+          In contrast, a typical atom has a diameter of roughly <m>10^{-10}</m> m, indicating that atoms consist mostly of 
+          empty space. Every atom is characterized by two important numbers: 
+          <ul>
+            <li>
+              <p>
+                 Atomic Number <m>(Z)</m>: The number of protons in the nucleus. This number uniquely identifies the element.
+              </p>
+            </li>
+            <li>
+              <p>
+                Mass Number <m>(A)</m>: The total number of protons and neutrons in the nucleus.
+              </p>
+            </li>
+          </ul>
+         The number of neutrons <m>(N)</m> in an atom can be determined using: 
+         <md>
+            N = A - Z
+         </md>
+          For a neutral atom, the number of electrons is equal to the atomic number <m>(Z)</m>. 
+          <term>Isotopes</term> are atoms of the same element that have the same number of protons but 
+          different numbers of neutrons. For example, carbon-12, carbon-13, and carbon-14 each contain six protons, 
+          but they have six, seven, and eight neutrons, respectively. Because isotopes have the same electron configuration, 
+          they exhibit nearly identical chemical behavior. However, their differing numbers of neutrons result in differences 
+          in mass and nuclear stability. Some isotopes, such as carbon-14, are radioactive and are widely used in applications 
+          such as radiocarbon dating.
+        </p>
+  </introduction>
+
+  <!-- include sections -->
+  
+   <xi:include href="sec-IV_electron_config.ptx" />
+   <xi:include href="sec-IV_H_atom.ptx" />
+   <xi:include href="sec-IV_OMM.ptx" />
+   <xi:include href="sec-IV_spin.ptx" />
+   <xi:include href="ex_IV.ptx" />
+  
+
+</chapter>

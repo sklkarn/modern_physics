@@ -1,0 +1,52 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /home/sk/Desktop/Modern_Physics/modern_physics/output/web.
+INFO    : discovering source file's directory name: /home/sk/Desktop/Modern_Physics/modern_physics/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/Modern_Physics/modern_physics/source/../generated-assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/Modern_Physics/modern_physics/generated-assets
+INFO    : verifying and expanding input directory: /home/sk/Desktop/Modern_Physics/modern_physics/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/Modern_Physics/modern_physics/assets
+INFO    : XSL conversion of /home/sk/Desktop/Modern_Physics/modern_physics/source/main.ptx by /home/sk/.ptx/2.20.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /home/sk/.ptx/2.20.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+CRITICAL: Unicode strings with encoding declaration are not supported. Please use bytes input or XML fragments without declaration.
+INFO    : ------------------------
+CRITICAL: Failed to build.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

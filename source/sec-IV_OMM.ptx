@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-IV_OMM" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Section Title</title>
+  <introduction>
+   
+  <p> 
+    An electron in an atom is not only a charged particle in orbit around a nucleus; 
+    it also behaves like a tiny current loop and therefore possesses a magnetic dipole moment. 
+    This moment arises from the electron's orbital angular momentum and gives rise to measurable effects: 
+    the splitting of spectral lines in a magnetic field (the Zeeman effect), the paramagnetism of many atoms, 
+    and the magnetic properties of materials. In this chapter we derive the orbital magnetic dipole moment, 
+    express it in terms of the quantum numbers introduced in Chapter 7, and examine its consequences for hydrogen.
+     </p>
+  <p>
+    Consider a charge <m>q</m> moving in a circular orbit of radius <m>r</m> with speed <m>v</m>.
+        The orbital period is <m>T = 2\pi r/v</m>, so the charge constitutes an effective current
+        <md>
+            I = \frac{q}{T}= \frac{qv}{2\pi r}
+        </md>
+        A current <m>I</m> enclosing an area <m>A</m> produces a magnetic dipole moment of magnitude 
+        <m>\mu=IA</m>.
+       
+        For a circular orbit, <m>A = \pi r^2</m>, so
+        <md>
+            \mu = \frac{qv}{2\pi r}\cdot \pi r^{2} = \frac{1}{2}q v r
+        </md>
+        The orbital angular momentum of the particle is <m>L = mvr</m>, so we can write
+        <md>
+            \mu = \frac{q}{2m}L
+        </md>
+        This is the key relation.
+        The magnetic moment is proportional to the angular momentum, with the constant
+        of proportionality being the charge-to-mass ratio, <m>q/2m</m>.
+        The vector form is
+        <md>
+            \vec{\mu}= \frac{q}{2m}\vec{L}
+        </md>
+        The direction of <m>mu</m> is along <m>L</m> for positive charges and opposite to <m>L</m> for
+        negative charges.
+        For an electron, <m>q = -e</m>, so the moment points antiparallel to the angular
+        momentum:
+        <md>
+            \vec{\mu}_{L} = -\frac{e}{2m_{e}}\vec{L}
+        </md>
+        The quantity <m>e/2m_e</m> is the classical gyromagnetic ratio for orbital motion.
+  </p>
+   
+  </introduction>
+
+
+  <subsection xml:id="subsec-bohr-magneton">
+    <title>Bohr Magneton</title>
+    <introduction>
+     
+    <p>
+      Quantum mechanically, the magnitude of orbital angular momentum is not arbitrary.
+            It takes the values
+            <md>
+                |\vec{L}| = \sqrt{\ell(\ell+1)}\,\hbar, \qquad \ell = 0, 1, 2, \ldots, n-1
+            </md>
+            and its z-component is quantized as
+            <md>
+                L_{z} = m_{\ell} \hbar, \qquad m_{\ell} = -\ell, \ldots, +\ell
+            </md>
+            Substituting into the classical relation gives the z-component of the magnetic moment:
+            <md>
+                \mu_{L,z}= -\frac{e}{2m_{e}}m_{\ell} \hbar = -m_{\ell} \mu_{B}
+            </md>
+            where
+            <md>
+                \mu_{B} = \frac{e\hbar}{2m_{e}}\approx 9.274 \times 10^{-24}\ \text{J/T}
+            </md>
+            is the Bohr magneton, the natural unit of atomic magnetic moment.
+            Its value in more convenient units is about <m>5.788 \times 10^{-5} \, eV/T</m>.
+            The result is that the orbital magnetic moment is quantized in units of <m>\mu_B</m>.
+            The z-component can take the values <m>0, \pm \mu_B, \pm 2\mu_B,</m> and so on, up to <m>\mu\ell_B</m>.
+            The minus sign reflects the negative charge of the electron.
+            The total magnitude of the orbital moment is
+            <md>
+                |\vec{\mu}_{L}| = \frac{e}{2m_{e}}|\vec{L}| = \sqrt{\ell(\ell+1)}\,\mu_{B}
+            </md>
+    </p>
+    
+    </introduction>
+
+    <subsubsection xml:id="subsubsec-g-factor">
+  <title>The Orbital g-Factor</title>
+  <p>
+    It is convenient to write the moment in terms of a dimensionless factor.
+        Defining the orbital g-factor <m>g_\ell</m>, we have
+        <md>
+            \vec{\mu}_{L} = -g_{\ell} \frac{\mu_{B}}{\hbar}\vec{L}
+        </md>
+        For orbital motion, the classical analysis gives <m>g_\ell = 1</m> exactly.
+        This follows from the fact that the orbital angular momentum arises entirely
+        from the motion of a charge, with no additional internal structure.
+        Experiments confirm this value to high precision for the orbital part of the
+        moment.
+        The orbital g-factor should be distinguished from the spin g-factor, <m>
+          g_s \approx 2.0023 </m>, which describes the electron's intrinsic magnetic moment.
+        The electron's total magnetic moment includes both contributions, and the spin
+        contribution is the larger of the two.
+  </p>
+</subsubsection>
+
+<subsubsection xml:id="subsubsec-omha">
+  <title>Orbital Magnetic Moment of the Hydrogen Atom</title>
+  <p>
+    For hydrogen, the electron orbits a proton, which is far heavier and essentially
+        stationary.
+        The orbital analysis above applies directly, with the electron's mass as the
+        relevant inertial mass.
+        The angular momentum quantum number <m>\ell</m> and the magnetic quantum number <m>m_\ell</m>
+        characterize each state.
+        Consider the <m>2p</m> state, with <m>n = 2</m> and <m>\ell = 1</m>.
+        The orbital angular momentum magnitude is
+        <md>
+            |\vec{L}| = \sqrt{1 \cdot 2}\,\hbar = \sqrt{2}\,\hbar
+        </md>
+        so the orbital magnetic moment magnitude is
+        <md>
+            |\vec{\mu}_{L}| = \sqrt{2}\,\mu_{B} \approx 1.414\,\mu_{B}
+        </md>
+        Its z-component takes three values: 
+       For <m>m_\ell = \pm 1 </m> and <m>0</m>; <m>\mu_{L,z}</m> takes <m>\mp \mu_B</m> and <m>0</m>. 
+       The <m>2p</m> state therefore has three orientations, corresponding to the three <m>p</m> orbitals. 
+       In the absence of an external field these orientations are degenerate, meaning they have identical energy. 
+       The <m>1s</m> state has <m>\ell = 0</m>, so its orbital magnetic moment is zero. The ground state of hydrogen has no 
+       orbital contribution to its magnetic moment, a point that matters when interpreting its response to magnetic fields.
+  </p>
+</subsubsection>
+
+  </subsection>
+
+<subsection xml:id="subsec-zeeman_effect">
+  <title>Zeeman Effect</title>
+  <p>
+    When an external magnetic field <m>B</m> is applied, the orbital magnetic moment
+        interacts with it. The potential energy is
+        <md>
+            U = -\vec{\mu}_{L} \cdot \vec{B}
+        </md>
+        Taking <m>B</m> along the z-axis, with magnitude <m>B</m>, gives
+        <md>
+            U = -\mu_{L,z}B = m_{\ell} \mu_{B} B
+        </md>
+        Adding this to the unperturbed energy, the level with magnetic quantum number <m>m_\ell</m>
+        is shifted by
+        <md>
+            \Delta E_{m_\ell}= m_{\ell} \mu_{B} B
+        </md>
+        This is the normal Zeeman effect.
+        A spectral line that would be single in the absence of the field splits into <m>2\ell+1</m>
+         components, equally spaced by <m>\mu_B B</m> in energy.
+        Transitions between states with different <m>m\ell</m> produce photons whose energies
+        differ by integer multiples of <m>\mu_B B</m>. The selection rule <m>Δm\ell = 0, \pm 1</m> 
+        means that, for a transition from an <m>\ell = 1</m> state to an <m>\ell = 0</m> state, only three
+                components appear, with frequency shifts of <m>0</m> and <m>\pm \mu_B B/h</m>.
+                The central component is unshifted, and the two outer components are shifted
+                symmetrically.
+                This triplet is the classic normal Zeeman pattern.
+                As a numerical example, a field of 1 tesla gives a splitting of
+                <md>
+                    \mu_{B} B / h \approx 14\ \text{GHz}
+                </md>
+                in frequency, which corresponds to a wavelength shift of a fraction of a
+                nanometer in the visible region.
+  </p>
+
+</subsection>
+
+<subsection xml:id="subsec-aze">
+  <title>Anomalous Zeeman Effect</title>
+  <p>
+     Many spectral lines show more components than the normal Zeeman pattern predicts.
+        These are the anomalous Zeeman effect, and they cannot be explained by orbital
+        motion alone. The missing ingredient is electron spin.
+        The spin magnetic moment is
+        <md>
+            \vec{\mu}_{S} = -g_{s} \frac{\mu_{B}}{\hbar}\vec{S}, \qquad g_{s} \approx 2.0023
+        </md>
+        Because <m>g_s \neq 1</m>, the total magnetic moment is not simply proportional to the
+        total angular momentum, and the Zeeman energies depend on the combined quantum
+        number <m>j = \ell \pm \frac{1}{2}</m> through the Landé g-factor:
+        <md>
+            g_{J} = 1 + \frac{j(j+1) + s(s+1) - \ell(\ell+1)}{2j(j+1)}
+        </md>
+        with <m>s = \frac{1}{2}</m> for the electron.
+        In the limit of pure orbital motion, where <m>s = 0</m> and <m>j = \ell,</m> this reduces to <m>
+          g_J = 1 </m>, recovering the normal effect.
+        The additional spectral components observed experimentally arise from the spin
+        contribution.
+        Quantum electrodynamics later showed that g_s differs slightly from <m>2</m> due to
+        virtual photon corrections, and the measured value agrees with theory to better
+        than one part in <m>10^{12}</m> in modern Penning-trap experiments.
+        The orbital g-factor, by contrast, is exactly <m>1</m> in the nonrelativistic limit for
+        a point nucleus.
+        </p>
+        <p>
+         <term>Summary: </term> 
+         An electron in an orbit behaves as a current loop, producing a magnetic dipole moment <m>\mu_L = -(e/2m_e)L</m>.
+        Quantum mechanically, the z-component of the orbital moment is <m>\mu_L,z = -m\ell \mu_B</m>, 
+        where <m>\mu_B = e\hbar/2m_e</m> is the Bohr magneton.
+        The orbital g-factor is <m>g_\ell = 1</m>, a consequence of the purely orbital origin of the moment.
+        In an external field, the energy shift is <m>ΔE = m\ell \mu_B B</m>, producing the normal Zeeman effect.
+        The observed anomalous Zeeman effect requires the spin moment, whose g-factor is approximately <m>2</m>.
+        </p>
+</subsection>
+
+
+</section>

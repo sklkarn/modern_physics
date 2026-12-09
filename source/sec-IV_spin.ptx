@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-IV_spin" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Electron Spin</title>
+  <introduction>
+ 
+  <p> 
+    The orbital picture of electrons orbit explains much of atomic structure, but it leaves out something essential. 
+    Careful spectroscopy shows that many spectral lines are split into closely spaced components even in the absence of an 
+    external field, and that the number of electrons that can occupy a given orbital is two, not one. 
+    Both facts point to an intrinsic property of the electron that has no classical counterpart: <alert>spin</alert>.
+     </p>
+  <p>
+    This section introduces electron spin, describes its magnetic moment, and shows how spin couples to orbital motion 
+    to produce the fine structure of hydrogen. It then examines how atoms emit and absorb radiation, using spin and 
+    angular momentum to explain selection rules, lifetimes, and the <m>21 \, cm</m> hydrogen line that astronomers 
+    use to map the galaxy.
+  </p>
+     </introduction>
+
+  <subsection xml:id="subsec-discovery_spin">
+    <title>The Discovery of Spin</title>
+    <introduction>
+    
+    <p>
+      The Stern-Gerlach experiment (1922). Otto Stern and Walther Gerlach passed a beam of silver atoms through a 
+      strongly inhomogeneous magnetic field. Classical theory predicted that the magnetic moments of randomly oriented 
+      atoms would produce a continuous smear on a detector plate. Instead, the beam split into two distinct spots. 
+      Silver's ground state has zero orbital angular momentum, so the deflection could not come from orbital motion. 
+      The result showed that the atom carries an intrinsic angular momentum that can take only two projections along any 
+      chosen axis. 
+      </p> 
+      <p> 
+        Spin hypothesis (1925). George Uhlenbeck and Samuel Goudsmit proposed that the electron itself possesses an 
+        intrinsic angular momentum, which they called spin, with magnitude 
+        <m>\sqrt{(s(s+1))\hbar}</m> and <m>s = \frac{1}{2}</m>. 
+        The idea was initially controversial: a point particle with spin would need a surface moving faster than 
+        light to produce the observed angular momentum. The objection is misleading, because spin is a quantum property 
+        that has no classical rotating-body picture. Wolfgang Pauli had already introduced a two-valued quantum property 
+        in 1924, and the exclusion principle of Chapter 7 gains its full meaning once spin is included. 
+            </p>
+            <p>
+              The fourth quantum number. The electron's state is therefore specified by four quantum numbers: 
+              <m>n, \ell, m\ell</m>, and the spin projection <m>ms = \pm \frac{1}{2}</m>. 
+              Electrons in the same orbital must differ in <m>ms</m>, which is why each orbital holds two electrons.
+            </p>
+  
+    </introduction>
+
+
+            <subsubsection xml:id="subsubsec-sam">
+              <title>Spin Angular Momentum and Its Magnetic Moment</title>
+              <p>
+                The spin angular momentum operator <m>S</m> obeys the same commutation relations as
+                                orbital angular momentum, with the magnitude and z-component given by
+                                <md>
+                                    |\vec{S}| = \sqrt{s(s+1)}\,\hbar = \frac{\sqrt{3}}{2}\hbar, \qquad S_{z} = m_{s}\hbar = \pm\frac{\hbar}{2}
+                                </md>
+                                Unlike orbital angular momentum, spin does not come from motion through space,
+                                so its allowed values are fixed for a given particle.
+                                The electron always has <m>s = \frac{1}{2}</m>.
+                                The spin magnetic moment is
+                                <md>
+                                    \vec{\mu}_{S} = -g_{s} \frac{\mu_{B}}{\hbar}\vec{S}, \qquad g_{s} \approx 2.00232
+                                </md>
+                                The factor <m>g_s</m> is approximately twice the orbital value of <m>1</m>.
+                                Dirac's relativistic theory of 1928 predicted <m>g_s = 2</m> exactly, as a natural
+                                consequence of combining quantum mechanics with special relativity.
+                                The small excess, about <m>0.1\%</m>, arises from quantum electrodynamic corrections, in which 
+                                the electron emits and reabsorbs virtual photons. Measurements of the electron's anomalous 
+                                magnetic moment, <m>a = (g_s - 2)/2</m>, are among the most precise tests of any physical 
+                                theory. Modern Penning-trap experiments agree with the theoretical prediction to roughly one 
+                                part in <m>10^{12}</m>. The z-component of the spin moment, for an electron in the state 
+                                <m>ms = \pm \frac{1}{2}</m>, is
+                                <md>
+                                    \mu_{S,z}= \mp g_{s} \frac{\mu_{B}}{2}\approx \mp\mu_{B}
+                                </md>
+                                so the spin moment is essentially one Bohr magneton, and it points opposite to
+                                the spin for the electron.
+              </p>
+            </subsubsection>
+
+          <subsubsection xml:id="subsubsec-smf">
+            <title>Spin in a Magnetic Field</title>
+            <p>
+              In an external field B along the z-axis, the spin energy is
+                            <md>
+                                U = -\mu_{S,z}B = g_{s} \mu_{B} B\, m_{s}
+                            </md>
+                            The two spin states are split by
+                            <md>
+                                \Delta E = g_{s} \mu_{B} B \approx 2\mu_{B} B
+                            </md>
+                            For <m>B = 1 \, T</m>, this gives <m>\Delta E ≈ 1.16 \times 10^{-4} \, eV</m>, 
+                            corresponding to a transition frequency of about <m>28 \,GHz</m>. 
+                            This is the basis of electron spin resonance (ESR), also called electron
+                            paramagnetic resonance (EPR).
+                            A sample is placed in a static field, and microwave radiation of the appropriate
+                            frequency is absorbed when it flips spins between the two levels.
+                            ESR is used to study free radicals, transition-metal complexes, and defects in
+                            semiconductors.
+                            The Stern-Gerlach result also has a quantum-information interpretation.
+                            A spin-<m>\frac{1}{2}</m> system is the simplest two-level quantum system, and its states form
+                            the basis of qubits in quantum computing.
+            </p>
+          </subsubsection>
+
+        <subsubsection xml:id="subsubsec-soi">
+          <title>spin-orbit interaction</title>
+          <p>
+            An electron in an atom moves in the electric field of the nucleus.
+                        In the electron's rest frame, that field appears as a magnetic field
+                        proportional to the orbital velocity.
+                        The electron's spin moment interacts with this effective field, producing the
+                        spin-orbit interaction:
+                        <md>
+                            H_{SO}= \xi(r)\,\vec{L}\cdot\vec{S}, \qquad \xi(r) = \frac{1}{2m_{e}^{2} c^{2}}\frac{1}{r}\frac{dV}{dr}
+                        </md>
+                        For hydrogen, <m>V(r) = -\frac{e^2}{(4\pi \epsilon_o r)}</m>, and the coupling constant 
+                        <m>\xi (r)</m> is proportional to <m>\frac{1}{r^3}</m>.
+                        The interaction is strongest for states that penetrate close to the nucleus, which means low <m>\ell</m>.
+                        The operator <m>L·S</m> is diagonal in the total angular momentum basis <m>J = L + S</m>.
+                        Its eigenvalues are
+                        <md>
+                            \vec{L}\cdot\vec{S}= \frac{\hbar^{2}}{2}\left[j(j+1) - \ell(\ell+1) - s(s+1)\right]
+                        </md>
+                        The total quantum number <m>j</m> takes the values
+                        <md>
+                            j = \ell + \frac{1}{2}\quad \text{or}\quad j = \ell - \tfrac{1}{2}, \qquad j \geq 0
+                        </md>
+                        Each orbital level with <m>\ell \gt 0</m> therefore splits into two levels with different
+                        <m>j</m>.
+                        The notation of spectroscopy labels each state as <m>n \ell_j</m>.
+                        For example, a 2p state splits into <m>2p_{1/2}</m> and <m>2p_{3/2}</m>.
+                        The number of states is <m>2j + 1</m> for each level, so the total count is <m>
+                          2(\ell +  \frac{1}{2}) + 2(\ell - \frac{1}{2}) = 4\ell + 2 = 2(2\ell + 1)  </m>, 
+                          which matches the original orbital degeneracy with spin included.
+          </p>
+        </subsubsection>
+
+      <subsubsection xml:id="subsubsec-fsH">
+        <title>The Fine Structure of Hydrogen</title>
+        <p>
+          The complete fine structure of hydrogen includes three contributions of
+                    comparable order: the spin-orbit interaction, the relativistic correction to
+                    the electron's kinetic energy, and the Darwin term, which arises from the
+                    electron's zitterbewegung and affects only s states.
+                    Dirac's theory includes all three automatically.
+                    Its result is
+                    <md>
+                        E_{nj}= E_{n}\left[1 + \frac{\alpha^{2}}{n^{2}}\left(\frac{n}{j+\frac{1}{2}}- \frac{3}{4}\right)\right], \qquad E_{n} = -\frac{13.6\ \text{eV}}{n^{2}}
+                    </md>
+                    where <m>\alpha = \frac{e^2}{(4\pi \epsilon_o \hbar c)} \approx 1/137.036</m> is the fine-structure constant.
+                    The correction is of order <m>\alpha^2 ≈ 5 \times 10^{-5}</m> times the Bohr energy.
+        </p>
+      </subsubsection>
+  </subsection>
+
+
+</section>

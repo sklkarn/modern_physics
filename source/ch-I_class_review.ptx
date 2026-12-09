@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-I_class_review" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Review of Classical Physics</title>
+
+  <introduction>
+  <p>
+    Modern physics is the branch of physics that studies the behavior of matter and energy in extreme environments 
+    and conditions. It is based on the post-Newtonian theories of quantum mechanics and relativity, 
+    which have transformed our understanding of the universe and provided the scientific foundation for many modern 
+    technological innovations.
+  </p>
+    <p>      
+      The realm of physics grew enormously during <m>17^{th}</m> to <m>19^{th}</m> century from <em>Galileo</em> to <em>Maxwell</em> 
+      with the development of classical physics, encompassing <alert>Newtonian mechanics</alert>, <alert>Maxwell's electromagnetism</alert>, and heat &amp; thermodynamics. 
+      <em>Newtonian mechanics</em> explained everyday and intuitive phenomena, such as why apples fall to Earth and how planets orbit 
+      the Sun. Even today, engineers rely on it to launch rockets into orbit and solve routine practical problems. 
+      However, it fell short when explaining effects like the precession of Mercury's orbit and had limited reach in areas 
+      such as complex fluid dynamics. <em>Maxwell's electromagnetism</em> unified electricity, magnetism, and light into a single 
+      framework. It showed that electromagnetic waves travel without needing a medium, calculated the speed of light, 
+      and paved the way for technologies like radio transmitters, receivers, and microwaves yet it could not explain puzzles 
+      of the time like the photoelectric effect and the blackbody radiation spectrum. Meanwhile, thermodynamics 
+      was shaped by major contributions from figures including Laplace, Joule, Kelvin, Helmholtz, Gibbs, and Carnot.
+  </p>
+<p>
+  Classical physics rests on two foundational concepts: discrete particles and extended electromagnetic waves. 
+  Particles which compose the physical world around us possess definite positions and momenta governed by Newtonian mechanics. 
+  Electromagnetic waves, which illuminate that world, spread across space and evolve according to Maxwell's equations. 
+  Combined with the conservation laws of energy and momentum, these principles gave classical physics tremendous explanatory 
+  power. By the turn of the <m>20^{th}</m> century, many believed physics was nearly complete, save for a handful of 
+  lingering puzzles: 
+  <ul>
+    <li>
+      <p>
+        Blackbody radiation (1900) and the emission of electromagnetic radiation from hot, glowing objects neither of 
+        which classical thermodynamics nor electromagnetism could account for. 
+        <url href="https://sklkarn.github.io/Lab_anim/blackbody_radiation.html">Blackbody Radiation</url>
+      </p>
+    </li>
+    <li>
+      <p>
+        Characteristic X-ray spectra (1895) and bright-line emission spectra.
+      </p>
+    </li>
+    <li>
+      <p>
+        The photoelectric effect, in which high-frequency light ejects electrons from a metal surface.
+      </p>
+    </li>
+    <li>
+      <p>
+        The missing propagation medium, as precision experiments failed to detect the medium that classical 
+        electromagnetic theory assumed waves needed to travel through.
+      </p>
+    </li>
+  </ul>
+  Driven by rapid technological advances after 1890, physics underwent a major paradigm shift that gave birth to 
+  modern physics. Rather than discarding classical ideas entirely, modern physics updates them integrating 
+  post-Newtonian frameworks, relativity, and quantum mechanics to resolve those lingering mysteries and explain newly 
+  discovered phenomena. While classical physics remains remarkably accurate for everyday, human-scale intuition, 
+  it breaks down at the subatomic scale and at speeds approaching the velocity of light.
+    </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="sec-I_review.ptx" />
+    <xi:include href="sec-I_relativity.ptx" />
+
+</chapter>

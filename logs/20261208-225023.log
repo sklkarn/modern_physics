@@ -1,0 +1,13 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/modern_physics/source/main.ptx by /home/sk/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+ERROR   : Error loading /home/sk/Desktop/modern_physics/source/sec-II_BBR.ptx: xmlParseEntityRef: no name, line 97, column 62 (sec-II_BBR.ptx, line 97)
+ERROR   : Error assembling source file: xmlParseEntityRef: no name, line 97, column 62 (sec-II_BBR.ptx, line 97)
+FATAL   : XML syntax for source file is invalid
+INFO    : ------------------------
+exit    : Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

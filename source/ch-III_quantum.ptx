@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-III_quantum" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quantum Mechanics</title>
+
+  <introduction>
+    <p> 
+      The previous chapters discussed the wave-particle duality of light and matter. 
+      Light has a particle aspect, and that electrons and other particles have a wave
+            aspect.
+            Those results raise a practical question: if a particle has a wavelength, what
+            is the mathematical object that describes it, and what constraints does that
+            object obey?
+            The answer is the wave function, <m>\psi(x,t)</m>, a complex-valued quantity
+            whose squared magnitude gives the probability of finding the particle at a given
+            place and time.
+            Its evolution is governed by the Schrödinger equation, which replaces Newton's
+            second law as the fundamental dynamical equation for microscopic systems.
+            The wave function is also the source of the Heisenberg uncertainty principle.
+            Because a localized wave function must be built from a range of wavelengths, its
+            position and momentum spreads cannot both be made arbitrarily small.
+            This chapter develops the de Broglie wavelength, introduces wave functions and
+            their interpretation, derives the uncertainty relation from the algebra of
+            position and momentum, and applies these ideas to the stability of atoms and to
+            simple bound states.
+       </p>
+       <p>
+        Louis de Broglie proposed in 1924 that a particle of momentum <m>p</m> has
+                associated wavelength
+                <md>
+                    \lambda = \frac{h}{p}
+                </md>
+                and associated frequency <m>f = E/h</m>.
+                For a free particle, the momentum and energy relations are
+                <md>
+                    p = \hbar k, \qquad E = \hbar\omega
+                </md>
+                where <m>k = 2\pi/\lambda</m> is the wavenumber and <m>\omega = 2\pi f</m> is
+                the angular frequency.
+                These are the same relations that hold for photons, extended to all particles.
+       </p>
+       <p>
+        For a non-relativistic particle of mass <m>m</m> and kinetic energy <m>K</m>,
+                <m>p = \sqrt{2mK}</m>, so
+                <md>
+                    \lambda = \frac{h}{\sqrt{2mK}}
+                </md>
+                For a particle moving at a speed comparable to <m>c</m>, the relativistic
+                momentum <m>p = \gamma m v</m> must be used, with
+                <m>\gamma = (1 - v^{2}/c^{2})^{-1/2}</m>.
+                A convenient form, valid for any particle, expresses the wavelength through the
+                total energy <m>E</m> and the rest energy <m>mc^{2}</m>:
+                <md>
+                    \lambda = \frac{hc}{\sqrt{E^{2} - m^{2}c^{4}}}
+                </md>
+                For an electron with kinetic energy 100 eV, the non-relativistic formula gives
+                <m>\lambda \approx 0.123</m> nm, which is accurate because
+                <m>K \ll m_{e} c^{2} \approx 511</m> keV.
+       </p>
+  </introduction>
+
+  <!-- include sections -->
+  
+   <xi:include href="sec-III_wave_function.ptx" />
+
+
+</chapter>

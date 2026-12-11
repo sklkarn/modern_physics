@@ -19,6 +19,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+</style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
 hasWebworkReps: false,
@@ -145,6 +148,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-relativistic_energy" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Relativistic Energy and Momentum</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_I.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercise 1</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -153,7 +157,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-II_wave_particle-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-II_BBR.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Blackbody Radiation</span></a></div>
-<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law and the Stefan-Boltzmann Law from Planck’s Law</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law from Planck’s Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-reileigh_jeans" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Derivation of the Reileigh-Jeans Law from Plank’s Law:</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Photoelectric Effect</span></a></div>
@@ -161,7 +168,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-einstein_explanation" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Einstein’s Explanation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-compton_effect" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Momentum of a Photon</span></a></div>
-<ul id="ptx-toc-group-subsec-compton_effect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-compton_effect" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title"></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-compton_effect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-compton_effect" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title">The Compton Effect</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-matter_waves" class="internal"><span class="codenumber">2.2.3</span> <span class="title">Matter Waves</span></a></div>
@@ -224,7 +231,7 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Section Title</span></a></div>
+<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Orbital Magnetic Moment</span></a></div>
 <ul id="ptx-toc-group-sec-IV_OMM" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-bohr-magneton" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Bohr Magneton</span></a></div>
@@ -253,24 +260,25 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Chapter Title</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-VI_labs.html" class="internal"><span class="codenumber">6</span> <span class="title">Laboratory Experiments</span></a></div></li>
 <li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
 </ul></nav></div>
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="introduction" id="ch-I_class_review-2"><h1 class="heading">Introduction</h1>
 <div class="para" id="ch-I_class_review-2-1">Modern physics is the branch of physics that studies the behavior of matter and energy in extreme environments and conditions. It is based on the post-Newtonian theories of quantum mechanics and relativity, which have transformed our understanding of the universe and provided the scientific foundation for many modern technological innovations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ch-I_class_review-2-2">The realm of physics grew enormously during <span class="process-math">\(17^{th}\)</span> to <span class="process-math">\(19^{th}\)</span> century from <em class="emphasis">Galileo</em> to <em class="emphasis">Maxwell</em> with the development of classical physics, encompassing <em class="alert">Newtonian mechanics</em>, <em class="alert">Maxwell’s electromagnetism</em>, and heat &amp; thermodynamics. <em class="emphasis">Newtonian mechanics</em> explained everyday and intuitive phenomena, such as why apples fall to Earth and how planets orbit the Sun. Even today, engineers rely on it to launch rockets into orbit and solve routine practical problems. However, it fell short when explaining effects like the precession of Mercury’s orbit and had limited reach in areas such as complex fluid dynamics. <em class="emphasis">Maxwell’s electromagnetism</em> unified electricity, magnetism, and light into a single framework. It showed that electromagnetic waves travel without needing a medium, calculated the speed of light, and paved the way for technologies like radio transmitters, receivers, and microwaves yet it could not explain puzzles of the time like the photoelectric effect and the blackbody radiation spectrum. Meanwhile, thermodynamics was shaped by major contributions from figures including Laplace, Joule, Kelvin, Helmholtz, Gibbs, and Carnot.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch-I_class_review-2-2">The realm of physics grew enormously during <span class="process-math">\(17^{th}\)</span> to <span class="process-math">\(19^{th}\)</span> century from <em class="emphasis">Galileo</em> to <em class="emphasis">Maxwell</em> with the development of classical physics, encompassing <em class="alert">Newtonian mechanics</em>, <em class="alert">Maxwell’s electromagnetism</em>, and <em class="alert">heat &amp; thermodynamics</em>. <em class="emphasis">Newtonian mechanics</em> explained everyday and intuitive phenomena, such as why apples fall to Earth and how planets orbit the Sun. Even today, engineers rely on it to launch rockets into orbit and solve routine practical problems. However, it fell short when explaining effects like the precession of Mercury’s orbit and had limited reach in areas such as complex fluid dynamics. <em class="emphasis">Maxwell’s electromagnetism</em> unified electricity, magnetism, and light into a single framework. It showed that electromagnetic waves travel without needing a medium, calculated the speed of light, and paved the way for technologies like radio transmitters, receivers, and microwaves yet it could not explain puzzles of the time like the photoelectric effect and the blackbody radiation spectrum. Meanwhile, thermodynamics was shaped by major contributions from Laplace, Joule, Kelvin, Helmholtz, Gibbs, and Carnot.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="ch-I_class_review-2-3">
-<div class="para">Classical physics rests on two foundational concepts: discrete particles and extended electromagnetic waves. Particles which compose the physical world around us possess definite positions and momenta governed by Newtonian mechanics. Electromagnetic waves, which illuminate that world, spread across space and evolve according to Maxwell’s equations. Combined with the conservation laws of energy and momentum, these principles gave classical physics tremendous explanatory power. By the turn of the <span class="process-math">\(20^{th}\)</span> century, many believed physics was nearly complete, save for a handful of lingering puzzles:</div>
+<div class="para">Classical physics is based on two foundational concepts: discrete particles and extended electromagnetic waves. Particles which compose the physical world around us possess definite positions and momenta governed by Newtonian mechanics. Electromagnetic waves spread across space and evolve according to Maxwell’s equations. Combined with the conservation laws of energy and momentum, these principles gave classical physics tremendous explanatory power. By the end of the <span class="process-math">\(20^{th}\)</span> century, many believed physics was nearly complete, except some handful of lingering puzzles:</div>
 <ul class="disc" id="ch-I_class_review-2-3-2">
 <li id="ch-I_class_review-2-3-2-1">
-<div class="para" id="ch-I_class_review-2-3-2-1-1">Blackbody radiation (1900) and the emission of electromagnetic radiation from hot, glowing objects neither of which classical thermodynamics nor electromagnetism could account for. <a class="external" href="https://sklkarn.github.io/Lab_anim/blackbody_radiation.html" target="_blank">Blackbody Radiation</a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch-I_class_review-2-3-2-1-1">Blackbody radiation and the emission of electromagnetic radiation from hot, glowing objects neither of which classical thermodynamics nor electromagnetism could account for. <a class="external" href="https://sklkarn.github.io/Lab_anim/blackbody_radiation.html" target="_blank">Blackbody Radiation</a><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ch-I_class_review-2-3-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="ch-I_class_review-2-3-2-2">
-<div class="para" id="ch-I_class_review-2-3-2-2-1">Characteristic X-ray spectra (1895) and bright-line emission spectra.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch-I_class_review-2-3-2-2-1">Characteristic X-ray spectra and bright-line emission spectra.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-I_class_review-2-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ch-I_class_review-2-3-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>

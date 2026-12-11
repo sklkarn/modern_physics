@@ -19,6 +19,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+</style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
 hasWebworkReps: false,
@@ -112,7 +115,7 @@ eBookConfig.enable_chatcodes =  false;
 <legend>Assistive technologies</legend>
 <label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
 </fieldset>
-<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-I_relativity.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="modern_physics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-II_wave_particle-2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ex_I.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="modern_physics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="ch-II_wave_particle-2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
@@ -145,6 +148,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-relativistic_energy" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Relativistic Energy and Momentum</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_I.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercise 1</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter contains-active">
@@ -153,7 +157,10 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-II_wave_particle-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-II_BBR.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Blackbody Radiation</span></a></div>
-<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law and the Stefan-Boltzmann Law from Planck’s Law</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law from Planck’s Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-reileigh_jeans" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Derivation of the Reileigh-Jeans Law from Plank’s Law:</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Photoelectric Effect</span></a></div>
@@ -161,7 +168,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-einstein_explanation" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Einstein’s Explanation</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-compton_effect" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Momentum of a Photon</span></a></div>
-<ul id="ptx-toc-group-subsec-compton_effect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-compton_effect" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title"></span></a></div></li></ul>
+<ul id="ptx-toc-group-subsec-compton_effect" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsubsec-compton_effect" class="internal"><span class="codenumber">2.2.2.1</span> <span class="title">The Compton Effect</span></a></div></li></ul>
 </li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-matter_waves" class="internal"><span class="codenumber">2.2.3</span> <span class="title">Matter Waves</span></a></div>
@@ -224,7 +231,7 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Section Title</span></a></div>
+<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Orbital Magnetic Moment</span></a></div>
 <ul id="ptx-toc-group-sec-IV_OMM" class="structural toc-item-list">
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-bohr-magneton" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Bohr Magneton</span></a></div>
@@ -253,6 +260,7 @@ eBookConfig.enable_chatcodes =  false;
 </ul>
 </li>
 <li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Chapter Title</span></a></div></li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-VI_labs.html" class="internal"><span class="codenumber">6</span> <span class="title">Laboratory Experiments</span></a></div></li>
 <li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
 </ul></nav></div>
 <main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="chapter" id="ch-II_wave_particle">
@@ -266,7 +274,7 @@ eBookConfig.enable_chatcodes =  false;
 <li><a href="ex_II.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Exercise 2</span></a></li>
 </ul></nav><div class="autopermalink" aria-hidden="true" data-description="Chapter 2: Wave-Particle Duality"><a tabindex="-1" href="#ch-II_wave_particle" title="Copy heading and permalink for Chapter 2: Wave-Particle Duality" aria-label="Copy heading and permalink for Chapter 2: Wave-Particle Duality">🔗</a></div></section></div>
 <div id="ptx-content-footer" class="ptx-content-footer">
-<a class="previous-button button" href="sec-I_relativity.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-II_wave_particle-2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+<a class="previous-button button" href="ex_I.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="ch-II_wave_particle-2.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">

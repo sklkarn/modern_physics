@@ -19,6 +19,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+</style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
 hasWebworkReps: false,
@@ -112,7 +115,7 @@ eBookConfig.enable_chatcodes =  false;
 <legend>Assistive technologies</legend>
 <label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
 </fieldset>
-<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ch-V_nuclear_physics.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-V_nuclear_physics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-section-name.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ch-V_nuclear_physics.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-V_nuclear_physics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-V_binding_energy.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
@@ -124,49 +127,202 @@ eBookConfig.enable_chatcodes =  false;
 <div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
 <li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="ch-I_class_review.html" class="internal"><span class="codenumber">1</span> <span class="title">Chapter Title</span></a></div>
+<div class="toc-title-box"><a href="ch-I_class_review.html" class="internal"><span class="codenumber">1</span> <span class="title">Review of Classical Physics</span></a></div>
 <ul id="ptx-toc-group-ch-I_class_review" class="structural toc-item-list">
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-I_class_review-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Section Title</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Inadequacy of Classical Physics</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-I_relativity.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Relativity</span></a></div>
+<ul id="ptx-toc-group-sec-I_relativity" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-gallilian_transform" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gallilian Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-lorentz_transform" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Lorentz Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-I_relativity.html#subsec-time_dialation" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Time Dialation</span></a></div>
+<ul id="ptx-toc-group-subsec-time_dialation" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-proper_time" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Proper Time</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-twin_paradox" class="internal"><span class="codenumber">1.2.3.2</span> <span class="title">Twin Paradox</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-length_contraction" class="internal"><span class="codenumber">1.2.3.3</span> <span class="title">Length Contraction:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-special_relativity" class="internal"><span class="codenumber">1.2.3.4</span> <span class="title">Special Relativity</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-relativistic_energy" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Relativistic Energy and Momentum</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_I.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercise 1</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="ch-II_wave_particle.html" class="internal"><span class="codenumber">2</span> <span class="title">Chapter Title</span></a></div>
+<div class="toc-title-box"><a href="ch-II_wave_particle.html" class="internal"><span class="codenumber">2</span> <span class="title">Wave-Particle Duality</span></a></div>
 <ul id="ptx-toc-group-ch-II_wave_particle" class="structural toc-item-list">
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-II_wave_particle-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Section Title</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_BBR.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Blackbody Radiation</span></a></div>
+<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law from Planck’s Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-reileigh_jeans" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Derivation of the Reileigh-Jeans Law from Plank’s Law:</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_photo_ee.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Photoelectric Effect</span></a></div>
+<ul id="ptx-toc-group-sec-II_photo_ee" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-einstein_explanation" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Einstein’s Explanation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-compton_effect" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Momentum of a Photon</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-II_compton_e.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Compton Effect</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_matter_waves.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matter Waves</span></a></div>
+<ul id="ptx-toc-group-sec-II_matter_waves" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-wavelengths_of_matter" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Wavelengths of Matter</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-electron-diffraction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Electron Diffraction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-wave-particle-duality" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Wave-Particle Duality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_uncertainty_p.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Uncertainty Principle</span></a></div>
+<ul id="ptx-toc-group-sec-II_uncertainty_p" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_uncertainty_p.html#subsec-wave-particle-summary" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Summary of Wave-Particle Duality</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_II.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercise 2</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="ch-III_quantum.html" class="internal"><span class="codenumber">3</span> <span class="title">Chapter Title</span></a></div>
+<div class="toc-title-box"><a href="ch-III_quantum.html" class="internal"><span class="codenumber">3</span> <span class="title">Quantum Mechanics</span></a></div>
 <ul id="ptx-toc-group-ch-III_quantum" class="structural toc-item-list">
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-III_quantum-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Section Title</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III_wave_function.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Wave Function</span></a></div>
+<ul id="ptx-toc-group-sec-III_wave_function" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-expectation_values_and_operators" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Expectation Values and Operators</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-superposition" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Superposition of Stationary States</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-free_particle" class="internal"><span class="codenumber">3.1.3</span> <span class="title">A Free Particle and Its Plane Waves</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III_schrodinger_eq.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Schrodinger Equation</span></a></div>
+<ul id="ptx-toc-group-sec-III_schrodinger_eq" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_schrodinger_eq.html#subsec-stationary_states" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Stationary States</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_III.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Exercise 3</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
-<div class="toc-title-box"><a href="ch-IV_atomic_structure.html" class="internal"><span class="codenumber">4</span> <span class="title">Chapter Title</span></a></div>
+<div class="toc-title-box"><a href="ch-IV_atomic_structure.html" class="internal"><span class="codenumber">4</span> <span class="title">Atomic Structure</span></a></div>
 <ul id="ptx-toc-group-ch-IV_atomic_structure" class="structural toc-item-list">
 <li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-IV_atomic_structure-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Section Title</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_electron_config.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Quantum Numbers</span></a></div>
+<ul id="ptx-toc-group-sec-IV_electron_config" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_electron_config.html#subsec-electron_config" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Electron Configurations</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Hydrogen Atom</span></a></div>
+<ul id="ptx-toc-group-sec-IV_H_atom" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-spectral_lines" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Spectral Lines:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-bohr_model" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Bohr Model</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr_model" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-deriv_Ridburg_constant" class="internal"><span class="codenumber">4.2.2.1</span> <span class="title">Derivation of Rydberg Constant</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-bohr_limit" class="internal"><span class="codenumber">4.2.2.2</span> <span class="title">Limitations of the Bohr Model</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-Quantum_hydrogen_atom" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The Quantum Mechanical Hydrogen Atom</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-fine_struc" class="internal"><span class="codenumber">4.2.4</span> <span class="title">Fine Structure and Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-fine_struc" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-selection" class="internal"><span class="codenumber">4.2.4.1</span> <span class="title">Transitions and Selection Rules</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Orbital Magnetic Moment</span></a></div>
+<ul id="ptx-toc-group-sec-IV_OMM" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-bohr-magneton" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Bohr Magneton</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr-magneton" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-g-factor" class="internal"><span class="codenumber">4.3.1.1</span> <span class="title">The Orbital g-Factor</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-omha" class="internal"><span class="codenumber">4.3.1.2</span> <span class="title">Orbital Magnetic Moment of the Hydrogen Atom</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-zeeman_effect" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Zeeman Effect</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-aze" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Anomalous Zeeman Effect</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_spin.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Electron Spin</span></a></div>
+<ul id="ptx-toc-group-sec-IV_spin" class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_spin.html#subsec-discovery_spin" class="internal"><span class="codenumber">4.4.1</span> <span class="title">The Discovery of Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-discovery_spin" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-sam" class="internal"><span class="codenumber">4.4.1.1</span> <span class="title">Spin Angular Momentum and Its Magnetic Moment</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-smf" class="internal"><span class="codenumber">4.4.1.2</span> <span class="title">Spin in a Magnetic Field</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-soi" class="internal"><span class="codenumber">4.4.1.3</span> <span class="title">spin-orbit interaction</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-fsH" class="internal"><span class="codenumber">4.4.1.4</span> <span class="title">The Fine Structure of Hydrogen</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_IV.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Exercise 4</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter contains-active">
-<div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Chapter Title</span></a></div>
+<div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Nuclear Physics</span></a></div>
 <ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-V_nuclear_physics">
 <li class="toc-item toc-introduction active"><div class="toc-title-box"><a href="ch-V_nuclear_physics-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
-<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Section Title</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-V_binding_energy.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Binding Energy</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-V_radioactivity.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Radioactivity</span></a></div>
+<ul id="ptx-toc-group-sec-V_radioactivity" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#subsec-radioactive_decay_law" class="internal"><span class="codenumber">5.2.1</span> <span class="title">Radioactive Decay Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#sec-V_radioactivity-4" class="internal"><span class="codenumber">5.2.2</span> <span class="title">Half-Life</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#subsec-radioactive_dating" class="internal"><span class="codenumber">5.2.3</span> <span class="title">Radioactive Dating</span></a></div></li>
 </ul>
 </li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-V_nuclear_reaction.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Nuclear Reactions</span></a></div>
+<ul id="ptx-toc-group-sec-V_nuclear_reaction" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_nuclear_reaction.html#sec-V_nuclear_reaction-3" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Effects of Radiation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_nuclear_reaction.html#subsec_7nreact" class="internal"><span class="codenumber">5.3.2</span> <span class="title">Nuclear Reactor</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-VI_labs.html" class="internal"><span class="codenumber">6</span> <span class="title">Laboratory Experiments</span></a></div></li>
 <li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
 </ul></nav></div>
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="introduction" id="ch-V_nuclear_physics-2"><h1 class="heading">Introduction</h1>
-<div class="para" id="ch-V_nuclear_physics-2-1">Text before the first section.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ch-V_nuclear_physics-2-1">Nuclear physics studies the structure, stability, and reactions of atomic nuclei made of protons and neutrons (collectively called nucleons). Nucleons occupy a volume roughly <span class="process-math">\(10^{-15}\text{ m}=1\text{ fm}\)</span> across about <span class="process-math">\(100,000\)</span> times smaller than the surrounding electron cloud yet they hold more than <span class="process-math">\(99.9\%\)</span> of an atom’s mass. Protons and neutrons have approximately the same mass, but protons carry one unit of positive charge and neutrons carry no charge.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="external/nucleus.jpeg" class="contained"></div>
+<div class="para logical" id="ch-V_nuclear_physics-2-3">
+<div class="para">A nuclide is written in standard isotopic notation as:</div>
+<div class="displaymath process-math" id="ch-V_nuclear_physics-2-3-1">
+\begin{equation*}
+{}_{Z}^{A}\text{X}
+\end{equation*}
+</div>
+<div class="para">
+<span class="process-math">\(Z\)</span> (Atomic number): Number of protons in the nucleus; defines the chemical element and symbol <span class="process-math">\(\text{X}\text{.}\)</span> <span class="process-math">\(A\)</span> (Mass number): Total number of nucleons (<span class="process-math">\(A = Z + N\)</span>). <span class="process-math">\(N\)</span> (Neutron number): Number of neutrons (<span class="process-math">\(N = A - Z\)</span>). The nucleons are held together by the strong nuclear force. Strong nuclear force is a very short-range attractive force that acts between nucleons and helps keep the nucleus from flying apart due to the repulsive force of the positively charged protons. The different number of neutrons in a nucleus of the same element forms the isotopes <em class="emphasis">isotopes</em> of the atom.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ch-V_nuclear_physics-2-4">
+<ul class="disc" id="ch-V_nuclear_physics-2-4-1">
+<li id="ch-V_nuclear_physics-2-4-1-1">
+<div class="para" id="ch-V_nuclear_physics-2-4-1-1-1">Isotopes: Same <span class="process-math">\(Z\text{,}\)</span> different <span class="process-math">\(N\)</span> (same element, different mass).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch-V_nuclear_physics-2-4-1-2">
+<div class="para" id="ch-V_nuclear_physics-2-4-1-2-1">Isobars: Same <span class="process-math">\(A\text{,}\)</span> different <span class="process-math">\(Z\)</span> and <span class="process-math">\(N\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="ch-V_nuclear_physics-2-4-1-3">
+<div class="para" id="ch-V_nuclear_physics-2-4-1-3-1">Isotones: Same <span class="process-math">\(N\text{,}\)</span> different <span class="process-math">\(Z\)</span> and <span class="process-math">\(A\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ch-V_nuclear_physics-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
-<a class="previous-button button" href="ch-V_nuclear_physics.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-section-name.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+<a class="previous-button button" href="ch-V_nuclear_physics.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-V_binding_energy.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">

@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Radioactivity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta property="og:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta property="book:title" content="Modern Physics: Relativity and Quantum Mechanics">
+<meta name="twitter:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta property="og:description" content="A simple string (no markup is allowed) to describe your book.">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.5';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="changeme" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="modern_physics.html"><span class="title">Modern Physics</span> <span class="subtitle">Relativity and Quantum Mechanics</span></a></div>
+<p class="byline">Sunil Karna</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-V_binding_energy.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-V_nuclear_physics.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-V_nuclear_reaction.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-I_class_review.html" class="internal"><span class="codenumber">1</span> <span class="title">Review of Classical Physics</span></a></div>
+<ul id="ptx-toc-group-ch-I_class_review" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-I_class_review-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-section-name.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Inadequacy of Classical Physics</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-I_relativity.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Relativity</span></a></div>
+<ul id="ptx-toc-group-sec-I_relativity" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-gallilian_transform" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Gallilian Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-lorentz_transform" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Lorentz Transformation:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-I_relativity.html#subsec-time_dialation" class="internal"><span class="codenumber">1.2.3</span> <span class="title">Time Dialation</span></a></div>
+<ul id="ptx-toc-group-subsec-time_dialation" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-proper_time" class="internal"><span class="codenumber">1.2.3.1</span> <span class="title">Proper Time</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-twin_paradox" class="internal"><span class="codenumber">1.2.3.2</span> <span class="title">Twin Paradox</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-length_contraction" class="internal"><span class="codenumber">1.2.3.3</span> <span class="title">Length Contraction:</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsubsec-special_relativity" class="internal"><span class="codenumber">1.2.3.4</span> <span class="title">Special Relativity</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I_relativity.html#subsec-relativistic_energy" class="internal"><span class="codenumber">1.2.4</span> <span class="title">Relativistic Energy and Momentum</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_I.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercise 1</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-II_wave_particle.html" class="internal"><span class="codenumber">2</span> <span class="title">Wave-Particle Duality</span></a></div>
+<ul id="ptx-toc-group-ch-II_wave_particle" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-II_wave_particle-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_BBR.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Blackbody Radiation</span></a></div>
+<ul id="ptx-toc-group-sec-II_BBR" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-ws_law_derivation" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Derivation of Wien’s Law from Planck’s Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_BBR.html#subsec-reileigh_jeans" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Derivation of the Reileigh-Jeans Law from Plank’s Law:</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_photo_ee.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Photoelectric Effect</span></a></div>
+<ul id="ptx-toc-group-sec-II_photo_ee" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-einstein_explanation" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Einstein’s Explanation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_photo_ee.html#subsec-compton_effect" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Momentum of a Photon</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-II_compton_e.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Compton Effect</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_matter_waves.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Matter Waves</span></a></div>
+<ul id="ptx-toc-group-sec-II_matter_waves" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-wavelengths_of_matter" class="internal"><span class="codenumber">2.4.1</span> <span class="title">Wavelengths of Matter</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-electron-diffraction" class="internal"><span class="codenumber">2.4.2</span> <span class="title">Electron Diffraction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_matter_waves.html#subsec-wave-particle-duality" class="internal"><span class="codenumber">2.4.3</span> <span class="title">Wave-Particle Duality</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-II_uncertainty_p.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Uncertainty Principle</span></a></div>
+<ul id="ptx-toc-group-sec-II_uncertainty_p" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-II_uncertainty_p.html#subsec-wave-particle-summary" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Summary of Wave-Particle Duality</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_II.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Exercise 2</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-III_quantum.html" class="internal"><span class="codenumber">3</span> <span class="title">Quantum Mechanics</span></a></div>
+<ul id="ptx-toc-group-ch-III_quantum" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-III_quantum-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III_wave_function.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Wave Function</span></a></div>
+<ul id="ptx-toc-group-sec-III_wave_function" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-expectation_values_and_operators" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Expectation Values and Operators</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-superposition" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Superposition of Stationary States</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_wave_function.html#subsec-free_particle" class="internal"><span class="codenumber">3.1.3</span> <span class="title">A Free Particle and Its Plane Waves</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III_schrodinger_eq.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Schrodinger Equation</span></a></div>
+<ul id="ptx-toc-group-sec-III_schrodinger_eq" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III_schrodinger_eq.html#subsec-stationary_states" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Stationary States</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_III.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Exercise 3</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-IV_atomic_structure.html" class="internal"><span class="codenumber">4</span> <span class="title">Atomic Structure</span></a></div>
+<ul id="ptx-toc-group-ch-IV_atomic_structure" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-IV_atomic_structure-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_electron_config.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Quantum Numbers</span></a></div>
+<ul id="ptx-toc-group-sec-IV_electron_config" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_electron_config.html#subsec-electron_config" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Electron Configurations</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Hydrogen Atom</span></a></div>
+<ul id="ptx-toc-group-sec-IV_H_atom" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-spectral_lines" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Spectral Lines:</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-bohr_model" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Bohr Model</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr_model" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-deriv_Ridburg_constant" class="internal"><span class="codenumber">4.2.2.1</span> <span class="title">Derivation of Rydberg Constant</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-bohr_limit" class="internal"><span class="codenumber">4.2.2.2</span> <span class="title">Limitations of the Bohr Model</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-Quantum_hydrogen_atom" class="internal"><span class="codenumber">4.2.3</span> <span class="title">The Quantum Mechanical Hydrogen Atom</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_H_atom.html#subsec-fine_struc" class="internal"><span class="codenumber">4.2.4</span> <span class="title">Fine Structure and Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-fine_struc" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_H_atom.html#subsubsec-selection" class="internal"><span class="codenumber">4.2.4.1</span> <span class="title">Transitions and Selection Rules</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_OMM.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Orbital Magnetic Moment</span></a></div>
+<ul id="ptx-toc-group-sec-IV_OMM" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-bohr-magneton" class="internal"><span class="codenumber">4.3.1</span> <span class="title">Bohr Magneton</span></a></div>
+<ul id="ptx-toc-group-subsec-bohr-magneton" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-g-factor" class="internal"><span class="codenumber">4.3.1.1</span> <span class="title">The Orbital g-Factor</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsubsec-omha" class="internal"><span class="codenumber">4.3.1.2</span> <span class="title">Orbital Magnetic Moment of the Hydrogen Atom</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-zeeman_effect" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Zeeman Effect</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-IV_OMM.html#subsec-aze" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Anomalous Zeeman Effect</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-IV_spin.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Electron Spin</span></a></div>
+<ul id="ptx-toc-group-sec-IV_spin" class="structural toc-item-list"><li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-IV_spin.html#subsec-discovery_spin" class="internal"><span class="codenumber">4.4.1</span> <span class="title">The Discovery of Spin</span></a></div>
+<ul id="ptx-toc-group-subsec-discovery_spin" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-sam" class="internal"><span class="codenumber">4.4.1.1</span> <span class="title">Spin Angular Momentum and Its Magnetic Moment</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-smf" class="internal"><span class="codenumber">4.4.1.2</span> <span class="title">Spin in a Magnetic Field</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-soi" class="internal"><span class="codenumber">4.4.1.3</span> <span class="title">spin-orbit interaction</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-IV_spin.html#subsubsec-fsH" class="internal"><span class="codenumber">4.4.1.4</span> <span class="title">The Fine Structure of Hydrogen</span></a></div></li>
+</ul>
+</li></ul>
+</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_IV.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Exercise 4</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-V_nuclear_physics.html" class="internal"><span class="codenumber">5</span> <span class="title">Nuclear Physics</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-V_nuclear_physics">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-V_nuclear_physics-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-V_binding_energy.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Binding Energy</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-V_radioactivity.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Radioactivity</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-V_radioactivity">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#subsec-radioactive_decay_law" class="internal"><span class="codenumber">5.2.1</span> <span class="title">Radioactive Decay Law</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#sec-V_radioactivity-4" class="internal"><span class="codenumber">5.2.2</span> <span class="title">Half-Life</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_radioactivity.html#subsec-radioactive_dating" class="internal"><span class="codenumber">5.2.3</span> <span class="title">Radioactive Dating</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-V_nuclear_reaction.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Nuclear Reactions</span></a></div>
+<ul id="ptx-toc-group-sec-V_nuclear_reaction" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_nuclear_reaction.html#sec-V_nuclear_reaction-3" class="internal"><span class="codenumber">5.3.1</span> <span class="title">Effects of Radiation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-V_nuclear_reaction.html#subsec_7nreact" class="internal"><span class="codenumber">5.3.2</span> <span class="title">Nuclear Reactor</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="ch-VI_labs.html" class="internal"><span class="codenumber">6</span> <span class="title">Laboratory Experiments</span></a></div></li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-V_radioactivity">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Radioactivity</span>
+</h1>
+<section class="introduction" id="sec-V_radioactivity-2">
+<div class="para" id="sec-V_radioactivity-2-1">Some isotopes are stable and do not undergo radioactive decay, while others are radioactive and decay over time. Age of rocks, fossils, and evolution of the universe can be determined by using isotopes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-V_radioactivity-2-2">There are over 3,000 known isotopes in the periodic table, but not all of them are naturally occurring. Some isotopes are stable and do not undergo radioactive decay, while others are radioactive and decay over time. The number of isotopes of an element can vary greatly, with some elements having only one or two isotopes, while others have many. The lightest element <em class="alert">hydrogen</em> has three isotopes <a href="sec-V_radioactivity.html#fig-isotope" class="xref" data-knowl="./knowl/xref/fig-isotope.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.1">Figure 5.2.1</a>. They are Hydrogen: <span class="process-math">\({}_1^1H\text{,}\)</span> Deuterium: <span class="process-math">\({}_1^2H\text{,}\)</span> and Tritium: <span class="process-math">\({}_1^3H\text{.}\)</span> <dfn class="terminology">Heavy water</dfn> is a type of water molecule that contains a heavier isotope of hydrogen, deuterium (H-2) instead of the common hydrogen isotope (H-1). Heavy water has the same chemical properties as regular water <span class="process-math">\((H_2O)\text{,}\)</span> but its physical properties, such as boiling and melting points, are slightly different. Heavy water is used in various industrial and scientific applications, including nuclear reactors, where it serves as a moderator to slow down the speed of neutrons in the reactor core.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-isotope"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/Hisotope.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><code class="code-inline tex2jax_ignore">The isotopes of hydrogen</code><div class="autopermalink" aria-hidden="true" data-description="Figure 5.2.1"><a tabindex="-1" href="#fig-isotope" title="Copy heading and permalink for Figure 5.2.1" aria-label="Copy heading and permalink for Figure 5.2.1">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="sec-V_radioactivity-2-4">Carbon is an element that has several isotopes. Some of them are carbon-12 (or, <span class="process-math">\({}_6^{12}C\)</span>) and carbon-13 (or, <span class="process-math">\({}_6^{13}C\)</span>), and carbon-14 (or, <span class="process-math">\({}_6^{14}C\)</span>). Carbon-12 and carbon-13, are naturally occurring isotopes and make up the majority of carbon on Earth. Carbon-12, has 6 protons and 6 neutrons and is the most abundant in nature. Carbon-12 is considered the standard for atomic mass. Carbon-13, has 6 protons and 7 neutrons and is a stable isotope. Carbon-13 makes up about 1% of the total carbon on Earth. Carbon-14 is a naturally occurring isotope that is produced in the Earth’s atmosphere through cosmic radiation and is taken up by living organisms. It is used in the radiocarbon dating method to determine the age of organic materials and is an important tool in archaeology and other fields.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-V_radioactivity-2-5">Radioactivity  is the process of spontaneous decay of an atomic nucleus. In this process, an unstable nucleus breaks apart into smaller and more stable nuclei. This process releases energy in the form of ionizing radiation, including alpha particles, beta particles, and gamma rays. Some radioactive isotopes are naturally occurring, while others can be produced artificially, for example, in nuclear reactors. Radioactivity plays many applications in medicine (e.g., medical imaging, cancer treatment), energy production (e.g., nuclear power plants), and research (e.g., dating of rocks and artifacts). Since radiactivity releases harmful radiation along with energy, it may cause harmful effect to health. Hence, it could be handled very carefully and responsibly. Radioactivity occurs due to the weak nuclear force, which is responsible for beta decay, where a neutron in the nucleus decays into a proton, an electron, and an electron antineutrino. Due to the weak nuclear force a neutron is converted into a proton by emitting beta particle which changes the atomic number of the atom and the identity of the element. However, radioactivities like alpha decay and gamma decay are not directly related to the weak nuclear force. Alpha decay is caused by the strong nuclear force, which holds the nucleus together, while gamma decay is a result of a change in the energy level of the nucleus.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-V_radioactivity-2-6">
+<div class="para">In <dfn class="terminology">radioactive decay</dfn> process different kinds of elements form due to emission of different particles or rays such as</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="sec-V_radioactivity-2-6-2">
+<li id="sec-V_radioactivity-2-6-2-1">
+<div class="para logical" id="sec-V_radioactivity-2-6-2-1-1">
+<div class="para">Alpha (<span class="process-math">\(\alpha\)</span>) particle emission: <span class="process-math">\(\alpha\)</span> particle is a helium nucleus and is positively charged particle. In  <span class="process-math">\(\alpha\)</span> decay a nucleus emits an alpha particle, which consists of two protons and two neutrons. For example: thorium (Th) decayes into radium (Ra) by emitting alpha particle:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-raddecay.html" id="sec-V_radioactivity-2-6-2-1-1-4">
+\begin{equation*}
+{}_{90}^{232}Th \longrightarrow {}_{88}^{228}Ra + {}_2^{4}He 
+\end{equation*}
+</div>
+<div class="para">This results in a decrease in the atomic number of the nucleus by two and transforms the nucleus into a different element. Alpha decay occurs when the nucleus has too many protons and is not stable, and it releases energy in the form of the alpha particle to reach a more stable configuration. Alpha particles have a large mass and a low velocity, and they can be stopped by a sheet of paper or a few centimeters of air <a href="sec-V_radioactivity.html#fig-raddecay" class="xref" data-knowl="./knowl/xref/fig-raddecay.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.2">Figure 5.2.2</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="sec-V_radioactivity-2-6-2-2">
+<div class="para logical" id="sec-V_radioactivity-2-6-2-2-1">
+<div class="para">Beta (<span class="process-math">\(\beta\)</span>) particle emission: <span class="process-math">\(\beta\)</span> particle is similar to electron and hence holds negative charge. In <span class="process-math">\(\beta\)</span> decay a nucleus emits a high-energy electron or positron, also known as a beta particle. This results in a change in the number of protons in the nucleus and transforms the nucleus into a different element. For example: carbon (C-14) decayes into nitrogen (N-14) by emitting beta particle:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-raddecay.html" id="sec-V_radioactivity-2-6-2-2-1-4">
+\begin{equation*}
+{}_{6}^{14}C \longrightarrow {}_{7}^{14}N + {}_{-1}^{0}e 
+\end{equation*}
+</div>
+<div class="para">Similarly, neutron turns into proton in beta decay:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-raddecay.html" id="sec-V_radioactivity-2-6-2-2-1-5">
+\begin{equation*}
+{}_{0}^{1}n \longrightarrow {}_{1}^{1}p + {}_{-1}^{0}e 
+\end{equation*}
+</div>
+<div class="para">There are two types of beta decay: beta minus decay (emission of an electron) and beta plus decay (emission of a positron). In beta minus decay, a neutron in the nucleus decays into a proton, an electron, and an electron antineutrino. In beta plus decay, a proton decays into a neutron, a positron, and an electron neutrino. Beta decay is one of the three common types of radioactive decay, along with alpha decay and gamma decay. Beta particles have a low mass and a high velocity, and they can penetrate sheets of paper and even thin sheet of aluminum foil <a href="sec-V_radioactivity.html#fig-raddecay" class="xref" data-knowl="./knowl/xref/fig-raddecay.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.2">Figure 5.2.2</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="sec-V_radioactivity-2-6-2-3">
+<div class="para logical" id="sec-V_radioactivity-2-6-2-3-1">
+<div class="para">Gamma (<span class="process-math">\(\gamma\)</span>) rays emission: <span class="process-math">\(\gamma\)</span> ray is an electromagnetic radiation of very high energy and is neutral to the charge. If the nucleus is unstable due to access amount of energy then it releases <span class="process-math">\(\gamma\)</span> rays. The composition of nucleus does not change due to gamma radiation emissioin. For example: high energetic Pb turns into low energetic Pb in gamma radiation:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-raddecay.html" id="sec-V_radioactivity-2-6-2-3-1-4">
+\begin{equation*}
+{}_{82}^{204}Pb^* \longrightarrow {}_{82}^{204}Pb + \gamma 
+\end{equation*}
+</div>
+<div class="para">
+<details class="ptx-footnote" aria-live="polite" id="sec-V_radioactivity-2-6-2-3-1-5"><summary class="ptx-footnote__number" title="Footnote 5.2.1"><sup> 1 </sup></summary>
+<div class="ptx-footnote__contents" id="sec-V_radioactivity-2-6-2-3-1-5">star symbol indicates excited lead nucleus.
+</div></details> Gamma rays have no rest mass and travel with the velocity of light and hence penetrate even thick plate of lead <a href="sec-V_radioactivity.html#fig-raddecay" class="xref" data-knowl="./knowl/xref/fig-raddecay.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.2">Figure 5.2.2</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+<li id="sec-V_radioactivity-2-6-2-4">
+<div class="para logical" id="sec-V_radioactivity-2-6-2-4-1">
+<div class="para">Electron (<span class="process-math">\(e^{-}\)</span>) Capture: it is another type of radioactive decay in which an inner orbital electron is captured by the nucleus and transforms into a neutron, resulting in a decrease in the atomic number of the nucleus by one and the transformation of the nucleus into a different element. For example: flourine (F) turns into oxygen (O) due to</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-2-6-2-4-1-2">
+\begin{equation*}
+{}_{1}^{1}p + {}_{-1}^{0}e \longrightarrow {}_{0}^{1}n + \nu 
+\end{equation*}
+</div>
+<div class="para">Another example is</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-2-6-2-4-1-3">
+\begin{equation*}
+{}_{92}^{231}U + {}^0_{-1}e \longrightarrow {}_{91}^{231}Pa + \nu 
+\end{equation*}
+</div>
+<div class="para">The captured electron combines with a proton to form a neutron, which remains inside the nucleus. This process releases energy in the form of gamma rays or X-rays. Electron capture is different from beta decay, which involves the emission of a beta particle (an electron or a positron).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item d"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-4" title="Copy heading and permalink for Item d" aria-label="Copy heading and permalink for Item d">🔗</a></div>
+</li>
+<li id="sec-V_radioactivity-2-6-2-5">
+<div class="para logical" id="sec-V_radioactivity-2-6-2-5-1">
+<div class="para">Positron <span class="process-math">\(e^{+}\)</span> Emission: it is also known as beta plus decay, is a type of radioactive decay in which a nucleus emits a positron, which is the antiparticle of an electron. Positron emission occurs when a nucleus has too many protons and is not stable, and it releases energy in the form of the positron to reach a more stable configuration. For example: flourine (F) turns into oxygen (O) due to positron emission:</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-2-6-2-5-1-2">
+\begin{equation*}
+{}_{9}^{17}F \longrightarrow {}_{8}^{17}O + {}_{+1}^0e 
+\end{equation*}
+</div>
+<div class="para">The emitted positron quickly combines with an electron in the material, annihilating both particles and producing gamma rays. Positron emission is one of the three common types of radioactive decay, along with alpha decay and beta decay. In positron emission, a proton inside the nucleus decays into a neutron, a positron, and an electron neutrino. This results in a decrease in the atomic number of the nucleus by one and the transformation of the nucleus into a different element.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item e"><a tabindex="-1" href="#sec-V_radioactivity-2-6-2-5" title="Copy heading and permalink for Item e" aria-label="Copy heading and permalink for Item e">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-raddecay"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/raddecay.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><code class="code-inline tex2jax_ignore">Strength of alpha particles, beta particles, and gamma rays</code><div class="autopermalink" aria-hidden="true" data-description="Figure 5.2.2"><a tabindex="-1" href="#fig-raddecay" title="Copy heading and permalink for Figure 5.2.2" aria-label="Copy heading and permalink for Figure 5.2.2">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="sec-V_radioactivity-2-8">The electrical properties of these three types of radiation are investigated by passing them through a uniform magnetic field, the paths of the particles are deflected according to their charge and mass. Alpha particles, being positively charged and relatively heavy, are deflected the least. Beta particles, which are electrons or positrons, are deflected more due to their smaller mass and charge. Gamma rays, being electrically neutral, are not deflected at all.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/radioactivity_B.png" class="contained"></div>
+<div class="para" id="sec-V_radioactivity-2-10">The magnetic Lorentz force <span class="process-math">\(\mathbf{F}= q(\mathbf{v}\times \mathbf{B})\)</span> determines how radiation bends in a magnetic field depending on charge sign, velocity <span class="process-math">\(\mathbf{v}\text{,}\)</span> and field direction <span class="process-math">\(\mathbf{B}\text{.}\)</span> Once the rays were identified, each radiation type mapped to a distinct particle or photon: Alpha (<span class="process-math">\(\alpha\)</span>) particles: Positively charged helium nuclei (<span class="process-math">\({}_{2}^{4}\text{He}^{2+}\)</span>), which experience a magnetic force in the positive-charge direction for a given <span class="process-math">\(\mathbf{v}\times \mathbf{B}\text{.}\)</span> Beta (<span class="process-math">\(\beta\)</span>) particles: Include both <span class="process-math">\(\beta^{-}\)</span> (electrons, charge <span class="process-math">\(-e\)</span>) and <span class="process-math">\(\beta^{+}\)</span> (positrons or antielectrons, charge <span class="process-math">\(+e\)</span>), so opposite signs deflect in opposite directions under the same magnetic field. Gamma (<span class="process-math">\(\gamma\)</span>) rays: High-energy photons with zero electric charge (<span class="process-math">\(q = 0\)</span>), so <span class="process-math">\(\mathbf{F}= \mathbf{0}\)</span> and they pass straight through undeflected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-2-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-radioactive_decay_law">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Radioactive Decay Law</span>
+</h2>
+<div class="para logical" id="subsec-radioactive_decay_law-2">
+<div class="para">The radioactive decay law describes the rate at which unstable nuclei transform into stable ones. The decay rate is proportional to the number of original (undecayed) nuclei <span class="process-math">\(N\)</span> in a substance. The number of nuclei lost to decay, in time interval <span class="process-math">\(dt\text{,}\)</span> is written as:</div>
+<div class="displaymath process-math" id="subsec-radioactive_decay_law-2-3">
+\begin{equation*}
+dN = -\lambda N dt
+\end{equation*}
+</div>
+<div class="para">or,</div>
+<div class="displaymath process-math" id="subsec-radioactive_decay_law-2-4">
+\begin{equation*}
+\frac{dN}{N} = -\lambda dt \\
+\int \frac{dN}{N} = -\lambda \int dt \\
+\ln N = -\lambda t + C \\
+N = e^{-\lambda t + C} \\
+N = e^C e^{-\lambda t} \\
+N = N_0 e^{-\lambda t} 
+\end{equation*}
+</div>
+<div class="para">It states that the probability of decay of a nucleus is constant over time, leading to an exponential decrease in the number of undecayed nuclei. where <span class="process-math">\(N(t)\)</span> is the number of undecayed nuclei at time <span class="process-math">\(t\text{,}\)</span> <span class="process-math">\(N_0\)</span> is the initial number of nuclei, and <span class="process-math">\(\lambda\)</span> is the decay constant, which is specific to each radioactive isotope.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_decay_law-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-radioactive_decay_law-3">
+<div class="para">The activity <span class="process-math">\(A\)</span> is defined as the magnitude of the decay rate, or</div>
+<div class="displaymath process-math" id="subsec-radioactive_decay_law-3-2">
+\begin{equation*}
+A = -\frac{dN}{dt} = \lambda N  = \lambda N_0 e^{-\lambda t} \\
+\therefore \, A =  A_0 e^{-\lambda t} 
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_decay_law-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/activity.png" class="contained"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 5.2.1: Radioactive Decay Law"><a tabindex="-1" href="#subsec-radioactive_decay_law" title="Copy heading and permalink for Subsection 5.2.1: Radioactive Decay Law" aria-label="Copy heading and permalink for Subsection 5.2.1: Radioactive Decay Law">🔗</a></div>
+</section>
+<section class="subsection" id="sec-V_radioactivity-4">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Half-Life</span>
+</h2>
+<div class="para" id="sec-V_radioactivity-4-2">The rate at which a radioactive isotope disintegrates is known as its <dfn class="terminology">half-life</dfn>,  which is the time it takes for half of the radioactive material to decay. The half-life of a radioactive isotope determines its stability and the length of time it can be used for various purposes, such as medical treatments or energy production. The <a href="sec-V_radioactivity.html#fig-hlife" class="xref" data-knowl="./knowl/xref/fig-hlife.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.3">Figure 5.2.3</a> representing the amount or number of atoms in a radioactive substance remains every after one half-life. For example, in second figure of <a href="sec-V_radioactivity.html#fig-hlife" class="xref" data-knowl="./knowl/xref/fig-hlife.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.2.3">Figure 5.2.3</a>, half-life of any one radiactive substance is 50 years, so half of the total number of atoms or its half amount  disintegrate (decay) into new substances in every one half life.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig-hlife">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:52.6315789473684% 42.1052631578947%;column-gap:5%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig-hlife-2-1"><div class="image-box"><img src="external/hlife1.png" class="contained"></div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Remaining amount per Half-Life<div class="autopermalink" aria-hidden="true" data-description="Figure 5.2.3(a)"><a tabindex="-1" href="#fig-hlife-2-1" title="Copy heading and permalink for Figure 5.2.3(a)" aria-label="Copy heading and permalink for Figure 5.2.3(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig-hlife-2-2"><div class="image-box"><img src="external/hlife2.png" class="contained"></div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span>% of atoms remaining<div class="autopermalink" aria-hidden="true" data-description="Figure 5.2.3(b)"><a tabindex="-1" href="#fig-hlife-2-2" title="Copy heading and permalink for Figure 5.2.3(b)" aria-label="Copy heading and permalink for Figure 5.2.3(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Half life of nuclides<div class="autopermalink" aria-hidden="true" data-description="Figure 5.2.3"><a tabindex="-1" href="#fig-hlife" title="Copy heading and permalink for Figure 5.2.3" aria-label="Copy heading and permalink for Figure 5.2.3">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="sec-V_radioactivity-4-4">
+<div class="para">The remaining amount of substance <span class="process-math">\(N\)</span> can be determined by the following formula</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-4-2">
+\begin{equation*}
+N = \left(\frac{1}{2}\right)^{n}\times (N_o)
+\end{equation*}
+</div>
+<div class="para">Here, <span class="process-math">\(N_o\)</span> is initial concentration of the substance, and <span class="process-math">\(n\)</span> is the number of half-lives.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-V_radioactivity-4-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-V_radioactivity-4-5-1-1">The half-life of strontium-90, (<span class="process-math">\(^{90}_{38} Sr\)</span>) is <span class="process-math">\(28.8 \, y\text{.}\)</span> Find (a) its decay constant and (b) the initial activity of <span class="process-math">\(1.00 \,g\)</span> of the material.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-4-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="sec-V_radioactivity-4-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="sec-V_radioactivity-4-5-2-1">
+<div class="para">(a) The decay constant <span class="process-math">\(\lambda\)</span> is related to the half-life <span class="process-math">\(T_{1/2}\)</span> by the formula:</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-5-2-1-3">
+\begin{equation*}
+\lambda = \frac{\ln 2}{T_{1/2}}
+\end{equation*}
+</div>
+<div class="para">Substituting <span class="process-math">\(T_{1/2} = 28.8 \, y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-5-2-1-5">
+\begin{equation*}
+\lambda = \frac{\ln 2}{28.8 \, y} \approx 0.0241 \, y^{-1}
+\end{equation*}
+</div>
+<div class="para">(b) The initial activity <span class="process-math">\(A_0\)</span> is given by:</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-5-2-1-7">
+\begin{equation*}
+A_0 = \lambda N_0
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(N_0\)</span> is the initial number of atoms in <span class="process-math">\(1.00 \, g\)</span> of strontium-90. The molar mass of strontium-90 is approximately <span class="process-math">\(90 \, g/mol\text{,}\)</span> so:</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-5-2-1-11">
+\begin{equation*}
+N_0 = \frac{1.00 \, g}{90 \, g/mol} \times N_A \approx 6.69 \times 10^{21} \, atoms
+\end{equation*}
+</div>
+<div class="para">Therefore, the initial activity is:</div>
+<div class="displaymath process-math" id="sec-V_radioactivity-4-5-2-1-12">
+\begin{equation*}
+A_0 = (0.0241 \, y^{-1}) \times (6.69 \times 10^{21}) \approx 1.61 \times 10^{20} \, y^{-1}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-V_radioactivity-4-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.2.4.1"><a tabindex="-1" href="#sec-V_radioactivity-4-5-2" title="Copy heading and permalink for Solution 5.2.4.1" aria-label="Copy heading and permalink for Solution 5.2.4.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.4"><a tabindex="-1" href="#sec-V_radioactivity-4-5" title="Copy heading and permalink for Example 5.2.4" aria-label="Copy heading and permalink for Example 5.2.4">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.2.2: Half-Life"><a tabindex="-1" href="#sec-V_radioactivity-4" title="Copy heading and permalink for Subsection 5.2.2: Half-Life" aria-label="Copy heading and permalink for Subsection 5.2.2: Half-Life">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-radioactive_dating">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Radioactive Dating</span>
+</h2>
+<div class="para logical" id="subsec-radioactive_dating-2">
+<div class="para">
+<dfn class="terminology">Carbon dating</dfn>  is a method of determining the age of an object containing organic material by measuring the amount of carbon-14 isotopes contained in the object. Carbon-14 is a radioactive isotope of carbon that is formed in the Earth’s upper atmosphere through the interaction of cosmic rays with nitrogen atoms. The amount of carbon-14 in the atmosphere has remained constant for thousands of years, so the ratio of <dfn class="terminology">carbon-14</dfn> to <dfn class="terminology">carbon-12</dfn> in a sample can be used to determine how long it has been since the death of the organism from which the sample was taken. The carbon-14 in a sample decays over time, and the amount remaining can be measured with a specialized machine called a mass spectrometer. The age of the sample can then be calculated based on the known decay rate of carbon-14. This method is typically used to date organic materials that are less than 50,000 years old, such as archaeological artifacts, fossils, and recent organic samples. In the upper atmosphere <em class="emphasis">Cosmic rays</em> which was primarly protons turns into neutrons. These neutrons react with <dfn class="terminology">nitrogen</dfn> to produce <dfn class="terminology">carbon-14</dfn>.</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-2-8">
+\begin{equation*}
+{}_{7}^{14}N + {}_{0}^{1}n \longrightarrow {}_{6}^{14}C + {}_{1}^{1}H 
+\end{equation*}
+</div>
+<div class="para">The <dfn class="terminology">carbon-14</dfn> then reacts with <dfn class="terminology">oxygen</dfn> to to become <span class="process-math">\(CO_2\)</span> gas. Plants consume this <span class="process-math">\(CO_2\)</span> in photosynthesis process. Later animals eat plant and stores these <dfn class="terminology">C-14</dfn> atoms in their body. In beta decay process <dfn class="terminology">C-14</dfn> keeps turning into <dfn class="terminology">nitrogen</dfn> such as</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-2-16">
+\begin{equation*}
+{}_{6}^{14}C \longrightarrow {}_{7}^{14}N + {}_{-1}^0e 
+\end{equation*}
+</div>
+<div class="para">The ratio of <dfn class="terminology">carbon-14</dfn> to <dfn class="terminology">carbon-12</dfn> is roughly constant because the organism continuously replaces carbon-14 as it decays. However, after the organism dies, the carbon-14 in its tissues begins to decay, and the <dfn class="terminology">carbon-14</dfn> to <dfn class="terminology">carbon-12</dfn> ratio begins to change. By measuring the <dfn class="terminology">carbon-14</dfn> to <dfn class="terminology">carbon-12</dfn> ratio in a sample and comparing it to the known decay rate of carbon-14, scientists can determine how long it has been since the sample died and estimate its age.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-radioactive_dating-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-radioactive_dating-3-1-1">The half-life of <dfn class="terminology">carbon-14</dfn> is 5730 years. Find (a) its decay constant and (b) the initial activity of <span class="process-math">\(1.00 \, g\)</span> of carbon-14.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-radioactive_dating-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-radioactive_dating-3-2-1">
+<div class="para">(a) The decay constant <span class="process-math">\(\lambda\)</span> is related to the half-life <span class="process-math">\(T_{1/2}\)</span> by the formula:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-3-2-1-3">
+\begin{equation*}
+\lambda = \frac{\ln 2}{T_{1/2}}
+\end{equation*}
+</div>
+<div class="para">Substituting <span class="process-math">\(T_{1/2} = 5730 \, y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-3-2-1-5">
+\begin{equation*}
+\lambda = \frac{\ln 2}{5730 \, y} \approx 1.21 \times 10^{-4} \, y^{-1}
+\end{equation*}
+</div>
+<div class="para">(b) The initial activity <span class="process-math">\(A_0\)</span> is given by:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-3-2-1-7">
+\begin{equation*}
+A_0 = \lambda N_0
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(N_0\)</span> is the initial number of atoms in <span class="process-math">\(1.00 \, g\)</span> of carbon-14. The molar mass of carbon-14 is approximately <span class="process-math">\(14 \, g/mol\text{,}\)</span> so:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-3-2-1-11">
+\begin{equation*}
+N_0 = \frac{1.00 \, g}{14 \, g/mol} \times N_A \approx 4.30 \times 10^{22} \, atoms
+\end{equation*}
+</div>
+<div class="para">Therefore, the initial activity is:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-3-2-1-12">
+\begin{equation*}
+A_0 = (1.21 \times 10^{-4} \, y^{-1}) \times (4.30 \times 10^{22}) \approx 5.20 \times 10^{18} \, y^{-1}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.2.5.1"><a tabindex="-1" href="#subsec-radioactive_dating-3-2" title="Copy heading and permalink for Solution 5.2.5.1" aria-label="Copy heading and permalink for Solution 5.2.5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.5"><a tabindex="-1" href="#subsec-radioactive_dating-3" title="Copy heading and permalink for Example 5.2.5" aria-label="Copy heading and permalink for Example 5.2.5">🔗</a></div>
+</article></details>
+<details id="subsec-radioactive_dating-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-radioactive_dating-4-1-1">Find the energy emitted in the <span class="process-math">\(\alpha \)</span> decay of <span class="process-math">\(^{238}\text{U}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-radioactive_dating-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-radioactive_dating-4-2-1">
+<div class="para">The energy emitted in the <span class="process-math">\(\alpha\)</span> decay of <span class="process-math">\(^{238}\text{U}\)</span> can be calculated using the mass difference between the parent and daughter nuclei. The decay reaction is:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-4-2-1-3">
+\begin{equation*}
+{}_{92}^{238}\text{U} \longrightarrow {}_{90}^{234}\text{Th} + {}_{2}^{4}\text{He}
+\end{equation*}
+</div>
+<div class="para">The energy released <span class="process-math">\(Q\)</span> is given by:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-4-2-1-5">
+\begin{equation*}
+Q = \left[ m(^{238}\text{U}) - m(^{234}\text{Th}) - m(^{4}\text{He}) \right] c^2
+\end{equation*}
+</div>
+<div class="para">Substituting the atomic masses:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-4-2-1-6">
+\begin{equation*}
+Q = \left[ 238.050788 \, \text{u} - 234.043601 \, \text{u} - 4.002603 \, \text{u} \right] c^2
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-4-2-1-7">
+\begin{equation*}
+Q \approx 0.004584 \, \text{u} \times 931.5 \, \text{MeV/u} \approx 4.27 \, \text{MeV}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.2.6.1"><a tabindex="-1" href="#subsec-radioactive_dating-4-2" title="Copy heading and permalink for Solution 5.2.6.1" aria-label="Copy heading and permalink for Solution 5.2.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.6"><a tabindex="-1" href="#subsec-radioactive_dating-4" title="Copy heading and permalink for Example 5.2.6" aria-label="Copy heading and permalink for Example 5.2.6">🔗</a></div>
+</article></details>
+<details id="subsec-radioactive_dating-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-radioactive_dating-5-1-1">The <span class="process-math">\(^{211}_{83}\text{ Bi}\)</span> isotope undergoes alpha decay and beta decay. What is the daughter nucleus after each decay?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-radioactive_dating-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-radioactive_dating-5-2-1">
+<div class="para">For the alpha decay:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-5-2-1-1">
+\begin{equation*}
+{}_{83}^{211}\text{Bi} \longrightarrow {}_{81}^{207}\text{Tl} + {}_{2}^{4}\text{He}
+\end{equation*}
+</div>
+<div class="para">The daughter nucleus is <span class="process-math">\(^{207}_{81}\text{Tl}\text{.}\)</span> For the beta decay:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-5-2-1-3">
+\begin{equation*}
+{}_{83}^{211}\text{Bi} \longrightarrow {}_{84}^{211}\text{Po} + \beta^- + \bar{\nu}_e
+\end{equation*}
+</div>
+<div class="para">The daughter nucleus is <span class="process-math">\(^{211}_{84}\text{Po}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.2.7.1"><a tabindex="-1" href="#subsec-radioactive_dating-5-2" title="Copy heading and permalink for Solution 5.2.7.1" aria-label="Copy heading and permalink for Solution 5.2.7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.7"><a tabindex="-1" href="#subsec-radioactive_dating-5" title="Copy heading and permalink for Example 5.2.7" aria-label="Copy heading and permalink for Example 5.2.7">🔗</a></div>
+</article></details>
+<details id="subsec-radioactive_dating-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.2.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-radioactive_dating-6-1-1">The <span class="process-math">\(^{60}_{27}\text{Co}\)</span> isotope undergoes beta decay and then gamma decay. What is the daughter nucleus after each decay?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-radioactive_dating-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-radioactive_dating-6-2-1">
+<div class="para">For the beta decay:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-6-2-1-1">
+\begin{equation*}
+{}_{27}^{60}\text{Co} \longrightarrow {}_{28}^{60}\text{Ni} + \beta^- + \bar{\nu}_e
+\end{equation*}
+</div>
+<div class="para">The daughter nucleus is <span class="process-math">\(^{60}_{28}\text{Ni}\text{.}\)</span> For the gamma decay:</div>
+<div class="displaymath process-math" id="subsec-radioactive_dating-6-2-1-3">
+\begin{equation*}
+{}_{28}^{60}\text{Ni}^* \longrightarrow {}_{28}^{60}\text{Ni} + \gamma
+\end{equation*}
+</div>
+<div class="para">The daughter nucleus is <span class="process-math">\(^{60}_{28}\text{Ni}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-radioactive_dating-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 5.2.8.1"><a tabindex="-1" href="#subsec-radioactive_dating-6-2" title="Copy heading and permalink for Solution 5.2.8.1" aria-label="Copy heading and permalink for Solution 5.2.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.2.8"><a tabindex="-1" href="#subsec-radioactive_dating-6" title="Copy heading and permalink for Example 5.2.8" aria-label="Copy heading and permalink for Example 5.2.8">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.2.3: Radioactive Dating"><a tabindex="-1" href="#subsec-radioactive_dating" title="Copy heading and permalink for Subsection 5.2.3: Radioactive Dating" aria-label="Copy heading and permalink for Subsection 5.2.3: Radioactive Dating">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 5.2: Radioactivity"><a tabindex="-1" href="#sec-V_radioactivity" title="Copy heading and permalink for Section 5.2: Radioactivity" aria-label="Copy heading and permalink for Section 5.2: Radioactivity">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-V_binding_energy.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-V_nuclear_reaction.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>

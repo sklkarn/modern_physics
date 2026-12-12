@@ -601,14 +601,32 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Wave Function",
-  "body": " Wave Function   The state of a particle in one dimension is described by a complex function . Max Born proposed in 1926 that the probability of finding the particle in an interval at time is This is the Born rule. The wave function itself is not a measurable quantity; it is a probability amplitude, and it is the squared magnitude that corresponds to a probability. Because the particle must be found somewhere, the wave function is normalized: The phase of carries no direct probability information, but it matters for interference, and it determines the momentum of the state, as shown below. In three dimensions, gives the probability of finding the particle in a volume element .  For a physically acceptable wave function, the following conditions are imposed:    is single-valued, so that it gives a unique probability at each point.     is continuous, and so is wherever the potential is finite. A discontinuous derivative would require an infinite kinetic energy.     is square-integrable, so that the normalization integral exists and the state has finite norm.   Where the potential has a finite step, and are continuous across the step. Where the potential is infinite, as in an impenetrable wall, itself must vanish.    Expectation Values and Operators  The average position of a particle in state is Quantum mechanics associates each observable with an operator. Position is represented by multiplication by . Momentum is represented by the differential operator so that The spread of a measurement is measured by the standard deviation. For position, and similarly for . To check that gives the momentum of a plane wave, take . Then , so the momentum is , consistent with the de Broglie relation.  The wave function evolves according to This equation is first order in time, which means that the state at one moment determines the state at all later times. It is linear in , so any superposition of solutions is also a solution. This linearity underlies interference. A few features follow directly. If is normalized at , it remains normalized, because the Hamiltonian is Hermitian. The expectation value of position obeys which is Ehrenfest's theorem. Averages of quantum quantities follow classical equations of motion, although the individual outcomes are probabilistic.    The Time-Dependent Schrodinger Equation   The Time-Dependent Schrodinger Equation (TDSE) governs how a quantum state evolves continuously in time. Whereas the time-independent equation used for the hydrogen atom finds stationary energy eigenstates, the TDSE describes dynamics: how superpositions beat in time, how wave packets spread or tunnel, and how systems respond to time-varying fields.  In position representation for a particle of mass in a potential : Key structural properties follow directly from this first-order-in-time differential equation:First-order in (determinism of ): Given across space, is uniquely determined for all (assuming a well-behaved Hamiltonian).Complex phase and interference: The factor of makes time evolution oscillatory rather than diffusive; relative phases between state components control interference.Linearity and superposition: If and solve the TDSE, any linear combination is also a solution.  For a time-independent Hamiltonian , the formal solution from to uses the time-evolution operator : Because is Hermitian ( ), is unitary ( ). Unitarity preserves norms and inner products over time, ensuring total probability stays equal to : More locally, probability density and probability current density satisfy the continuity equation:    As shown in the evolution plot above, a localized wave packet's probability density broadens over time as momentum components travel at different group\/phase velocities, while the total integrated area remains conserved.    Stationary States  Separating variables, , gives the time-independent Schrodinger equation Solutions with definite energy are called stationary states, because does not depend on time. The chapters on the hydrogen atom and the harmonic oscillator are built on this equation.    A Free Particle and Its Plane Waves  For a free particle, , and the time-independent equation has the solutions The state has momentum and the state has momentum . These are not normalizable, because everywhere, so diverges. Physical particles are described by superpositions of plane waves with a range of values.    Superposition of Stationary States  If a particle is in a superposition of two stationary states with energies and , a measurement of energy yields with probability and with probability , provided and are normalized and the coefficients satisfy . Immediately after measurement, the state is found to be or according to the outcome. This projection, sometimes called collapse, is an additional postulate of the theory, and its physical interpretation remains a subject of debate. The mathematics of the postulate is unambiguous.    "
+  "body": " Wave Function   The state of a particle in one dimension is described by a complex function . Max Born proposed in 1926 that the probability of finding the particle in an interval at time is This is the Born rule. Under the Born rule, the probability of finding a particle in a small interval around position is proportional to , where is the complex conjugate. The wave function itself is not a measurable quantity; it is a probability amplitude, and it is the squared magnitude that corresponds to a probability. Because the particle must be found somewhere, the wave function is normalized: The phase of carries no direct probability information, but it matters for interference, and it determines the momentum of the state, as shown below. In three dimensions, gives the probability of finding the particle in a volume element .      Probability density and probability current density satisfy the continuity equation: As shown in the evolution plot above, a localized wave packet's probability density broadens over time as momentum components travel at different group\/phase velocities, while the total integrated area remains conserved.  As shown in the one-dimensional box plots above for , , and , higher energy states have more oscillations, higher anti-nodes (peaks of probability density), and internal nodes where .  For a physically acceptable wave function, the following conditions are imposed:    is single-valued, so that it gives a unique probability at each point.     is continuous, and so is wherever the potential is finite. A discontinuous derivative would require an infinite kinetic energy.     is square-integrable, so that the normalization integral exists and the state has finite norm.   Where the potential has a finite step, and are continuous across the step. Where the potential is infinite, as in an impenetrable wall, itself must vanish.   Free particle: Represented by a plane wave or localized wave packet, trading sharp position localization for a broader spread in momentum via the Heisenberg uncertainty principle.  Particle in a box: Confined to a region of length , yielding discrete standing-wave solutions for .  Quantum harmonic oscillator: Models near-equilibrium vibrations (such as diatomic bonds or lattice modes), producing evenly spaced energy levels and Hermite-Gaussian wave functions.  Hydrogen-like orbitals: Three-dimensional wave functions indexed by quantum numbers , determining electron density clouds and chemical bonding geometry.     Expectation Values and Operators  The average position of a particle in state is Quantum mechanics associates each observable with an operator. Position is represented by multiplication by . Momentum is represented by the differential operator so that The spread of a measurement is measured by the standard deviation. For position, and similarly for . To check that gives the momentum of a plane wave, take . Then , so the momentum is , consistent with the de Broglie relation.  The wave function evolves according to This equation is first order in time, which means that the state at one moment determines the state at all later times. It is linear in , so any superposition of solutions is also a solution. This linearity underlies interference. A few features follow directly. If is normalized at , it remains normalized, because the Hamiltonian is Hermitian. The expectation value of position obeys which is Ehrenfest's theorem. Averages of quantum quantities follow classical equations of motion, although the individual outcomes are probabilistic.    Superposition of Stationary States  If a particle is in a superposition of two stationary states with energies and , a measurement of energy yields with probability and with probability , provided and are normalized and the coefficients satisfy . Immediately after measurement, the state is found to be or according to the outcome. This projection, sometimes called collapse, is an additional postulate of the theory, and its physical interpretation remains a subject of debate. The mathematics of the postulate is unambiguous.    A Free Particle and Its Plane Waves  For a free particle, , and the time-independent equation has the solutions The state has momentum and the state has momentum . These are not normalizable, because everywhere, so diverges. Physical particles are described by superpositions of plane waves with a range of values.   "
+},
+{
+  "id": "sec-III_wave_function-2-6",
+  "level": "2",
+  "url": "sec-III_wave_function.html#sec-III_wave_function-2-6",
+  "type": "Example",
+  "number": "3.1.1",
+  "title": "",
+  "body": " Free particle: Represented by a plane wave or localized wave packet, trading sharp position localization for a broader spread in momentum via the Heisenberg uncertainty principle.  Particle in a box: Confined to a region of length , yielding discrete standing-wave solutions for .  Quantum harmonic oscillator: Models near-equilibrium vibrations (such as diatomic bonds or lattice modes), producing evenly spaced energy levels and Hermite-Gaussian wave functions.  Hydrogen-like orbitals: Three-dimensional wave functions indexed by quantum numbers , determining electron density clouds and chemical bonding geometry.  "
+},
+{
+  "id": "sec-III_schrodinger_eq",
+  "level": "1",
+  "url": "sec-III_schrodinger_eq.html",
+  "type": "Section",
+  "number": "3.2",
+  "title": "Schrodinger Equation",
+  "body": " Schrodinger Equation   The Schrödinger equation is the central dynamical equation of non-relativistic quantum mechanics. Where Newton's second law ( ) tracks the deterministic path of a classical particle, the Schrodinger equation governs how the wave function evolves in space and time, encoding probability amplitudes rather than exact trajectories.  From the 1D Classical Wave Equation: Consider a disturbance propagating in one dimension with phase speed : A harmonic plane wave traveling along with angular wavenumber and angular frequency has the complex form: Differentiating gives the standard wave identities:  Substituting these back into the classical wave equation recovers the dispersion relation .  From Quantum Energy and Momentum Relations: For a non-relativistic particle of mass in a potential , total mechanical energy is kinetic plus potential energy: Apply the de Broglie relation ( , where ) and the Planck--Einstein relation ( ):   From our plane-wave derivatives above:  Multiplying the energy equation through by and substituting these differential equivalents yields the 1D Time-Dependent Schrodinger Equation:   Time-Independent Form and 3D Generalization: When the potential does not depend on time, try a separable state of definite energy : Substituting this into the time-dependent equation cancels the time factor on both sides, giving the 1D Time-Independent Schrodinger Equation: Extending the spatial second derivative to the three-dimensional Laplacian and potential gives the corresponding 3D Time-Independent Schrodinger Equation as: The Time-Dependent Schrodinger Equation (TDSE) governs how a quantum state evolves continuously in time. Whereas the time-independent equation used for the hydrogen atom finds stationary energy eigenstates, the TDSE describes dynamics: how superpositions beat in time, how wave packets spread or tunnel, and how systems respond to time-varying fields.   Why It Produces Quantization: In classical mechanics, a particle bound inside a potential well can generally take any energy above the well bottom. In quantum mechanics, requiring a wave function to be single-valued, continuous, and normalizable and to satisfy boundary conditions such as vanishing outside an infinite well restricts solutions to discrete wavelengths and quantized energy levels ( ). Bound states: Confined particles (electrons in atoms, particles in potential wells) form standing-wave patterns with discrete allowed energies and spatial nodes where probability density drops to zero. Scattering and tunneling states: Unbound particles or those encountering finite potential barriers have continuous energy spectra and can partially transmit through classically forbidden barriers.    Stationary States  Separating variables, , gives the time-independent Schrodinger equation Solutions with definite energy are called stationary states, because does not depend on time. The chapters on the hydrogen atom and the harmonic oscillator are built on this equation.   "
 },
 {
   "id": "ex_III",
   "level": "1",
   "url": "ex_III.html",
   "type": "Exercises",
-  "number": "3.2",
+  "number": "3.3",
   "title": "Exercise 3",
   "body": "  Exercise 3    Under the Born rule, what physical quantity is given by for a normalized one-dimensional wave function ?      Probability density of finding the particle at position and time .    Correct. According to the Born rule, represents the probability density of finding the particle at position and time .      Any other physical quantity, such as energy or momentum.    Incorrect. The correct answer is the probability density of finding the particle at position and time .        What is the physical interpretation of the wave function itself, as opposed to its squared magnitude?      The wave function contains the complete information about the quantum state of the particle, but its squared magnitude gives the probability density.    Correct. The wave function itself is a complex-valued quantity that encodes the full quantum state, while gives the probability density.      The wave function directly gives the probability of finding the particle at a given position and time.    Incorrect. The probability is given by the squared magnitude of the wave function, not the wave function itself.        Consider a particle in a one-dimensional infinite potential well of width . What is the form of the normalized wave function for the ground state?           Correct. The ground state wave function for a particle in a one-dimensional infinite potential well is .           Incorrect. The correct ground state wave function is .        What is the energy of the ground state for a particle in a one-dimensional infinite potential well of width ?           Correct. The ground state energy for a particle in a one-dimensional infinite potential well is .           Incorrect. The correct ground state energy is .        Suppose and are normalized wave functions with . For with real , what is ?           Correct. Since and are normalized and orthogonal, the superposition is also normalized, giving .           Incorrect. The correct value is because the superposition of two normalized and orthogonal wave functions remains normalized.        For a particle in a one-dimensional infinite square well of width extending from to , how many internal nodes (zeros strictly inside ) does the stationary state have?           Correct. The stationary state has internal nodes.           Incorrect. The number of internal nodes for the -th stationary state is , so for , there are internal nodes.        A particle in a one-dimensional infinite box of width ( ) is prepared in the normalized superposition . What is the probability of measuring energy ?           Correct. The probability of measuring energy is the square of the coefficient of in the superposition, which is .           Incorrect. The probability of measuring energy is given by the square of the coefficient of , which is , not .      "
 },
@@ -617,7 +635,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-2",
   "type": "Exercise",
-  "number": "3.2.1",
+  "number": "3.3.1",
   "title": "",
   "body": "  Under the Born rule, what physical quantity is given by for a normalized one-dimensional wave function ?      Probability density of finding the particle at position and time .    Correct. According to the Born rule, represents the probability density of finding the particle at position and time .      Any other physical quantity, such as energy or momentum.    Incorrect. The correct answer is the probability density of finding the particle at position and time .     "
 },
@@ -626,7 +644,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-3",
   "type": "Exercise",
-  "number": "3.2.2",
+  "number": "3.3.2",
   "title": "",
   "body": "  What is the physical interpretation of the wave function itself, as opposed to its squared magnitude?      The wave function contains the complete information about the quantum state of the particle, but its squared magnitude gives the probability density.    Correct. The wave function itself is a complex-valued quantity that encodes the full quantum state, while gives the probability density.      The wave function directly gives the probability of finding the particle at a given position and time.    Incorrect. The probability is given by the squared magnitude of the wave function, not the wave function itself.     "
 },
@@ -635,7 +653,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-4",
   "type": "Exercise",
-  "number": "3.2.3",
+  "number": "3.3.3",
   "title": "",
   "body": "  Consider a particle in a one-dimensional infinite potential well of width . What is the form of the normalized wave function for the ground state?           Correct. The ground state wave function for a particle in a one-dimensional infinite potential well is .           Incorrect. The correct ground state wave function is .     "
 },
@@ -644,7 +662,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-5",
   "type": "Exercise",
-  "number": "3.2.4",
+  "number": "3.3.4",
   "title": "",
   "body": "  What is the energy of the ground state for a particle in a one-dimensional infinite potential well of width ?           Correct. The ground state energy for a particle in a one-dimensional infinite potential well is .           Incorrect. The correct ground state energy is .     "
 },
@@ -653,7 +671,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-6",
   "type": "Exercise",
-  "number": "3.2.5",
+  "number": "3.3.5",
   "title": "",
   "body": "  Suppose and are normalized wave functions with . For with real , what is ?           Correct. Since and are normalized and orthogonal, the superposition is also normalized, giving .           Incorrect. The correct value is because the superposition of two normalized and orthogonal wave functions remains normalized.     "
 },
@@ -662,7 +680,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-7",
   "type": "Exercise",
-  "number": "3.2.6",
+  "number": "3.3.6",
   "title": "",
   "body": "  For a particle in a one-dimensional infinite square well of width extending from to , how many internal nodes (zeros strictly inside ) does the stationary state have?           Correct. The stationary state has internal nodes.           Incorrect. The number of internal nodes for the -th stationary state is , so for , there are internal nodes.     "
 },
@@ -671,7 +689,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_III.html#ex_III-8",
   "type": "Exercise",
-  "number": "3.2.7",
+  "number": "3.3.7",
   "title": "",
   "body": "  A particle in a one-dimensional infinite box of width ( ) is prepared in the normalized superposition . What is the probability of measuring energy ?           Correct. The probability of measuring energy is the square of the coefficient of in the superposition, which is .           Incorrect. The probability of measuring energy is given by the square of the coefficient of , which is , not .     "
 },
@@ -901,13 +919,175 @@ var ptx_lunr_docs = [
   "body": "     Show that the classical magnetic moment of a charge in a circular orbit satisfies .    Calculate the orbital magnetic moment magnitude of an electron in a state ( ). Express the result in units of .    The Bohr magneton is . Verify this from and .    An atom in a state is placed in a magnetic field. Calculate the energy shifts of the three Zeeman components relative to the unperturbed level, in units of .    Explain why the orbital magnetic moment of a 1s electron in hydrogen is zero, and discuss whether this implies that the hydrogen ground state is non-magnetic.    Derive the Lande g-factor expression for the case , and evaluate it.      "
 },
 {
-  "id": "ch-V_nuclear_physics",
+  "id": "sec-V_binding_energy",
   "level": "1",
-  "url": "ch-V_nuclear_physics.html",
-  "type": "Chapter",
-  "number": "5",
-  "title": "Chapter Title",
-  "body": " Chapter Title   Text before the first section.     "
+  "url": "sec-V_binding_energy.html",
+  "type": "Section",
+  "number": "5.1",
+  "title": "Binding Energy",
+  "body": " Binding Energy  The binding energy of a nucleus determines its stability against disintegration. The larger the binding energy, the more stable is the nucleus and vice a versa. The binding energy per nucleon, BE\/A is the ratio of Binding energy of the nucleus to the total number of nucleons . It is found that the binding energy per nucleon varies from element to element. The binding energy per nucleon increases sharply with mass number A upto 20. It increases slowly after . The curve becomes almost flat for mass number between 40 and 120. Beyond 120, it decreases slowly as A increases. The binding energy per nucleon reaches a maximum at A=56, corresponding to the iron nucleus ( ). Hence, iron has the most stable nucleus. At the lower end of the curve, smaller nuclei have relatively lower binding energy per nucleon compared to larger nuclei. This is because the attractive strong nuclear force, which holds the nucleons together, decreases rapidly with increasing distance between the nucleons. As a result, small nuclei tend to be less stable and more likely to undergo nuclear reactions, such as beta decay. At the higher end of the curve, larger nuclei have relatively lower binding energy per nucleon compared to smaller nuclei. This is because the repulsive electromagnetic force between the positively charged protons in the nucleus increases with increasing number of protons. This repulsive force limits the size of the nucleus and causes it to become less stable. Therefore, nuclei with intermediate mass numbers, around iron, tend to be the most stable. This concept is crucial in understanding nuclear fusion and fission processes, where energy is released due to changes in binding energy.  A bound nucleus weighs less than the sum of its individual free protons and neutrons. That missing mass is the mass defect ( ): By Einstein's mass--energy equivalence, the binding energy ( ) is the energy required to separate the nucleus completely into constituent nucleons (equivalently, the energy released when a bound nucleus forms from free nucleons): In nuclear physics, masses are often expressed in atomic mass units ( ), where .   Binding Energy per Nucleon ( ): Comparing total binding energy across nuclei is less informative than binding energy per nucleon ( ), which measures how tightly each nucleon is held on average: Light nuclei ( ): rises steeply as more neighboring nucleons experience attractive strong-force interactions; nuclear fusion of very light nuclei (such as hydrogen isotopes) increases and releases energy.Peak stability ( and ): reaches a maximum around per nucleon.Heavy nuclei ( ): Long-range Coulomb repulsion among many protons gradually lowers ; nuclear fission of heavy nuclei (such as ) splits into lighter fragments with higher , releasing energy.    Calculate the binding energy per nucleon for a nucleus with mass number and total binding energy .    The binding energy per nucleon is calculated as:       Calculate the mass defect and the binding energy of the deuteron. The mass of the deuteron is .    The mass defect ( ) is calculated as: By Einstein's mass--energy equivalence, the binding energy is:       Calculate the binding energy per nucleon of an particle, i.e., a nucleus.    For an particle, we have The total binding energy is The binding energy per nucleon is then:     "
+},
+{
+  "id": "sec-V_binding_energy-6",
+  "level": "2",
+  "url": "sec-V_binding_energy.html#sec-V_binding_energy-6",
+  "type": "Example",
+  "number": "5.1.1",
+  "title": "",
+  "body": "  Calculate the binding energy per nucleon for a nucleus with mass number and total binding energy .    The binding energy per nucleon is calculated as:    "
+},
+{
+  "id": "sec-V_binding_energy-7",
+  "level": "2",
+  "url": "sec-V_binding_energy.html#sec-V_binding_energy-7",
+  "type": "Example",
+  "number": "5.1.2",
+  "title": "",
+  "body": "  Calculate the mass defect and the binding energy of the deuteron. The mass of the deuteron is .    The mass defect ( ) is calculated as: By Einstein's mass--energy equivalence, the binding energy is:    "
+},
+{
+  "id": "sec-V_binding_energy-8",
+  "level": "2",
+  "url": "sec-V_binding_energy.html#sec-V_binding_energy-8",
+  "type": "Example",
+  "number": "5.1.3",
+  "title": "",
+  "body": "  Calculate the binding energy per nucleon of an particle, i.e., a nucleus.    For an particle, we have The total binding energy is The binding energy per nucleon is then:    "
+},
+{
+  "id": "sec-V_radioactivity",
+  "level": "1",
+  "url": "sec-V_radioactivity.html",
+  "type": "Section",
+  "number": "5.2",
+  "title": "Radioactivity",
+  "body": " Radioactivity   Some isotopes are stable and do not undergo radioactive decay, while others are radioactive and decay over time. Age of rocks, fossils, and evolution of the universe can be determined by using isotopes.  There are over 3,000 known isotopes in the periodic table, but not all of them are naturally occurring. Some isotopes are stable and do not undergo radioactive decay, while others are radioactive and decay over time. The number of isotopes of an element can vary greatly, with some elements having only one or two isotopes, while others have many. The lightest element hydrogen has three isotopes . They are Hydrogen: , Deuterium: , and Tritium: . Heavy water is a type of water molecule that contains a heavier isotope of hydrogen, deuterium (H-2) instead of the common hydrogen isotope (H-1). Heavy water has the same chemical properties as regular water , but its physical properties, such as boiling and melting points, are slightly different. Heavy water is used in various industrial and scientific applications, including nuclear reactors, where it serves as a moderator to slow down the speed of neutrons in the reactor core.   The isotopes of hydrogen     Carbon is an element that has several isotopes. Some of them are carbon-12 (or, ) and carbon-13 (or, ), and carbon-14 (or, ). Carbon-12 and carbon-13, are naturally occurring isotopes and make up the majority of carbon on Earth. Carbon-12, has 6 protons and 6 neutrons and is the most abundant in nature. Carbon-12 is considered the standard for atomic mass. Carbon-13, has 6 protons and 7 neutrons and is a stable isotope. Carbon-13 makes up about 1% of the total carbon on Earth. Carbon-14 is a naturally occurring isotope that is produced in the Earth's atmosphere through cosmic radiation and is taken up by living organisms. It is used in the radiocarbon dating method to determine the age of organic materials and is an important tool in archaeology and other fields.  Radioactivity radioactivity is the process of spontaneous decay of an atomic nucleus. In this process, an unstable nucleus breaks apart into smaller and more stable nuclei. This process releases energy in the form of ionizing radiation, including alpha particles, beta particles, and gamma rays. Some radioactive isotopes are naturally occurring, while others can be produced artificially, for example, in nuclear reactors. Radioactivity plays many applications in medicine (e.g., medical imaging, cancer treatment), energy production (e.g., nuclear power plants), and research (e.g., dating of rocks and artifacts). Since radiactivity releases harmful radiation along with energy, it may cause harmful effect to health. Hence, it could be handled very carefully and responsibly. Radioactivity occurs due to the weak nuclear force, which is responsible for beta decay, where a neutron in the nucleus decays into a proton, an electron, and an electron antineutrino. Due to the weak nuclear force a neutron is converted into a proton by emitting beta particle which changes the atomic number of the atom and the identity of the element. However, radioactivities like alpha decay and gamma decay are not directly related to the weak nuclear force. Alpha decay is caused by the strong nuclear force, which holds the nucleus together, while gamma decay is a result of a change in the energy level of the nucleus.  In radioactive decay process different kinds of elements form due to emission of different particles or rays such as   Alpha ( ) particle emission: particle is a helium nucleus and is positively charged particle. In decay a nucleus emits an alpha particle, which consists of two protons and two neutrons. For example: thorium (Th) decayes into radium (Ra) by emitting alpha particle: This results in a decrease in the atomic number of the nucleus by two and transforms the nucleus into a different element. Alpha decay occurs when the nucleus has too many protons and is not stable, and it releases energy in the form of the alpha particle to reach a more stable configuration. Alpha particles have a large mass and a low velocity, and they can be stopped by a sheet of paper or a few centimeters of air .    Beta ( ) particle emission: particle is similar to electron and hence holds negative charge. In decay a nucleus emits a high-energy electron or positron, also known as a beta particle. This results in a change in the number of protons in the nucleus and transforms the nucleus into a different element. For example: carbon (C-14) decayes into nitrogen (N-14) by emitting beta particle: Similarly, neutron turns into proton in beta decay: There are two types of beta decay: beta minus decay (emission of an electron) and beta plus decay (emission of a positron). In beta minus decay, a neutron in the nucleus decays into a proton, an electron, and an electron antineutrino. In beta plus decay, a proton decays into a neutron, a positron, and an electron neutrino. Beta decay is one of the three common types of radioactive decay, along with alpha decay and gamma decay. Beta particles have a low mass and a high velocity, and they can penetrate sheets of paper and even thin sheet of aluminum foil .    Gamma ( ) rays emission: ray is an electromagnetic radiation of very high energy and is neutral to the charge. If the nucleus is unstable due to access amount of energy then it releases rays. The composition of nucleus does not change due to gamma radiation emissioin. For example: high energetic Pb turns into low energetic Pb in gamma radiation:  star symbol indicates excited lead nucleus. Gamma rays have no rest mass and travel with the velocity of light and hence penetrate even thick plate of lead .    Electron ( ) Capture: it is another type of radioactive decay in which an inner orbital electron is captured by the nucleus and transforms into a neutron, resulting in a decrease in the atomic number of the nucleus by one and the transformation of the nucleus into a different element. For example: flourine (F) turns into oxygen (O) due to Another example is The captured electron combines with a proton to form a neutron, which remains inside the nucleus. This process releases energy in the form of gamma rays or X-rays. Electron capture is different from beta decay, which involves the emission of a beta particle (an electron or a positron).    Positron Emission: it is also known as beta plus decay, is a type of radioactive decay in which a nucleus emits a positron, which is the antiparticle of an electron. Positron emission occurs when a nucleus has too many protons and is not stable, and it releases energy in the form of the positron to reach a more stable configuration. For example: flourine (F) turns into oxygen (O) due to positron emission: The emitted positron quickly combines with an electron in the material, annihilating both particles and producing gamma rays. Positron emission is one of the three common types of radioactive decay, along with alpha decay and beta decay. In positron emission, a proton inside the nucleus decays into a neutron, a positron, and an electron neutrino. This results in a decrease in the atomic number of the nucleus by one and the transformation of the nucleus into a different element.      Strength of alpha particles, beta particles, and gamma rays     The electrical properties of these three types of radiation are investigated by passing them through a uniform magnetic field, the paths of the particles are deflected according to their charge and mass. Alpha particles, being positively charged and relatively heavy, are deflected the least. Beta particles, which are electrons or positrons, are deflected more due to their smaller mass and charge. Gamma rays, being electrically neutral, are not deflected at all.   The magnetic Lorentz force determines how radiation bends in a magnetic field depending on charge sign, velocity , and field direction . Once the rays were identified, each radiation type mapped to a distinct particle or photon: Alpha ( ) particles: Positively charged helium nuclei ( ), which experience a magnetic force in the positive-charge direction for a given . Beta ( ) particles: Include both (electrons, charge ) and (positrons or antielectrons, charge ), so opposite signs deflect in opposite directions under the same magnetic field. Gamma ( ) rays: High-energy photons with zero electric charge ( ), so and they pass straight through undeflected.    Radioactive Decay Law  The radioactive decay law describes the rate at which unstable nuclei transform into stable ones. The decay rate is proportional to the number of original (undecayed) nuclei in a substance. The number of nuclei lost to decay, in time interval , is written as: or, It states that the probability of decay of a nucleus is constant over time, leading to an exponential decrease in the number of undecayed nuclei. where is the number of undecayed nuclei at time , is the initial number of nuclei, and is the decay constant, which is specific to each radioactive isotope.  The activity is defined as the magnitude of the decay rate, or      Half-Life  The rate at which a radioactive isotope disintegrates is known as its half-life , half-life which is the time it takes for half of the radioactive material to decay. The half-life of a radioactive isotope determines its stability and the length of time it can be used for various purposes, such as medical treatments or energy production. The representing the amount or number of atoms in a radioactive substance remains every after one half-life. For example, in second figure of , half-life of any one radiactive substance is 50 years, so half of the total number of atoms or its half amount disintegrate (decay) into new substances in every one half life.   Half life of nuclides    Remaining amount per Half-Life     % of atoms remaining      The remaining amount of substance can be determined by the following formula Here, is initial concentration of the substance, and is the number of half-lives.    The half-life of strontium-90, ( ) is . Find (a) its decay constant and (b) the initial activity of of the material.    (a) The decay constant is related to the half-life by the formula: Substituting : (b) The initial activity is given by: where is the initial number of atoms in of strontium-90. The molar mass of strontium-90 is approximately , so: Therefore, the initial activity is:       Radioactive Dating   Carbon dating  carbon dating is a method of determining the age of an object containing organic material by measuring the amount of carbon-14 isotopes contained in the object. Carbon-14 is a radioactive isotope of carbon that is formed in the Earth's upper atmosphere through the interaction of cosmic rays with nitrogen atoms. The amount of carbon-14 in the atmosphere has remained constant for thousands of years, so the ratio of carbon-14 to carbon-12 in a sample can be used to determine how long it has been since the death of the organism from which the sample was taken. The carbon-14 in a sample decays over time, and the amount remaining can be measured with a specialized machine called a mass spectrometer. The age of the sample can then be calculated based on the known decay rate of carbon-14. This method is typically used to date organic materials that are less than 50,000 years old, such as archaeological artifacts, fossils, and recent organic samples. In the upper atmosphere Cosmic rays which was primarly protons turns into neutrons. These neutrons react with nitrogen to produce carbon-14 . The carbon-14 then reacts with oxygen to to become gas. Plants consume this in photosynthesis process. Later animals eat plant and stores these C-14 atoms in their body. In beta decay process C-14 keeps turning into nitrogen such as The ratio of carbon-14 to carbon-12 is roughly constant because the organism continuously replaces carbon-14 as it decays. However, after the organism dies, the carbon-14 in its tissues begins to decay, and the carbon-14 to carbon-12 ratio begins to change. By measuring the carbon-14 to carbon-12 ratio in a sample and comparing it to the known decay rate of carbon-14, scientists can determine how long it has been since the sample died and estimate its age.    The half-life of carbon-14 is 5730 years. Find (a) its decay constant and (b) the initial activity of of carbon-14.    (a) The decay constant is related to the half-life by the formula: Substituting : (b) The initial activity is given by: where is the initial number of atoms in of carbon-14. The molar mass of carbon-14 is approximately , so: Therefore, the initial activity is:       Find the energy emitted in the decay of .    The energy emitted in the decay of can be calculated using the mass difference between the parent and daughter nuclei. The decay reaction is: The energy released is given by: Substituting the atomic masses:        The isotope undergoes alpha decay and beta decay. What is the daughter nucleus after each decay?    For the alpha decay: The daughter nucleus is . For the beta decay: The daughter nucleus is .      The isotope undergoes beta decay and then gamma decay. What is the daughter nucleus after each decay?    For the beta decay: The daughter nucleus is . For the gamma decay: The daughter nucleus is .     "
+},
+{
+  "id": "sec-V_radioactivity-2-2",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#sec-V_radioactivity-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Heavy water "
+},
+{
+  "id": "fig-isotope",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#fig-isotope",
+  "type": "Figure",
+  "number": "5.2.1",
+  "title": "",
+  "body": " The isotopes of hydrogen    "
+},
+{
+  "id": "sec-V_radioactivity-2-6",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#sec-V_radioactivity-2-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "radioactive decay "
+},
+{
+  "id": "fig-raddecay",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#fig-raddecay",
+  "type": "Figure",
+  "number": "5.2.2",
+  "title": "",
+  "body": " Strength of alpha particles, beta particles, and gamma rays    "
+},
+{
+  "id": "sec-V_radioactivity-4-2",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#sec-V_radioactivity-4-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "half-life "
+},
+{
+  "id": "fig-hlife",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#fig-hlife",
+  "type": "Figure",
+  "number": "5.2.3",
+  "title": "",
+  "body": " Half life of nuclides    Remaining amount per Half-Life     % of atoms remaining     "
+},
+{
+  "id": "sec-V_radioactivity-4-5",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#sec-V_radioactivity-4-5",
+  "type": "Example",
+  "number": "5.2.4",
+  "title": "",
+  "body": "  The half-life of strontium-90, ( ) is . Find (a) its decay constant and (b) the initial activity of of the material.    (a) The decay constant is related to the half-life by the formula: Substituting : (b) The initial activity is given by: where is the initial number of atoms in of strontium-90. The molar mass of strontium-90 is approximately , so: Therefore, the initial activity is:    "
+},
+{
+  "id": "subsec-radioactive_dating-2",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#subsec-radioactive_dating-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Carbon dating carbon-14 carbon-12 nitrogen carbon-14 carbon-14 oxygen C-14 C-14 nitrogen carbon-14 carbon-12 carbon-14 carbon-12 carbon-14 carbon-12 "
+},
+{
+  "id": "subsec-radioactive_dating-3",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#subsec-radioactive_dating-3",
+  "type": "Example",
+  "number": "5.2.5",
+  "title": "",
+  "body": "  The half-life of carbon-14 is 5730 years. Find (a) its decay constant and (b) the initial activity of of carbon-14.    (a) The decay constant is related to the half-life by the formula: Substituting : (b) The initial activity is given by: where is the initial number of atoms in of carbon-14. The molar mass of carbon-14 is approximately , so: Therefore, the initial activity is:    "
+},
+{
+  "id": "subsec-radioactive_dating-4",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#subsec-radioactive_dating-4",
+  "type": "Example",
+  "number": "5.2.6",
+  "title": "",
+  "body": "  Find the energy emitted in the decay of .    The energy emitted in the decay of can be calculated using the mass difference between the parent and daughter nuclei. The decay reaction is: The energy released is given by: Substituting the atomic masses:     "
+},
+{
+  "id": "subsec-radioactive_dating-5",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#subsec-radioactive_dating-5",
+  "type": "Example",
+  "number": "5.2.7",
+  "title": "",
+  "body": "  The isotope undergoes alpha decay and beta decay. What is the daughter nucleus after each decay?    For the alpha decay: The daughter nucleus is . For the beta decay: The daughter nucleus is .   "
+},
+{
+  "id": "subsec-radioactive_dating-6",
+  "level": "2",
+  "url": "sec-V_radioactivity.html#subsec-radioactive_dating-6",
+  "type": "Example",
+  "number": "5.2.8",
+  "title": "",
+  "body": "  The isotope undergoes beta decay and then gamma decay. What is the daughter nucleus after each decay?    For the beta decay: The daughter nucleus is . For the gamma decay: The daughter nucleus is .   "
+},
+{
+  "id": "sec-V_nuclear_reaction",
+  "level": "1",
+  "url": "sec-V_nuclear_reaction.html",
+  "type": "Section",
+  "number": "5.3",
+  "title": "Nuclear Reactions",
+  "body": " Nuclear Reactions    Nuclear reactions are the process in which nucleus of an atom changes. These changes can be either decay processes, in which the nucleus of an atom emits particles or radiation, or fusion processes, in which two or more atomic nuclei come together to form a heavier nucleus. There are two main types of nuclear reactions:  Nuclear Fission Reactions: These reactions involve the spontaneous decay of an unstable nucleus into a more stable form. Common types of nuclear decay reactions include alpha decay, beta decay, and gamma decay. Fission Reaction   Nuclear Fusion Reactions: These reactions involve the fusion of two atomic nuclei to form a heavier nucleus. This process releases a large amount of energy, and is the reaction that powers the sun. Nuclear fusion reactions are difficult to achieve on Earth, but are being researched as a potential source of clean and abundant energy. Fusion Reaction      In both types of reactions, the sum of the atomic numbers of the reactants must equal the sum of the atomic numbers of the products, and the total mass of the reactants must equal the total mass of the products, according to the law of conservation of matter and energy. In fission reactions, the mass defect of the original nucleus is converted into energy, which is released as kinetic energy of the fission products and as gamma radiation. This energy can be harnessed for practical purposes, such as generating electricity in nuclear power plants, or for destructive purposes, such as in atomic bombs. Binding energy in a fusion reaction refers to the energy required to overcome the repulsive forces between positively charged nuclei and bring them close enough together to form a heavier nucleus through a fusion process. When the nuclei are close enough, they can form a single nucleus through the strong force, releasing a large amount of energy in the process.    Effects of Radiation   In nuclear reaction emits alpha, beta, and other high enegy waves or particles that can knock out atoms or molecules to form ions. These ions come under ionizing radiation. Such radiation can damage living cells and affects protien or DNA molecules. There are several types of radiation, including: alpha radiation, beta radiation, gamma radiation, X-rays, nuclear radiation, and cosmic radiation, etc. Cosmic radiation is high-energy radiation that originates from outside of the Earth's atmosphere. It consists of high-energy particles, including protons and electrons, that are produced by the Sun and other astronomical sources. Radiation doses doses are measured in the Sievert (Sv) unit. The sievert is used to describe the amount of ionizing radiation that has been absorbed by a material. The another unit of doses is Rads (short for \"radiation absorbed dose\"). It is used to quantify the amount of energy deposited in a material by ionizing radiation per unit mass. One rad is 0.01 joule of energy deposited in one kilogram of tissue. That is of energy deposited on the tissue. One sievert is equal to 100 rads. The sievert is the standard unit of measurement used to describe the amount of ionizing radiation that has been absorbed by the human body, and it is used to evaluate the potential health risks associated with exposure to ionizing radiation. We receive 3.1 mSv per year from natural radiation resources, 3.1 mSv per year from medical and dental x-rays, and 0.4 mSv from mammogram. The total unavoidable radiation doses are about 6.2 mSv per year. The allowed safe radiation dose limit for a healthy human is . The risk of radiation induced cancer is much smaller than other hazardous activities such as smoking.    Nuclear Reactor    Nuclear Reactor In nuclear fission reaction neutron is absorbed by unstable nucleus and get splitted into two or more small nuclides with the emission of another neutron\/s. Such neutrons may cause increasing nuclear fission reactions, called the chain reaction. A nuclear reactor is a device that is used to initiate and control a sustained nuclear chain reaction. This reaction is the process by which atomic nuclei release energy through interactions with other particles. The heat produced by the fission reactions is used to generate steam, which in turn drives a turbine and generates electricity. Please click on the animation link: Nuclear Reactor Plant The core of a nuclear reactor contains fuel rods, which contain fuel pellets made of nuclear fuel, such as uranium dioxide. The fuel rods are surrounded by coolant, which is used to transfer heat from the core to a steam generator. The steam generator is used to produce steam, which drives the turbine to generate electricity. In addition to the fuel rods, the core of a nuclear reactor also contains control rods, which are used to regulate the rate of fission reactions by absorbing excess neutrons. The control rods can be moved up and down within the core to control the reaction rate.   "
+},
+{
+  "id": "sec-V_nuclear_reaction-3-3",
+  "level": "2",
+  "url": "sec-V_nuclear_reaction.html#sec-V_nuclear_reaction-3-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "doses Sievert (Sv) "
 },
 {
   "id": "ch-VI_labs",

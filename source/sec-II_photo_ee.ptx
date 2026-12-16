@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_photo_ee" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Photoelectric Effect</title>
+
+      <introduction>
+      
+      <p>
+        In 1887, Heinrich Hertz noticed that a spark gap discharged more readily when ultraviolet light fell 
+        on its electrodes. Subsequent experiments, notably by Philipp Lenard in 1902, showed that light striking 
+        a metal surface ejects electrons. The observed features were puzzling in terms of classical wave theory:
+      </p>
+      <p>
+        <ul>
+          <li>
+            <p>
+              Threshold frequency.
+                Electrons are emitted only if the light frequency exceeds a cutoff <m>f_{0}</m>,
+                which depends on the metal.
+                Increasing the intensity of dim red light does not produce emission, while even
+                weak ultraviolet light does.
+            </p>
+          </li>
+          <li>
+            <p>
+              Kinetic energy.
+                The maximum kinetic energy of the ejected electrons depends on the light
+                frequency, not on its intensity.
+                Intensity affects only the number of electrons emitted.
+            </p>
+          </li>
+          <li>
+            <p>
+              Instantaneous emission.
+                Emission begins essentially immediately, with no measurable delay, even at very
+                low intensity.
+            </p>
+          </li>
+        </ul>
+        A classical wave of sufficient intensity should eventually deliver enough energy to any electron, 
+        regardless of frequency, and the energy should depend on intensity. None of this matches observation.
+         </p>
+   
+      </introduction>
+      
+         <subsection xml:id="subsec-einstein_explanation">
+          <title>Einstein's Explanation</title>
+          <p>
+           In 1905, Albert Einstein proposed that light consists of quanta of energy
+                       <m>hf</m>, which were later named photons. 
+                       <url href="https://sklkarn.github.io/Lab_anim/photoelectric_effect.html">Photoelectric Effect</url>
+                       A photon is absorbed entirely by a single electron.
+                       If the electron is to escape from the metal, it must overcome the binding energy
+                       <m>\phi</m>, called the work function.
+                       The energy balance gives Einstein's photoelectric equation: 
+                       <md>
+                           K_{\max}= hf - \phi
+                       </md>
+                       where <m>K_{\max}</m> is the maximum kinetic energy of an emitted electron.
+                       The most energetic electrons come from the surface, where they lose no energy in
+                       escaping.
+                       The equation explains every observation: 
+                       <ol>
+                        <li>
+                          <p>
+                            Emission occurs only when
+                       <m>hf \gt \phi</m>, so the threshold frequency is <m>f_{0} = \phi/h</m>.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                             <m>K_{\max}</m> depends on frequency, linearly, with slope <m>h</m>.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            Intensity determines the number of photons per second, and hence the number of
+                       electrons, but not the energy of each electron.
+                          </p>
+                        </li>
+                        <li>
+                          <p>
+                            Absorption of a single photon is nearly instantaneous, so there is no delay.
+                                                </p>
+                        </li>
+                       </ol>
+                      Einstein's work on the photoelectric effect was the basis of his Nobel Prize in
+                       Physics, awarded in 1921.
+                       He received the prize for the photoelectric law, not for relativity, which the
+                       committee considered too controversial at the time.
+          </p>
+          <p>
+            <term>Stopping Potential:</term> 
+            The kinetic energy of photoelectrons can be measured by applying a retarding
+                        voltage <m>V_{s}</m> between the emitter and a collector.
+                        The current stops when
+                        <md>
+                            eV_{s} = K_{\max}= hf - \phi
+                        </md>
+                        Plotting the stopping voltage against frequency gives a straight line with slope
+                        <m>h/e</m> and intercept <m>\phi/e</m> on the frequency axis.
+                        Robert Millikan performed this measurement carefully in 1914-1916.
+                        Although he had initially hoped to disprove Einstein's interpretation, his data
+                        confirmed the equation and allowed him to determine <m>h</m> to within about
+                        half a percent.
+                        He received the Nobel Prize in 1923, partly for this work.
+          </p>
+
+          <example>
+            <p>
+              Sodium has a work function of about 2.28 eV.
+                            Its threshold wavelength is
+                            <md>
+                                \lambda_{0} = \frac{hc}{\phi}= \frac{1240\ \text{eV nm}}{2.28\ \text{eV}}\approx 544\ \text{nm}
+                            </md>
+                            Light at <m>400 \, nm</m> has photon energy <m>1240/400 = 3.10</m> eV, so the maximum
+                            kinetic energy of the ejected electrons is
+                            <md>
+                                K_{\max}= 3.10 - 2.28 = 0.82\ \text{eV}
+                            </md>
+                            Light at <m>600 \, nm</m>, which is below threshold, produces no photoelectrons regardless
+                            of its intensity.
+            </p>
+          </example>
+         </subsection>
+   
+
+  <subsection xml:id="subsec-compton_effect">
+    <title>Momentum of a Photon</title>
+  
+    <p>
+      Maxwell's electromagnetic theory implies that light carries momentum, and the
+            momentum flux of a beam can be measured as a radiation pressure.
+            For a photon, combining <m>E = hf</m> with <m>E = pc</m> for a massless particle
+            gives
+            <md>
+                p = \frac{hf}{c}= \frac{h}{\lambda}
+            </md>
+            A <m>500 \,nm</m> photon has momentum
+            <m>p = 1.33 \times 10^{-27}\ \text{kg m s}^{-1}</m>.
+            The momentum is tiny, but it is measurable, and radiation pressure has been
+            demonstrated in laboratory experiments and used to propel spacecraft sails.
+    </p>
+
+  </subsection>
+
+ 
+
+
+</section>

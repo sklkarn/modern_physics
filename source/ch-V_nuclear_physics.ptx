@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-V_nuclear_physics" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Nuclear Physics</title>
+
+  <introduction>
+    <p> 
+      Nuclear physics studies the structure, stability, and reactions of atomic nuclei
+            made of protons and neutrons (collectively called nucleons).
+             Nucleons occupy a volume roughly <m>10^{-15}\text{ m}=1\text{ fm}</m>
+across about <m>100,000</m> times smaller than the surrounding electron
+cloud yet they hold more than <m>99.9\%</m> of an atom's mass. Protons and neutrons have approximately
+the same mass, but protons carry one unit of positive charge and neutrons carry no charge. 
+    </p>
+    <image source="nucleus.jpeg" width="40%"/>
+     
+    <p>
+      A nuclide is written in standard isotopic notation as:
+            <md>
+                {}_{Z}^{A}\text{X}
+            </md>
+            <m>Z</m> (Atomic number): Number of protons in the nucleus; defines the chemical
+            element and symbol <m>\text{X}</m>. <m>A</m> (Mass number): Total number of
+            nucleons (<m>A = Z + N</m>). <m>N</m> (Neutron number): Number of neutrons
+            (<m>N = A - Z</m>). 
+             The nucleons are held together by the strong nuclear force. 
+      Strong nuclear force is a very short-range attractive force that acts between 
+      nucleons and helps keep the nucleus from flying apart due to the repulsive 
+      force of the positively charged protons. The different number of neutrons 
+      in a nucleus of the same element forms the isotopes <em>isotopes</em> of the atom. 
+    </p>
+    <p>
+      <ul>
+        <li>
+          <p>
+             Isotopes: Same <m>Z</m>, different <m>N</m> (same element, different mass). 
+          </p>
+        </li>
+        <li>
+          <p>
+             Isobars: Same <m>A</m>, different <m>Z</m> and <m>N</m>. 
+          </p>
+        </li>
+        <li>
+          <p>
+            Isotones: Same <m>N</m>, different <m>Z</m> and <m>A</m>.
+          </p>
+        </li>
+      </ul>
+    </p>
+  
+     
+    </introduction>
+
+   
+
+
+ 
+  <!-- include sections -->
+
+   <xi:include href="sec-V_binding_energy.ptx" />
+    <xi:include href="sec-V_radioactivity.ptx" />
+       <xi:include href="sec-V_nuclear_reaction.ptx" />
+ 
+
+</chapter>

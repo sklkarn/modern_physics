@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_matter_waves" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Matter Waves</title>
+
+    <introduction>
+     <p>
+    <term>The de Broglie Hypothesis</term> 
+    In 1923 and 1924, Louis de Broglie, in his doctoral thesis, proposed a symmetry
+        between light and matter.
+        If light, which had long been regarded as a wave, has a particle aspect given by
+        <m>E = hf</m> and <m>p = h/\lambda</m>, then particles such as electrons might
+        have a wave aspect with the same relations.
+        The de Broglie wavelength of a particle with momentum <m>p</m> is
+        <md>
+            \lambda = \frac{h}{p}
+        </md>
+        For a non-relativistic particle of mass <m>m</m> and kinetic energy <m>K</m>,
+        <m>p = \sqrt{2mK}</m>, so
+        <md>
+            \lambda = \frac{h}{\sqrt{2mK}}
+        </md>
+        De Broglie's idea was initially a conjecture, and Einstein's endorsement helped
+        bring it to wide attention.
+        It explained the Bohr quantization condition <m>mvr = n\hbar</m> as the
+        requirement that the electron's wave fit an integer number of wavelengths around
+        its orbit: <m>2\pi r = n\lambda</m>.
+        This is a reformulation of Bohr's rule, not a replacement for it, but it gave
+        the first physical picture of why the orbits are quantized.
+  </p>
+    </introduction>
+
+  <subsection xml:id="subsec-wavelengths_of_matter">
+    <title>Wavelengths of Matter</title>
+    <p>
+      Matter waves are negligible for everyday objects because their wavelengths are
+            extremely small.
+            A 0.15 kg baseball moving at 40 m/s has
+            <md>
+                \lambda = \frac{6.626 \times 10^{-34}}{0.15 \times 40}\approx 1.1 \times 10^{-34}\ \text{m}
+            </md>
+            which is far below anything that could be detected.
+            For an electron accelerated through a potential difference <m>V</m>, the kinetic
+            energy is <m>eV</m>, and
+            <md>
+                \lambda = \frac{h}{\sqrt{2m_{e} eV}}\approx \frac{1.226\ \text{nm}}{\sqrt{V}}
+            </md>
+            with <m>V</m> in volts.
+            An electron accelerated through 100 V has a wavelength of about 0.123 nm,
+            comparable to atomic spacings in crystals.
+            This is why electron waves can be diffracted by crystals.
+            For thermal neutrons at room temperature, <m>\lambda</m> is about 0.15 nm, which
+            is also comparable to crystal spacings.
+            Neutron diffraction is now a standard technique for determining the positions of
+            light atoms and magnetic structures.
+    </p>
+  </subsection>
+
+<subsection xml:id="subsec-electron-diffraction">
+  <title>Electron Diffraction</title>
+  <p>
+     In 1927, Clinton Davisson and Lester Germer, working at
+        Bell Laboratories, directed a beam of low-energy electrons at a nickel crystal
+        and observed an angular distribution of scattered electrons with peaks at
+        specific angles.
+        The pattern matched the Bragg diffraction condition
+        <m>n\lambda = 2d\sin\theta</m> for the de Broglie wavelength of the electrons.
+        Independently, George Paget Thomson, son of J.
+        J.
+        Thomson, observed diffraction of electrons transmitted through thin metal foils.
+        Thomson's father had discovered the electron as a particle in 1897, and the son
+        demonstrated that it also behaves as a wave.
+        The two shared the 1937 Nobel Prize in Physics.
+        The Davisson--Germer experiment confirmed de Broglie's hypothesis
+        quantitatively.
+        The observed diffraction angles matched the calculated wavelength to within
+        experimental error.
+         </p>
+         <p>
+         <term>Diffraction of Single Particles</term>
+          Diffraction of electrons, neutrons, atoms, and even large molecules has since been observed.
+        Ultracold atoms, buckminsterfullerene (<m>C_{60}</m>), and molecules with
+        several thousand atoms have all produced interference patterns in two-slit or
+        grating experiments.
+        In these experiments, one particle arrives at a time, and the pattern builds up
+        gradually.
+        This is the strongest demonstration that wave behavior is a property of
+        individual particles, not of collections of them.
+         </p>
+</subsection>
+
+
+<subsection xml:id="subsec-wave-particle-duality">
+  <title>Wave-Particle Duality </title>
+  <p>
+    <term>Two-Slit Interference with Single Particles</term> Consider a beam of electrons
+        directed at a screen with two narrow slits, with a detector behind it.
+        Each electron arrives at a single point on the detector, a localized event
+        characteristic of a particle.
+        But as more electrons arrive, the pattern of hits forms an interference pattern
+        with bright and dark fringes, a characteristic of waves.
+        The quantum description resolves this by assigning a complex probability
+        amplitude <m>\psi(x)</m> to the electron at each point on the detector.
+        The probability of detection is <m>|\psi|^{2}</m>.
+        For two slits, the amplitude is the sum of the amplitudes from each slit:
+        <md>
+            \psi = \psi_{1} + \psi_{2}, \qquad P = |\psi_{1} + \psi_{2}|^{2} = |\psi_{1}|^{2} + |\psi_{2}|^{2} + 2\,\text{Re}(\psi_{1}^{*}\psi_{2})
+        </md>
+        The cross term produces the interference. Attempts to determine which slit each electron passes through destroy the interference, 
+        because the measurement changes the state of the system. This is the essence of complementarity: wave and particle 
+        descriptions are mutually exclusive in a given experiment, but both are needed to describe the full set of observations.
+  </p>
+
+  <p>
+    Wave Packets and Particle Localization
+A monochromatic plane wave extends over all space, which is inconsistent with a localized particle. A localized 
+particle is represented by a wave packet, a superposition of plane waves with a spread of wavelengths. 
+The group velocity of the packet is the velocity of the particle, and the packet's width is determined by 
+the range of wavelengths included. Narrow packets require a broad range of momenta, a relationship made 
+precise by the uncertainty principle.
+  </p>
+</subsection>
+
+</section>

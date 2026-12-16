@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_III" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 3 </title>
+  
+  <exercise>
+    <statement>
+      <p>
+       Under the Born rule, what physical quantity is given by <m>|\psi(x, t)|^{2}</m>
+                    for a normalized one-dimensional wave function <m>\psi(x, t)</m>?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            Probability density of finding the particle at position <m>x</m> and time <m>t</m>.
+          </p>
+        </statement>
+        <feedback>
+          <p>Correct. According to the Born rule, <m>|\psi(x, t)|^{2}</m> represents the probability density of finding the particle at position <m>x</m> and time <m>t</m>.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Any other physical quantity, such as energy or momentum.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The correct answer is the probability density of finding the particle at position <m>x</m> and time <m>t</m>.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+  
+ <exercise>
+    <statement>
+      <p>
+        What is the physical interpretation of the wave function <m>\psi(x, t)</m> itself, as opposed to its squared magnitude?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            The wave function <m>\psi(x, t)</m> contains the complete information about the quantum state of the particle, but its squared magnitude gives the probability density.
+          </p>
+        </statement>
+        <feedback>
+          <p>Correct. The wave function itself is a complex-valued quantity that encodes the full quantum state, while <m>|\psi(x, t)|^{2}</m> gives the probability density.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The wave function directly gives the probability of finding the particle at a given position and time.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The probability is given by the squared magnitude of the wave function, not the wave function itself.</p>
+        </feedback>
+      </choice>
+    </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+      Consider a particle in a one-dimensional infinite potential well of width <m>L</m>. 
+      What is the form of the normalized wave function for the ground state?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          <m>\psi_1(x) = \sqrt{\frac{2}{L}} \sin\left(\frac{\pi x}{L}\right)</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Correct. The ground state wave function for a particle in a one-dimensional infinite potential well is <m>\psi_1(x) = \sqrt{\frac{2}{L}} \sin\left(\frac{\pi x}{L}\right)</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          <m>\psi_1(x) = \sqrt{\frac{1}{L}} \sin\left(\frac{2\pi x}{L}\right)</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Incorrect. The correct ground state wave function is <m>\psi_1(x) = \sqrt{\frac{2}{L}} \sin\left(\frac{\pi x}{L}\right)</m>.</p>
+      </feedback>
+    </choice>
+  </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+      What is the energy of the ground state for a particle in a one-dimensional infinite potential well of width <m>L</m>?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          <m>E_1 = \frac{\pi^2 \hbar^2}{2mL^2}</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Correct. The ground state energy for a particle in a one-dimensional infinite potential well is <m>E_1 = \frac{\pi^2 \hbar^2}{2mL^2}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          <m>E_1 = \frac{2\pi^2 \hbar^2}{mL^2}</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Incorrect. The correct ground state energy is <m>E_1 = \frac{\pi^2 \hbar^2}{2mL^2}</m>.</p>
+      </feedback>
+    </choice>
+  </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+      Suppose <m>\psi_{1}(x)</m> and <m>\psi_{2}(x)</m> are normalized wave functions
+            with <m>\int_{-\infty}^{\infty}\psi_{1}^{*}(x)\psi_{2}(x)\,dx = 0</m>.
+            For <m>\Psi(x) = \frac{1}{\sqrt{2}}(\psi_{1}(x) + e^{i\phi}\psi_{2}(x))</m> with
+            real <m>\phi</m>, what is <m>\int_{-\infty}^{\infty}|\Psi(x)|^{2}\,dx</m>?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          <m>\int_{-\infty}^{\infty}|\Psi(x)|^{2}\,dx = 1</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Correct. Since <m>\psi_{1}(x)</m> and <m>\psi_{2}(x)</m> are normalized and orthogonal, the superposition <m>\Psi(x) = \frac{1}{\sqrt{2}}(\psi_{1}(x) + e^{i\phi}\psi_{2}(x))</m> is also normalized, giving <m>\int_{-\infty}^{\infty}|\Psi(x)|^{2}\,dx = 1</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          <m>\int_{-\infty}^{\infty}|\Psi(x)|^{2}\,dx = \frac{1}{2}</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Incorrect. The correct value is <m>1</m> because the superposition of two normalized and orthogonal wave functions remains normalized.</p>
+      </feedback>
+    </choice>
+  </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+     For a particle in a one-dimensional infinite square well of width <m>L</m>
+           extending from <m>x = 0</m> to <m>x = L</m>, how many internal nodes (zeros
+           strictly inside <m>0 &lt; x &lt; L</m>) does the <m>n = 4</m> stationary state
+           have?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          <m>3</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Correct. The <m>n = 4</m> stationary state has <m>n-1 = 3</m> internal nodes.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          <m>4</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Incorrect. The number of internal nodes for the <m>n</m>-th stationary state is <m>n-1</m>, so for <m>n = 4</m>, there are <m>3</m> internal nodes.</p>
+      </feedback>
+    </choice>
+  </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+     A particle in a one-dimensional infinite box of width <m>L</m>
+           (<m>0 \le x \le L</m>) is prepared in the normalized superposition
+           <m>\psi(x) = \sqrt{\frac{2}{3}}\psi_{1}(x) + \frac{1}{\sqrt{3}}\psi_{2}(x)</m>.
+           What is the probability of measuring energy <m>E_{2}</m>?
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          <m>\frac{1}{3}</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Correct. The probability of measuring energy <m>E_{2}</m> is the square of the coefficient of <m>\psi_{2}(x)</m> in the superposition, which is <m>\left(\frac{1}{\sqrt{3}}\right)^{2} = \frac{1}{3}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          <m>\frac{2}{3}</m>
+        </p>
+      </statement>
+      <feedback>
+        <p>Incorrect. The probability of measuring energy <m>E_{2}</m> is given by the square of the coefficient of <m>\psi_{2}(x)</m>, which is <m>\frac{1}{3}</m>, not <m>\frac{2}{3}</m>.</p>
+      </feedback>
+    </choice>
+  </choices>
+ </exercise>
+ </exercises>
+

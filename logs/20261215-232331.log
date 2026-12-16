@@ -1,0 +1,4 @@
+WARNING : A project already exists in `/home/sk/Desktop/modern_physics`.
+WARNING : Use `pretext update --force` to refresh initialization of an existing project
+WARNING : or `pretext init --file FILENAME` to refresh a specific file.
+INFO    : 

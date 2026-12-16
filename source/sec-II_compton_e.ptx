@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_compton_e" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Compton Effect</title>
+
+        
+      <p>
+        In 1922, Arthur Compton studied the scattering of X-rays from electrons in graphite.
+                Classical Thomson scattering predicted that the scattered X-rays would have the
+                same wavelength as the incident radiation.
+                Compton observed a second, longer wavelength in the scattered beam, and the
+                shift increased with scattering angle.
+                Compton treated the photon as a particle colliding with an electron initially at rest.
+                Applying conservation of energy and momentum, and using the relativistic
+                relation for the electron, gives
+                <md>
+                    \Delta\lambda = \lambda' - \lambda = \frac{h}{m_{e} c}(1 - \cos\theta) = \lambda_{C}(1 - \cos\theta)
+                </md>
+                where <m>\lambda_{C} = h/(m_{e} c) = 2.426\ \text{pm}</m> is the Compton
+                wavelength of the electron, and <m>\theta</m> is the scattering angle.
+                The shift is independent of the incident wavelength and depends only on the
+                angle.
+                At <m>\theta = 90°</m>, the shift is 2.43 pm.
+                For an X-ray of wavelength 0.0710 nm, this is a change of about <m>3\%</m>, easily measurable.
+               
+               The Compton shift cannot be explained by classical
+                wave theory, which predicts no change in wavelength.
+                It is direct evidence that light scatters from electrons as particles with
+                energy and momentum.
+                Compton shared the 1927 Nobel Prize in Physics for this discovery.
+      </p>
+      <p>
+        <term>Energy of the Scattered Photon</term>
+        Energy conservation gives the scattered photon energy as
+                <md>
+                    E' = \frac{E}{1 + \dfrac{E}{m_e c^2}(1 - \cos\theta)}
+                </md>
+                For a 100 keV photon, the scattered energy at <m>\theta = 90°</m> is about <m>
+                  72 \,  keV  </m>, and the recoil electron carries the difference.
+                This is important in radiation dosimetry and medical imaging, where Compton
+                scattering is a major source of energy deposition in tissue.
+      </p>
+        <image source="compton_effect-2.jpeg" width="50%"/>
+      <p>
+        <term>Derivation of the Compton Formula:</term> 
+        The Compton effect derivation treats scattering as a relativistic collision
+                between a photon and a stationary, nearly free electron, applying conservation
+                of energy and conservation of momentum to obtain the wavelength shift
+                <m>\Delta\lambda</m> as a function of scattering angle <m>\theta</m>.
+                In the diagram, an incoming photon with wavelength <m>\lambda</m> and energy
+                                <m>E = hc/\lambda</m> hits an electron initially at rest, transferring part of
+                                its energy and momentum to the recoiling electron so the scattered photon
+                                emerges with a longer wavelength <m>\lambda'</m> at angle <m>\theta</m>.
+           <ol>
+            <li>
+              <title>Initial and Final Four-Momenta:</title> 
+              <p>
+                               Let the incoming photon travel along the <m>+x</m>
+                                axis: <em>Incident photon:</em> energy <m>E = h\nu = \frac{hc}{\lambda}</m>, momentum
+                                magnitude <m>p = \frac{E}{c}= \frac{h}{\lambda}</m>, momentum vector
+                                <m>\mathbf{p}= \left(\frac{h}{\lambda}, 0, 0\right)</m>.
+                                <em>Target electron (initially at rest):</em> rest energy <m>m_{e} c^{2}</m>, momentum
+                                <m>\mathbf{p}_{e} = \mathbf{0}</m>, total initial energy
+                                <m>E_{e} = m_{e} c^{2}</m>. 
+            </p>
+            <p>
+               After scattering, the photon deflects by angle 
+                                <m>\theta</m> from the <m>+x</m> axis with wavelength <m>\lambda'</m> and energy
+                                <m>E' = \frac{hc}{\lambda'}</m>, while the electron recoils with momentum
+                                <m>\mathbf{p}_{e}'</m> and total relativistic energy
+                                <md>E_{e}' = \sqrt{(p_{e}' c)^{2} + (m_{e} c^{2})^{2}}</md>: 
+                                <em>Scattered photon momentum:</em>
+                                <m>\mathbf{p}' = \left(\frac{h}{\lambda'}\cos\theta,\, \frac{h}{\lambda'}\sin\theta,\, 0\right)</m>.
+            </p>
+            </li>
+            <li>
+              <title>Conservation of Momentum:</title>
+              <p>
+                Vector momentum conservation <m>\mathbf{p}= \mathbf{p}' + \mathbf{p}_{e}'</m>
+                                gives the components of the recoiling electron's momentum
+                                <m>\mathbf{p}_{e}' = (p_{ex}', p_{ey}', 0)</m>:
+                                <md>
+                                    p_{ex}' = \frac{h}{\lambda}- \frac{h}{\lambda'}\cos\theta, \qquad p_{ey}' = -\frac{h}{\lambda'}\sin\theta
+                                </md>
+                                Squaring and adding both components yields <m>(p_{e}')^{2}</m>:
+                                <md>
+                                    (p_{e}')^{2} = (p_{ex}')^{2} + (p_{ey}')^{2} = h^{2}\left[\frac{1}{\lambda^{2}}+ \frac{1}{(\lambda')^{2}}- \frac{2\cos\theta}{\lambda\lambda'}\right]
+                                </md>
+                                Multiplying by <m>c^{2}</m> gives:
+                                <md>
+                                    (p_{e}' c)^{2} = h^{2} c^{2}\left[\frac{1}{\lambda^{2}}+ \frac{1}{(\lambda')^{2}}- \frac{2\cos\theta}{\lambda\lambda'}\right]
+                                </md>
+              </p>
+            </li>
+            <li>
+              <title>Conservation of Energy:</title>
+              <p>
+                Total relativistic energy before and after the collision is:
+                                <md>
+                                    E + m_{e} c^{2} = E' + E_{e}'
+                                </md>
+                                Rearranging to isolate the electron's final energy <m>E_{e}'</m>:
+                                <md>
+                                    E_{e}' = (E - E') + m_{e} c^{2} = hc\left(\frac{1}{\lambda}- \frac{1}{\lambda'}\right) + m_{e} c^{2}
+                                </md>
+                                Square both sides:
+                                <md>
+                                    (E_{e}')^{2} = h^{2} c^{2}\left(\frac{1}{\lambda}- \frac{1}{\lambda'}\right)^{2} + 2 m_{e} c^{2} \, hc\left(\frac{1}{\lambda}- \frac{1}{\lambda'}\right) + (m_{e} c^{2})^{2}
+                                </md>
+                                <md>
+                                    (E_{e}')^{2} = h^{2} c^{2}\left[\frac{1}{\lambda^{2}}+ \frac{1}{(\lambda')^{2}}- \frac{2}{\lambda\lambda'}\right] + 2 m_{e} h c^{3}\left(\frac{1}{\lambda}- \frac{1}{\lambda'}\right) + (m_{e} c^{2})^{2}
+                                </md>
+              </p>
+            </li>
+            <li>
+              <title>Relativistic Energy-Momentum Relation:</title>
+              <p>
+               Use the relativistic energy--momentum relation for the electron:
+                               <md>
+                                   (E_{e}')^{2} - (p_{e}' c)^{2} = (m_{e} c^{2})^{2}
+                               </md>
+                               Substitute <m>(E_{e}')^{2}</m> from Step 3 and <m>(p_{e}' c)^{2}</m> from Step
+                               2.
+                               The <m>(m_{e} c^{2})^{2}</m> terms cancel, and the
+                               <m>\frac{1}{\lambda^{2}}+ \frac{1}{(\lambda')^{2}}</m> terms cancel:
+                               <md>
+                                   h^{2} c^{2}\left(-\frac{2}{\lambda\lambda'}+ \frac{2\cos\theta}{\lambda\lambda'}\right) + 2 m_{e} h c^{3}\left(\frac{1}{\lambda}- \frac{1}{\lambda'}\right) = 0
+                               </md>
+                               Simplify
+                               <m>\frac{1}{\lambda}- \frac{1}{\lambda'}= \frac{\lambda' - \lambda}{\lambda\lambda'}</m>
+                               and divide through by <m>2hc</m>:
+                               <md>
+                                   -\frac{hc}{\lambda\lambda'}(1 - \cos\theta) + m_{e} c^{2} \frac{\lambda' - \lambda}{\lambda\lambda'}= 0
+                               </md>
+                               Multiply both sides by <m>\frac{\lambda\lambda'}{m_{e} c^{2}}</m> and set
+                               <m>\Delta\lambda = \lambda' - \lambda</m>:
+                               <md>
+                                   \Delta\lambda = \lambda' - \lambda = \frac{h}{m_{e} c}(1 - \cos\theta)
+                               </md>
+                               Here
+                               <m>\lambda_{C} = \frac{h}{m_{e} c}\approx 2.426 \times 10^{-12}\text{ m}</m> is
+                               the Compton wavelength of the electron.
+              </p>
+            </li>
+           </ol>     
+      </p>
+ 
+
+</section>

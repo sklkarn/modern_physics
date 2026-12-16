@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-IV_electron_config" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quantum Numbers</title>
+
+    <introduction>
+     
+  <p> 
+    Rutherford's atomic model successfully explained the existence of a small, dense nucleus but raised a serious problem. 
+    According to classical physics, an electron orbiting the nucleus should continuously emit electromagnetic radiation, 
+    lose energy, and spiral into the nucleus within about <m>10^{_10}</m> s. Since atoms are stable, this prediction is 
+    clearly incorrect. 
+         </p>
+  <p>
+    Quantum mechanics resolves this difficulty by proposing that electrons can occupy only certain allowed energy states, 
+    called quantum states. Each electron in an atom is described by a unique set of four quantum numbers. 
+    These numbers describe the electron's energy, orbital shape, orientation, and spin. 
+    <ol>
+      <li>
+        <p>
+          Principal Quantum Number <m>(n)</m>: The principal quantum number, <m>n = 1, 2, 3, \ldots</m>, specifies the electron's main energy level or shell. 
+          It also determines the approximate size of the orbital. Larger values of <m>n</m> correspond to higher energies and greater 
+          average distances from the nucleus.
+        </p>
+      </li>
+      <li>
+        <p>
+          Azimuthal (Angular Momentum) Quantum Number (<m>\ell </m>): The azimuthal quantum number, <m>\ell = 0, 1, 2, \ldots, n-1</m>, 
+          determines the shape of the orbital. By convention, <m>\ell</m> are labeled <m>s, p, d, f</m>. 
+          For example, 
+          <m>\ell=0</m> corresponds to an <m>s</m> orbital, which is spherical in shape.
+          <m>\ell=1</m> corresponds to a <m>p</m> orbital, which has a dumbbell shape. 
+          <m>\ell=2</m> corresponds to a <m>d</m> orbital, which typically has a four-lobed (cloverleaf) shape. 
+          <m>\ell=3</m> corresponds to an <m>f</m> orbital, which has a more complex multi-lobed shape.
+          </p>
+      </li>
+      <li>
+        <p>
+          Magnetic Quantum Number (<m>m_\ell</m>): The magnetic quantum number, <m>m_\ell = -\ell, \ldots, \ell</m>, 
+          specifies the orientation of the orbital in space. An <m>\ell = 1</m> subshell has three orbitals, 
+          <m>m_\ell = -1, 0, +1,</m> corresponding to the three <m>p</m> orbitals.
+        </p>
+      </li>
+      <li>
+        <p>
+          Spin quantum number <m>(m_s = +\frac{1}{2} \text{ or } \, 1\frac{1}{2})</m>: describes an intrinsic angular 
+          momentum of the electron, often pictured as "<em>up</em>" or "<em>down</em>." It has no classical analogue.
+        </p>
+      </li>
+    </ol>
+    The quantum numbers obey rules that organize the periodic table: 
+    <ul>
+      <li>
+        <p>
+          For a given <m>n</m>, <m>\ell</m> can take the values <m>0</m> through <m>n - 1</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          For a given <m>\ell</m>, <m>m_\ell</m> can take the values <m>-\ell</m> through <m>+\ell</m>.
+        </p>
+      </li>
+      <li>
+        <p>
+          A single orbital (a unique combination of <m>n, \ell, m_\ell</m>) holds at most two electrons, 
+          which must have opposite spins.
+        </p>
+      </li>
+    </ul>
+     </p>
+     <p>
+      These rules follow from the <term>Pauli exclusion principle:</term> no two electrons in an atom can have the same 
+      set of four quantum numbers. The total number of electrons in the shell with principal quantum number <m>n</m> is 
+      therefore <m>2n^2</m>.
+     </p>
+         </introduction>
+
+     <subsection xml:id="subsec-electron_config">
+      <title>Electron Configurations</title>
+      <p>
+        To assign electrons to orbitals, we fill them in order of increasing energy, following the <alert>Aufbau principle</alert>. 
+        For most purposes the approximate order is: 
+        <md>
+          1s \to 2s \to 2p \to 3s \to 3p \to 4s \to 3d \to 4p \to \ldots
+        </md>
+        Two further rules govern the filling: 
+        <ul>
+          <li><em>Hund's rule:</em> within a subshell, electrons occupy separate orbitals with parallel spins before 
+          any orbital receives a second electron. This minimizes electron-electron repulsion.</li>
+          <li><em>Pauli principle:</em> as above, each orbital holds at most two electrons with opposite spins.</li>
+        </ul>
+        
+      </p>
+
+      <example>
+        <p>
+          <url href="https://sklkarn.github.io/Lab_anim/periodic_table.html">Periodic Table</url>
+              <ul>
+          <li>Helium (<m>Z = 2</m>): <m>1s^2</m></li>
+          <li>Carbon (<m>Z = 6</m>): <m>1s^2 2s^2 2p^2</m></li>
+          <li>Oxygen (<m>Z = 8</m>): <m>1s^2 2s^2 2p^4</m></li>
+          <li>Iron (<m>Z = 26</m>): <m>[Ar] 4s^2 3d^6</m></li>
+        </ul>
+        </p>      
+        </example>
+        <p>
+          Electrons in the outermost shell, the valence electrons, largely determine chemical behavior. 
+          This is why elements in the same group of the periodic table, which share valence configurations, react similarly. 
+          Sodium <m>(1s^2 2s^2 2p^6 3s^1)</m> and potassium (<m> \cdots 4s^1</m>) both have one valence electron and 
+          are both highly reactive metals.
+        </p>
+     </subsection>
+      
+</section>

@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_I" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 1 </title>
+  
+ 
+  <exercise>
+    <statement>
+      <p>
+        Why does a classical Rutherford atom with an electron orbiting a nucleus face an immediate theoretical instability?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>In a classical Rutherford atom, an electron orbiting the nucleus would continuously emit electromagnetic radiation due to its acceleration, losing energy and spiraling into the nucleus almost immediately, leading to instability.</p>
+        </statement>
+        <feedback>
+          <p>Correct. According to classical electrodynamics, an accelerating charge radiates energy. Therefore, an electron in a circular orbit around the nucleus would radiate energy, causing it to spiral into the nucleus, which contradicts the observed stability of atoms.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The electron in a classical Rutherford atom remains stable in its orbit indefinitely.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Classical physics predicts that the electron would radiate energy and collapse into the nucleus, which is not observed in reality.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Explain why the Bohr model of the atom successfully resolves the instability problem of the classical Rutherford atom.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The Bohr model introduces quantized orbits for electrons, where they do not radiate energy while in these stable orbits, thus preventing the collapse predicted by classical physics.</p>
+        </statement>
+        <feedback>
+          <p>Correct. By postulating that electrons can only occupy certain discrete energy levels and do not emit radiation while in these levels, the Bohr model successfully explains the stability of atoms that classical physics could not.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The Bohr model still predicts that electrons will spiral into the nucleus, similar to the classical Rutherford atom.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The Bohr model specifically addresses the instability problem by introducing stable, quantized orbits for electrons.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        What is the significance of the quantization of angular momentum in the Bohr model?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The quantization of angular momentum in the Bohr model ensures that electrons can only occupy specific, discrete orbits with fixed energies, preventing the continuous energy loss predicted by classical physics and thus stabilizing the atom.</p>
+        </statement>
+        <feedback>
+          <p>Correct. By quantizing angular momentum, the Bohr model restricts electrons to certain allowed orbits, which explains the stability of atoms and the discrete spectral lines observed experimentally.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The quantization of angular momentum has no significant effect on the stability of the atom.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The quantization of angular momentum is crucial for explaining why electrons do not spiral into the nucleus and why atoms have discrete energy levels.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Describe the main limitations of the Bohr model of the atom.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The Bohr model cannot accurately describe atoms with more than one electron, does not account for electron spin, and fails to explain fine structure and the Zeeman effect.</p>
+        </statement>
+        <feedback>
+          <p>Correct. While the Bohr model successfully explains the hydrogen atom's spectral lines, it has several limitations, including its inability to handle multi-electron atoms and more complex atomic phenomena.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The Bohr model has no limitations and perfectly describes all atomic phenomena.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The Bohr model is limited to explaining the hydrogen atom and cannot account for more complex atomic structures or effects.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Why could classical electrodynamics not account for the sharp, discrete emission lines observed in low-pressure atomic gases?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Classical mechanics allows continuous orbital energies and continuous radiation frequencies as an electron spirals inward.</p>
+        </statement>
+        <feedback>
+          <p>Exactly!Without quantized stationary states, a spiraling electron would emit a continuous spectrum of shifting frequencies rather than sharp spectral lines.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Emission lines require magnetic monopoles inside the atomic nucleus.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Magnetic monopoles are not required to explain emission lines; the issue lies in the continuous nature of classical radiation predictions.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+       Under Galilean relativity, if a pulse of light moves at speed <m>c</m> relative
+               to a stationary frame, what speed would a classical observer moving at speed
+               <m>v</m> toward the source measure?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p> <m>c + v</m> </p>
+        </statement>
+        <feedback>
+          <p>Correct. Classically, one would expect the observer to measure a speed of <m>c + v</m> for the light pulse, but the Michelson-Morley experiment showed that the speed of light is independent of the motion of the source or observer, highlighting the failure of Galilean velocity addition for light.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p> <m>c - v</m> </p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Classically, one might expect the observer to measure a speed of <m>c - v</m> if moving toward the source, but this does not match experimental observations for light.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        What was the significance of the null result of the Michelson-Morley experiment for the concept of the ether?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The null result indicated that the ether did not exist, as the speed of light was found to be constant regardless of the Earth's motion through the supposed ether.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The failure to detect any variation in the speed of light led to the abandonment of the ether concept and paved the way for special relativity.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The null result confirmed the existence of the ether and its influence on the speed of light.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The null result actually contradicted the existence of the ether, as no effect on the speed of light was observed.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+       Why did Maxwell's equations create tension with Galilean transformations in late-19th-century physics?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Maxwell's equations predict that the speed of light is constant in all inertial frames, which contradicts the Galilean transformation that assumes velocities simply add. This inconsistency highlighted the need for a new framework, ultimately leading to special relativity.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The tension arises because Galilean transformations do not preserve the form of Maxwell's equations, indicating that classical mechanics needed to be revised to accommodate the constancy of the speed of light.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Maxwell's equations are fully compatible with Galilean transformations, so there was no tension.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Maxwell's equations imply a constant speed of light, which is not consistent with the Galilean addition of velocities, creating a fundamental conflict in late-19th-century physics.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Which statement best summarizes why classical physics proved inadequate at atomic and high-speed scales?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Classical physics could not account for phenomena at atomic scales, such as the discrete energy levels of electrons, nor could it explain the constancy of the speed of light at high velocities. This inadequacy led to the development of quantum mechanics and special relativity.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The failure of classical physics to describe atomic and high-speed phenomena necessitated the development of new theories that could accurately predict observations in these regimes.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Classical physics was fully adequate at all scales, so there was no need for new theories.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Classical physics fails to explain atomic-scale phenomena and the behavior of objects moving at speeds close to the speed of light, highlighting the need for quantum mechanics and special relativity.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+  <exercise>
+    <statement>
+      <p>
+       An observer standing on a train platform watches a train move past at a constant
+               speed of <m>v = 25\text{ m/s}</m> in the <m>+x</m> direction.
+               Inside the train, a passenger walks forward at <m>2\text{ m/s}</m> relative to
+               the train.
+               According to Galilean transformations, what is the passenger's velocity relative
+               to the platform observer?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>27 m/s</p>
+        </statement>
+        <feedback>
+          <p>Correct. According to Galilean transformations, the passenger's velocity relative to the platform observer 
+            is the sum of the train's velocity and the passenger's velocity relative to the train: <m>25\text{ m/s} + 2\text{ m/s} = 27\text{ m/s}</m>.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>23 m/s</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. According to Galilean transformations, the passenger's velocity relative to the platform observer 
+            is the sum of the train's velocity and the passenger's velocity relative to the train: <m>25\text{ m/s} + 2\text{ m/s} = 27\text{ m/s}</m>.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+<exercise>
+    <statement>
+      <p>
+        Which of the following laws of physics is not invariant under Galilean transformations?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Maxwell's equations</p>
+        </statement>
+        <feedback>
+          <p>Correct. Maxwell's equations are not invariant under Galilean transformations, which was a key insight leading to the development of special relativity.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Newton's laws of motion</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Newton's laws of motion are invariant under Galilean transformations.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+  <exercise>
+    <statement>
+      <p>
+        In the context of special relativity, what is the significance of the light cone in spacetime diagrams?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The light cone represents the boundary between events that can causally affect each other and those that cannot, defining the limits of causal influence in spacetime.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The light cone illustrates the structure of spacetime and the causal relationships between events, indicating which events can influence each other based on the speed of light.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The light cone represents the trajectory of a particle moving faster than light.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The light cone defines the limits of causal influence based on the speed of light, and no particle can exceed this speed according to special relativity.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        In Galilean relativity, how do spatial and temporal coordinates transform
+                between reference frame <m>S</m> and frame <m>S'</m> moving at constant velocity
+                <m>v</m> along the <m>x</m>-axis?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            <m>x' = x - vt</m>, <m>y' = y</m>, <m>z' = z</m>, <m>t' = t</m>
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. In Galilean relativity, the spatial coordinates transform according to 
+            <m>x' = x - vt</m> for motion along the <m>x</m>-axis, while the other spatial coordinates remain 
+            unchanged, and time is absolute (<m>t' = t</m>).
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            <m>x' = x + vt</m>, <m>y' = y</m>, <m>z' = z</m>, <m>t' = t</m>
+            </p>
+            </statement>
+        <feedback>
+          <p>
+            Incorrect. The correct transformation for Galilean relativity is <m>x' = x - vt</m>, <m>y' = y</m>, <m>z' = z</m>, <m>t' = t</m>.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Why did Lorentz transformations replace Galilean transformations in physics?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            Lorentz transformations account for the constancy of the speed of light and the effects of time 
+            dilation and length contraction, which are not captured by Galilean transformations. 
+            They are essential for accurately describing the behavior of objects moving at relativistic speeds.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. Lorentz transformations are necessary to reconcile the principles of special 
+            relativity with the observed constancy of the speed of light, leading to a more accurate 
+            description of spacetime at high velocities.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            Galilean transformations are sufficient for all physical phenomena, so there was no need for 
+            Lorentz transformations.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. While Galilean transformations work well for everyday situations, they fail to account for the constancy of the speed of light and the effects of special relativity at high velocities.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Two lightning bolts strike simultaneously at two different locations along the
+                <m>x</m>-axis in frame <m>S</m>.
+                In frame <m>S'</m>, which is moving at velocity <m>v \neq 0</m> along the
+                <m>x</m>-axis relative to <m>S</m>, how will an observer perceive the strikes?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            The strikes will not be simultaneous in frame <m>S'</m> due to the relativity of simultaneity; one strike will occur before the other depending on the direction of motion of <m>S'</m> relative to <m>S</m>.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. The relativity of simultaneity is a key concept in special relativity, indicating that events that are simultaneous in one inertial frame may not be simultaneous in another frame moving relative to the first.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            The strikes will remain simultaneous in frame <m>S'</m> because simultaneity is absolute.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. Simultaneity is not absolute in special relativity; it depends on the observer's frame of reference. Events that are simultaneous in one frame may not be simultaneous in another moving frame.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+       What is ''proper time'' (<m>\Delta t_{0}</m>)?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            Proper time is the time interval between two events as measured by a clock that is at rest in the same inertial frame as the events.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. Proper time is a fundamental concept in special relativity, representing the time interval measured by an observer who is at rest relative to the events being measured.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            Proper time is the time interval between two events as measured by a clock that is moving relative to the events.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. Proper time is the time interval measured by an observer who is at rest relative to the events being measured, not by an observer in relative motion.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+  <exercise>
+    <statement>
+      <p>
+       A spaceship travels past Earth at a constant speed of <m>v = 0.8c</m>
+               (<m>\gamma \approx 1.667</m>).
+               An astronaut on the spaceship measures that exactly <m>1.0\text{ hour}</m>
+               passes on her wrist clock.
+               How much time has elapsed according to an observer on Earth?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            According to the time dilation formula, the time elapsed on Earth is given by <m>\Delta t = \gamma \Delta t_{0}</m>, where <m>\Delta t_{0}</m> is the proper time measured by the astronaut. Therefore, <m>\Delta t = 1.667 \times 1.0\text{ hour} \approx 1.667\text{ hours}</m>.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. The time dilation effect in special relativity means that the astronaut's proper time is shorter than the time measured by an observer on Earth, resulting in approximately 1.667 hours having elapsed on Earth.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            According to the time dilation formula, the time elapsed on Earth is equal to the proper time measured by the astronaut, which is <m>1.0\text{ hour}</m>.
+            </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. The time elapsed on Earth is longer than the proper time measured by the astronaut due to time dilation. The correct calculation gives approximately 1.667 hours.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+       The Lorentz factor is defined as <m>\gamma = \frac{1}{\sqrt{1 - (v/c)^{2}}}</m>.
+               If an object is moving at <m>v = \frac{\sqrt{3}}{2}c \approx 0.866c</m>, what is
+               the value of <m>\gamma</m>?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            Substituting <m>v = \frac{\sqrt{3}}{2}c</m> into the formula for <m>\gamma</m>, we get:
+            <m>
+              \gamma = \frac{1}{\sqrt{1 - \left(\frac{\sqrt{3}}{2}\right)^2}} = \frac{1}{\sqrt{1 - \frac{3}{4}}} = \frac{1}{\sqrt{\frac{1}{4}}} = \frac{1}{\frac{1}{2}} = 2
+            </m>
+            Therefore, <m>\gamma = 2</m>.
+          </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. The Lorentz factor for an object moving at <m>v = \frac{\sqrt{3}}{2}c</m> is <m>\gamma = 2</m>.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            Substituting <m>v = \frac{\sqrt{3}}{2}c</m> into the formula for <m>\gamma</m>, we get:
+            <m>
+              \gamma = \frac{1}{\sqrt{1 - \left(\frac{\sqrt{3}}{2}\right)^2}} = \frac{1}{\sqrt{1 - \frac{3}{4}}} = \frac{1}{\sqrt{\frac{1}{4}}} = \frac{1}{\frac{1}{2}} = 2
+            </m>
+            Therefore, <m>\gamma = 1.5</m>.
+          </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. The correct calculation gives <m>\gamma = 2</m> for an object moving at <m>v = \frac{\sqrt{3}}{2}c</m>.
+          </p>
+        </feedback>
+      </choice>
+       </choices>
+  </exercise>
+
+<exercise>
+    <statement>
+      <p>
+        A spaceship travels past Earth at a constant speed of <m>v = 0.6c</m> (<m>\gamma \approx 1.25</m>).
+        An astronaut on the spaceship measures that exactly <m>2.0\text{ hours}</m>
+        pass on her wrist clock.
+        How much time has elapsed according to an observer on Earth?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>
+            According to the time dilation formula, the time elapsed on Earth is given by <m>\Delta t = \gamma \Delta t_{0}</m>, where <m>\Delta t_{0}</m> is the proper time measured by the astronaut. Therefore, <m>\Delta t = 1.25 \times 2.0\text{ hours} = 2.5\text{ hours}</m>.
+          </p>
+        </statement>
+        <feedback>
+          <p>
+            Correct. The time dilation effect in special relativity means that the astronaut's proper time is shorter than the time measured by an observer on Earth, resulting in 2.5 hours having elapsed on Earth.
+          </p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>
+            According to the time dilation formula, the time elapsed on Earth is equal to the proper time measured by the astronaut, which is <m>2.0\text{ hours}</m>.
+          </p>
+        </statement>
+        <feedback>
+          <p>
+            Incorrect. The time elapsed on Earth is longer than the proper time measured by the astronaut due to time dilation. The correct calculation gives 2.5 hours.
+          </p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+ </exercises>
+

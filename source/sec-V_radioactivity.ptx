@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-V_radioactivity" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Radioactivity</title>
+
+  <introduction>
+    
+  <p> 
+    Some isotopes are stable and do not undergo radioactive decay, 
+      while others are radioactive and decay over time. Age of rocks, fossils, 
+      and evolution of the universe can be determined by using isotopes. 
+  </p>
+ <p>There are over 3,000 known isotopes in the periodic table, but not all of them 
+      are naturally occurring. Some isotopes are stable and do not undergo radioactive 
+      decay, while others are radioactive and decay over time. The number of isotopes 
+      of an element can vary greatly, with some elements having only one or two isotopes, 
+      while others have many. The lightest element <alert>hydrogen</alert> has three 
+      isotopes <xref ref="fig-isotope"/>. They are Hydrogen: <m>{}_1^1H</m>, Deuterium: <m>{}_1^2H</m>, 
+      and Tritium: <m>{}_1^3H</m>. <term>Heavy water</term> is a type of water molecule 
+      that contains a heavier isotope of hydrogen, deuterium (H-2) instead of the common 
+      hydrogen isotope (H-1). Heavy water has the same chemical properties as regular 
+      water <m>(H_2O)</m>, but its physical properties, such as boiling and melting 
+      points, are slightly different. Heavy water is used in various industrial 
+      and scientific applications, including nuclear reactors, where it serves as a 
+      moderator to slow down the speed of neutrons in the reactor core. 
+    </p> 
+
+        <figure xml:id="fig-isotope">
+        <caption><c>The isotopes of hydrogen</c></caption>
+        <image source="Hisotope.png" width ="50%">
+          </image>
+       </figure>
+
+      <p>Carbon is an element that has several isotopes. Some of them are carbon-12 
+        (or, <m>{}_6^{12}C</m>) and carbon-13 (or, <m>{}_6^{13}C</m>), and carbon-14 
+        (or, <m>{}_6^{14}C</m>). Carbon-12 and carbon-13, are naturally occurring isotopes 
+        and make up the majority of carbon on Earth. Carbon-12, has 6 protons and 6 neutrons and  
+        is the most abundant in nature. Carbon-12 is considered the standard for atomic 
+        mass. Carbon-13, has 6 protons and 7 neutrons and is a stable isotope. Carbon-13 
+        makes up about 1% of the total carbon on Earth. Carbon-14 is a naturally 
+        occurring isotope that is produced in the Earth's atmosphere through cosmic 
+        radiation and is taken up by living organisms. It is used in the radiocarbon 
+        dating method to determine the age of organic materials and is an important 
+        tool in archaeology and other fields. 
+      </p>
+
+      <p>
+    Radioactivity <idx>radioactivity</idx> is the process of spontaneous decay 
+    of an atomic nucleus. In this process, an unstable nucleus breaks apart into 
+    smaller and more stable nuclei. This process releases energy in the form of 
+    ionizing radiation, including alpha particles, beta particles, and gamma rays. 
+    Some radioactive isotopes are naturally occurring, while others can be produced 
+    artificially, for example, in nuclear reactors. Radioactivity plays many 
+    applications in medicine (e.g., medical imaging, cancer treatment), 
+    energy production (e.g., nuclear power plants), and research 
+    (e.g., dating of rocks and artifacts). Since radiactivity releases harmful 
+    radiation along with energy, it may cause harmful effect to health. Hence, 
+    it could be handled very carefully and responsibly. Radioactivity occurs due to 
+    the weak nuclear force, which is responsible for beta decay, where a neutron in 
+    the nucleus decays into a proton, an electron, and an electron antineutrino. 
+    Due to the weak nuclear force a neutron is converted into a proton by 
+    emitting beta particle which changes the atomic number of the atom and 
+    the identity of the element. However, radioactivities like alpha decay 
+    and gamma decay are not directly related to the weak nuclear force. 
+    Alpha decay is caused by the strong nuclear force, which holds the nucleus 
+    together, while gamma decay is a result of a change in the energy level of the nucleus.   
+  </p>
+
+ 
+  <p>
+    In <term>radioactive decay</term> process different kinds of elements form due to emission of 
+    different particles or rays such as 
+    <ol marker ="a.">
+      <li>
+        <p>
+          Alpha (<m>\alpha</m>) particle emission: <m>\alpha</m> particle is a helium nucleus and is   
+          positively charged particle. In  <m>\alpha</m> decay a nucleus emits an 
+          alpha particle, which consists of two protons and two neutrons. For example: 
+          thorium (Th) decayes into radium (Ra) by emitting alpha particle:
+          <md>{}_{90}^{232}Th \longrightarrow {}_{88}^{228}Ra + {}_2^{4}He </md>
+          This results in a decrease in the atomic number of the nucleus by two and transforms 
+          the nucleus into a different element. Alpha decay occurs when the nucleus 
+          has too many protons and is not stable, and it releases energy in the form 
+          of the alpha particle to reach a more stable configuration. Alpha particles 
+          have a large mass and a low velocity, and they can be stopped by a sheet of 
+          paper or a few centimeters of air <xref ref="fig-raddecay"/>. 
+        </p>
+      </li>
+      <li> 
+        <p>
+          Beta (<m>\beta</m>) particle emission: <m>\beta</m> particle is similar to electron 
+          and hence holds negative charge. In <m>\beta</m> decay a nucleus emits a high-energy 
+          electron or positron, also known as a beta particle. This results in a change in 
+          the number of protons in the nucleus and transforms the nucleus into a different 
+          element. For example: carbon (C-14) decayes into nitrogen (N-14) by emitting beta particle:
+          <md>{}_{6}^{14}C \longrightarrow {}_{7}^{14}N + {}_{-1}^{0}e </md> 
+          Similarly, neutron turns into proton in beta decay:
+          <md>{}_{0}^{1}n \longrightarrow {}_{1}^{1}p + {}_{-1}^{0}e </md> 
+          There are two types of beta decay: beta minus decay (emission of an electron) 
+          and beta plus decay (emission of a positron). In beta minus decay, a neutron in the 
+          nucleus decays into a proton, an electron, and an electron antineutrino. In beta plus 
+          decay, a proton decays into a neutron, a positron, and an electron neutrino. 
+          Beta decay is one of the three common types of radioactive decay, along with alpha 
+          decay and gamma decay. Beta particles have a low mass and a high velocity, and they 
+          can penetrate sheets of paper and even thin sheet of aluminum foil <xref ref="fig-raddecay"/>. 
+          </p>
+      </li>
+      <li> 
+        <p>
+          Gamma (<m>\gamma</m>) rays emission: <m>\gamma</m> ray is an electromagnetic radiation 
+          of very high energy and is neutral to the charge. If the nucleus is unstable due 
+          to access amount of energy then it releases <m>\gamma</m> rays. The composition 
+          of nucleus does not change due to gamma radiation emissioin. For example: 
+          high energetic Pb turns into low energetic Pb in gamma radiation:
+          <md>{}_{82}^{204}Pb^* \longrightarrow {}_{82}^{204}Pb + \gamma </md> 
+          <fn>star symbol indicates excited lead nucleus.</fn> 
+          Gamma rays have no rest mass and travel with the velocity of light and hence 
+          penetrate even thick plate of lead <xref ref="fig-raddecay"/>. 
+        </p>
+      </li>
+      <li> 
+        <p>
+          Electron (<m>e^{-}</m>) Capture: it is another type of radioactive decay 
+          in which an inner orbital electron is captured by the nucleus and transforms 
+          into a neutron, resulting in a decrease in the atomic number of the nucleus 
+          by one and the transformation of the nucleus into a different element. 
+          For example: flourine (F) turns into oxygen (O) due to 
+          <md>{}_{1}^{1}p + {}_{-1}^{0}e \longrightarrow {}_{0}^{1}n + \nu </md> 
+          Another example is <md>{}_{92}^{231}U + {}^0_{-1}e \longrightarrow {}_{91}^{231}Pa + \nu </md> 
+          The captured electron combines with a proton to form a neutron, which 
+          remains inside the nucleus. This process releases energy in the form of 
+          gamma rays or X-rays. Electron capture is different from beta decay, 
+          which involves the emission of a beta particle (an electron or a positron).
+        </p>
+      </li>
+       <li> 
+        <p>
+          Positron <m>e^{+}</m> Emission: it is also known as beta plus decay, is a type of 
+          radioactive decay in which a nucleus emits a positron, which is the antiparticle 
+          of an electron. Positron emission occurs when a nucleus has too many protons 
+          and is not stable, and it releases energy in the form of the positron to reach 
+          a more stable configuration. For example: flourine (F) turns into oxygen (O) due to 
+          positron emission: <md>{}_{9}^{17}F \longrightarrow {}_{8}^{17}O + {}_{+1}^0e </md> 
+          The emitted positron quickly combines with an electron in the material, 
+          annihilating both particles and producing gamma rays. 
+          Positron emission is one of the three common types of radioactive decay, along 
+          with alpha decay and beta decay. In positron emission, a proton inside the nucleus 
+          decays into a neutron, a positron, and an electron neutrino. This results in a 
+          decrease in the atomic number of the nucleus by one and the transformation of 
+          the nucleus into a different element.
+        </p>
+      </li>
+    </ol>
+  </p>
+  <figure xml:id="fig-raddecay">
+    <caption><c>Strength of alpha particles, beta particles, and gamma rays</c></caption>
+    <image source="raddecay.png" width ="60%">
+      </image>
+   </figure>
+
+   <p>
+    The electrical properties of these three types of radiation are investigated by passing them through a uniform 
+    magnetic field, the paths of the particles are deflected according to their charge and mass. 
+    Alpha particles, being positively charged and relatively heavy, are deflected the least. 
+    Beta particles, which are electrons or positrons, are deflected more due to their smaller mass and charge. 
+    Gamma rays, being electrically neutral, are not deflected at all.
+   </p>
+  <image source="radioactivity_B.png" width ="60%"/> 
+  <p>
+    The magnetic Lorentz force <m>\mathbf{F}= q(\mathbf{v}\times \mathbf{B})</m>
+        determines how radiation bends in a magnetic field depending on charge sign,
+        velocity <m>\mathbf{v}</m>, and field direction <m>\mathbf{B}</m>.
+        Once the rays were identified, each radiation type mapped to a distinct particle
+        or photon: Alpha (<m>\alpha</m>) particles: Positively charged helium nuclei
+        (<m>{}_{2}^{4}\text{He}^{2+}</m>), which experience a magnetic force in the
+        positive-charge direction for a given <m>\mathbf{v}\times \mathbf{B}</m>. Beta
+        (<m>\beta</m>) particles: Include both <m>\beta^{-}</m> (electrons, charge <m>-e</m>)
+        and <m>\beta^{+}</m> (positrons or antielectrons, charge <m>+e</m>), so opposite
+        signs deflect in opposite directions under the same magnetic field. 
+        Gamma (<m>\gamma</m>) rays: High-energy photons with zero electric charge
+        (<m>q = 0</m>), so <m>\mathbf{F}= \mathbf{0}</m> and they pass straight through undeflected.
+  </p>
+  </introduction>
+
+  <subsection xml:id="subsec-radioactive_decay_law">
+    <title>Radioactive Decay Law</title>
+    <p>
+      The radioactive decay law describes the rate at which unstable nuclei transform into stable ones. 
+      The decay rate is proportional to the number of original (undecayed) nuclei <m>N</m> in a substance. 
+      The number of nuclei lost to decay, in time interval <m>dt</m>, is written as:
+      <md>
+        dN = -\lambda N dt
+      </md>
+      or, 
+      <md>
+        \frac{dN}{N} = -\lambda dt \\
+        \int \frac{dN}{N} = -\lambda \int dt \\
+        \ln N = -\lambda t + C \\
+        N = e^{-\lambda t + C} \\
+        N = e^C e^{-\lambda t} \\
+        N = N_0 e^{-\lambda t} 
+      </md>
+      
+      It states that the probability of decay of a nucleus is constant over time, 
+      leading to an exponential decrease in the number of undecayed nuclei. 
+     
+      where <m>N(t)</m> is the number of undecayed nuclei at time <m>t</m>, <m>N_0</m> is the initial number of nuclei, 
+      and <m>\lambda</m> is the decay constant, which is specific to each radioactive isotope.  
+    </p>
+    <p>
+      The activity <m>A</m> is defined as the magnitude of the decay rate, or 
+      <md>
+        A = -\frac{dN}{dt} = \lambda N  = \lambda N_0 e^{-\lambda t} \\
+        \therefore \, A =  A_0 e^{-\lambda t} 
+      </md> 
+    </p>
+      <image source="activity.png" width="60%"/>
+  </subsection>
+
+
+     <subsection>
+    <title>Half-Life</title>
+     
+    <p>
+      The rate at which a radioactive isotope disintegrates is known as its 
+      <term>half-life</term>, <idx>half-life</idx> which is the time it takes for half of the radioactive 
+      material to decay. The half-life of a radioactive isotope determines its 
+      stability and the length of time it can be used for various purposes, 
+      such as medical treatments or energy production. The <xref ref="fig-hlife"/> 
+      representing the amount or number of atoms in a radioactive substance 
+      remains every after one half-life. For example, in second figure of <xref ref="fig-hlife"/>, 
+      half-life of any one radiactive substance is 50 years, so half of the total number of atoms 
+      or its half amount  disintegrate (decay) into new substances in every one half life.
+    </p>
+    <figure xml:id="fig-hlife">
+      <caption>Half life of nuclides</caption>
+      <sidebyside widths="50% 40%">
+          <figure>
+              <caption>Remaining amount per Half-Life</caption>
+              <image source="hlife1.png"/>
+          </figure>
+          <figure>
+              <caption>% of atoms remaining</caption>
+              <image source="hlife2.png"/>
+          </figure>
+        </sidebyside>
+  </figure>
+  <p>
+    The remaining amount of substance <m>N</m> can be determined by the following formula 
+    <md>
+      N = \left(\frac{1}{2}\right)^{n}\times (N_o)
+    </md>
+    Here, <m>N_o</m> is initial concentration of the substance, and <m>n</m> is the number of half-lives.
+  </p>
+
+  <example>
+    <statement>
+      <p>
+        The half-life of strontium-90, (<m>^{90}_{38} Sr</m>) is <m>28.8 \, y</m>. Find (a) its decay constant 
+        and (b) the initial activity of <m>1.00 \,g</m> of the material.
+      </p>
+    </statement>
+    <solution>
+      <p>
+        (a) The decay constant <m>\lambda</m> is related to the half-life <m>T_{1/2}</m> by the formula:
+        <md>
+          \lambda = \frac{\ln 2}{T_{1/2}}
+        </md>
+        Substituting <m>T_{1/2} = 28.8 \, y</m>:
+        <md>
+          \lambda = \frac{\ln 2}{28.8 \, y} \approx 0.0241 \, y^{-1}
+        </md>
+
+        (b) The initial activity <m>A_0</m> is given by:
+        <md>
+          A_0 = \lambda N_0
+        </md>
+        where <m>N_0</m> is the initial number of atoms in <m>1.00 \, g</m> of strontium-90. The molar mass of strontium-90 is approximately <m>90 \, g/mol</m>, so:
+        <md>
+          N_0 = \frac{1.00 \, g}{90 \, g/mol} \times N_A \approx 6.69 \times 10^{21} \, atoms
+        </md>
+        Therefore, the initial activity is:
+        <md>
+          A_0 = (0.0241 \, y^{-1}) \times (6.69 \times 10^{21}) \approx 1.61 \times 10^{20} \, y^{-1}
+        </md>
+      </p>
+    </solution>
+  </example>
+   
+  
+
+  
+  </subsection>
+
+  <subsection xml:id="subsec-radioactive_dating">
+    <title>Radioactive Dating</title>
+      <p>
+      <term>Carbon dating</term> <idx>carbon dating</idx> is a method of determining the age 
+      of an object containing organic material by measuring the amount of carbon-14 
+      isotopes contained in the object. Carbon-14 is a radioactive isotope of carbon 
+      that is formed in the Earth's upper atmosphere through the interaction of 
+      cosmic rays with nitrogen atoms. The amount of carbon-14 in the atmosphere 
+      has remained constant for thousands of years, so the ratio of <term>carbon-14</term> to 
+      <term>carbon-12</term> in a sample can be used to determine how long it has been since the 
+      death of the organism from which the sample was taken. The carbon-14 in a 
+      sample decays over time, and the amount remaining can be measured with a 
+      specialized machine called a mass spectrometer. The age of the sample 
+      can then be calculated based on the known decay rate of carbon-14. 
+      This method is typically used to date organic materials that are less than 
+      50,000 years old, such as archaeological artifacts, fossils, and recent organic samples. 
+      In the upper atmosphere <em>Cosmic rays</em> which was primarly protons turns into neutrons. 
+      These neutrons react with <term>nitrogen</term> to produce <term>carbon-14</term>.        
+      <md>{}_{7}^{14}N + {}_{0}^{1}n \longrightarrow {}_{6}^{14}C + {}_{1}^{1}H </md>
+      The <term>carbon-14</term> then reacts with <term>oxygen</term> to to become <m>CO_2</m> gas. Plants consume this <m>CO_2</m> 
+      in photosynthesis process. Later animals eat plant and stores these <term>C-14</term> atoms in their body. 
+      In beta decay process <term>C-14</term> keeps turning into <term>nitrogen</term> such as 
+      <md>{}_{6}^{14}C \longrightarrow {}_{7}^{14}N + {}_{-1}^0e </md> 
+     The ratio of <term>carbon-14</term> to <term>carbon-12</term> is roughly constant because the organism 
+      continuously replaces carbon-14 as it decays. However, after the organism dies, the carbon-14 in 
+      its tissues begins to decay, and the <term>carbon-14</term> to <term>carbon-12</term> ratio begins to change. By measuring 
+      the <term>carbon-14</term> to <term>carbon-12</term> ratio in a sample and comparing it to the known decay rate of carbon-14, 
+      scientists can determine how long it has been since the sample died and estimate its age.
+      </p>
+ 
+
+
+  <example>
+    <statement>
+      <p>
+         The half-life of <term>carbon-14</term> is 5730 years. Find (a) its decay constant 
+      and (b) the initial activity of <m>1.00 \, g</m> of carbon-14.
+      </p>
+      </statement>
+    <solution>
+      <p>
+        (a) The decay constant <m>\lambda</m> is related to the half-life <m>T_{1/2}</m> by the formula:
+        <md>
+          \lambda = \frac{\ln 2}{T_{1/2}}
+        </md>
+        Substituting <m>T_{1/2} = 5730 \, y</m>:
+        <md>
+          \lambda = \frac{\ln 2}{5730 \, y} \approx 1.21 \times 10^{-4} \, y^{-1}
+        </md>
+
+        (b) The initial activity <m>A_0</m> is given by:
+        <md>
+          A_0 = \lambda N_0
+        </md>
+        where <m>N_0</m> is the initial number of atoms in <m>1.00 \, g</m> of carbon-14. The molar mass of carbon-14 is approximately <m>14 \, g/mol</m>, so:
+        <md>
+          N_0 = \frac{1.00 \, g}{14 \, g/mol} \times N_A \approx 4.30 \times 10^{22} \, atoms
+        </md>
+        Therefore, the initial activity is:
+        <md>
+          A_0 = (1.21 \times 10^{-4} \, y^{-1}) \times (4.30 \times 10^{22}) \approx 5.20 \times 10^{18} \, y^{-1}
+        </md>
+      </p>
+    </solution>
+  </example>
+
+
+  <example>
+    <statement>
+      <p>
+       Find the energy emitted in the <m>\alpha </m> decay of <m>^{238}\text{U}</m>.
+
+      </p>
+    </statement>
+    <solution>
+      <p>
+       The energy emitted in the <m>\alpha</m> decay of <m>^{238}\text{U}</m> can be calculated using the mass 
+       difference between the parent and daughter nuclei. The decay reaction is:
+        <md>
+          {}_{92}^{238}\text{U} \longrightarrow {}_{90}^{234}\text{Th} + {}_{2}^{4}\text{He}
+        </md>
+        The energy released <m>Q</m> is given by:
+        <md>
+          Q = \left[ m(^{238}\text{U}) - m(^{234}\text{Th}) - m(^{4}\text{He}) \right] c^2
+        </md>
+        Substituting the atomic masses:
+        <md>
+          Q = \left[ 238.050788 \, \text{u} - 234.043601 \, \text{u} - 4.002603 \, \text{u} \right] c^2
+        </md>
+        <md>
+          Q \approx 0.004584 \, \text{u} \times 931.5 \, \text{MeV/u} \approx 4.27 \, \text{MeV}
+        </md>
+      </p>
+    </solution>
+  </example>
+
+  <example>
+    <statement>
+      <p>
+        The <m>^{211}_{83}\text{ Bi}</m> isotope undergoes alpha decay and beta decay. What is the daughter 
+        nucleus after each decay?
+      </p>
+    </statement>
+    <solution>
+      <p>
+        For the alpha decay:
+        <md>
+          {}_{83}^{211}\text{Bi} \longrightarrow {}_{81}^{207}\text{Tl} + {}_{2}^{4}\text{He}
+        </md>
+        The daughter nucleus is <m>^{207}_{81}\text{Tl}</m>.
+
+        For the beta decay:
+        <md>
+          {}_{83}^{211}\text{Bi} \longrightarrow {}_{84}^{211}\text{Po} + \beta^- + \bar{\nu}_e
+        </md>
+        The daughter nucleus is <m>^{211}_{84}\text{Po}</m>. 
+      </p>
+    </solution>
+  </example>
+
+  <example>
+    <statement>
+      <p>
+        The <m>^{60}_{27}\text{Co}</m> isotope undergoes beta decay and then gamma decay. What is the daughter 
+        nucleus after each decay?
+      </p>
+    </statement>
+    <solution>
+      <p>
+        For the beta decay:
+        <md>
+          {}_{27}^{60}\text{Co} \longrightarrow {}_{28}^{60}\text{Ni} + \beta^- + \bar{\nu}_e
+        </md>
+        The daughter nucleus is <m>^{60}_{28}\text{Ni}</m>.
+
+        For the gamma decay:
+        <md>
+          {}_{28}^{60}\text{Ni}^* \longrightarrow {}_{28}^{60}\text{Ni} + \gamma
+        </md>
+        The daughter nucleus is <m>^{60}_{28}\text{Ni}</m>.
+      </p>
+    </solution>
+  </example>
+ 
+  </subsection>
+
+</section>

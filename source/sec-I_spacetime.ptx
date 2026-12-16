@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-I_spacetime" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Spacetime</title>
+
+  <introduction>
+  
+  <p>  
+    Spacetime is the four-dimensional framework that combines the three dimensions of space (length, width, and height) 
+    with the fourth dimension, time, into a single unified structure. In classical physics, space and time are treated 
+    as separate entities. However, according to <em>Albert Einstein's theory of relativity</em>, space and time are 
+    interconnected and cannot be considered completely independent of each other. Therefore, an event in spacetime 
+    is represented as:
+        <md>
+            (x,y,z,t)
+        </md>
+        For example, if a photon reaches a detector, we need to specify both where and
+        when it reaches the detector.
+  </p>
+  
+        <p>
+            Consider two important observations:
+            <ul>
+                <li>
+                    <p>
+                        The speed of light in a vacuum is constant for all inertial 
+                        observers, regardless of their relative motion.
+                    </p>
+                </li>
+    
+                <li>
+                    <p>
+                        Different observers moving relative to one another can measure
+                        different distances and time intervals between events.
+                        This means that space and time measurements depend on the
+                        observer's state of motion.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    
+        <p>
+            However, spacetime itself has an invariant geometrical structure. In special relativity, the spacetime interval is expressed as:
+                        <md>
+                            \boxed{ds^2=c^2dt^2-dx^2-dy^2-dz^2}
+                        </md>
+                        where: <m>ds</m> = Spacetime interval,  <m>c</m> = Speed of light, 
+                         <m>dt</m> = Time interval, and <m>dx,dy,dz</m> = Changes in spatial coordinates.
+                        The important point is that although different observers may measure different
+                        distances and time intervals, they agree on the spacetime interval between two
+                        events.
+        </p>
+  
+       
+  </introduction>
+
+
+<subsection xml:id="subsec-lightcone">
+  <title>Light Cone</title>
+  <p>
+    A light cone is a geometrical representation of how light and information propagate through spacetime. 
+    It shows which events can causally influence a particular event and which events can be influenced by it.
+  </p>
+  <p>
+        Consider an event occurring at a particular position and time.
+        For simplicity, assume that light travels in one spatial dimension,
+        <m>x</m>, and one time dimension, <m>t</m>.
+    </p>
+  
+    <p>
+        Suppose a flash of light occurs at:
+        <md>
+            x=0,\qquad t=0
+        </md>
+        Since the speed of light is constant,
+        <md>
+            c=\frac{x}{t}
+        </md>
+        Therefore,
+        <md>
+            \boxed{x=\pm ct}
+        </md>
+       
+                    These two equations describe the propagation of light in opposite directions.
+                </p>
+        
+                <p>
+                    If we plot position <m>x</m> against time <m>ct</m>, the light rays form two
+                    straight lines at 45°.
+                </p>
+                <image source="lightcone.png" width="40%" />
+                
+                <p>
+                  <term>Three regions of the light cone:</term> The light cone divides spacetime into three important regions.
+                    <ul>
+                        <li>
+                            <p>
+                                The future light cone consists of all events that can be influenced by the flash of light.
+                            </p>
+                        </li>
+    
+                        <li>
+                            <p>
+                                The past light cone consists of all events that can influence the flash of light.
+                            </p>
+                        </li>
+    
+                        <li>
+                            <p>
+                                The region outside the light cone consists of events that are causally disconnected from the flash of light.
+                            </p>
+                        </li>
+                    </ul>
+                      </p>
+                      <p>
+                        <ol marker="A.">
+                          <li>
+                            <p>
+                              <term>Future light cone: </term> 
+                              
+                                                                The upper part of the cone represents events that can be influenced by the
+                                                                original event.
+                                                            </p>
+                              
+                                                            <p>
+                                                                For example: A light signal emitted from the original event.
+                                                                 A particle moving slower than light.
+                                                                 Any physical signal traveling at or below the speed of light.
+                                                                Mathematically:
+                                                                <md>
+                                                                    \boxed{c^2t^2 \gt x^2+y^2+z^2}
+                                                                </md>
+                                                                for future-directed events with <m>t \gt 0</m>.
+                                                            </p>                         
+
+                          </li>
+                          <li>
+                                                        <p>
+                                                                <term>Past light cone:</term> The lower part represents events that could have influenced
+                                                                the original event.
+                                                            </p>
+                              
+                                                            <p>
+                                                                For example:  Light arriving at the event.
+                                                                Signals from a distant source.
+                                                                 Events that occurred earlier and could causally affect the present event.
+                                                                For past-directed events, <m>t \lt 0</m>.
+                                                            </p>
+                          
+                          </li>
+                          <li>
+                           <p>
+                                                           <term>Spacelike region:</term> The region outside the light cone represents events that
+                                                           cannot causally influence the original event because doing so would require
+                                                           information to travel faster than light.
+                                                       </p>
+                           
+                                                       <p>
+                                                           Mathematically:
+                                                           <md>
+                                                               \boxed{c^2t^2 \lt x^2+y^2+z^2}
+                                                           </md>
+                                                           These events are called spacelike-separated events.
+                                                       </p>
+                          </li>
+                        </ol>
+                        </p>
+                       <p>
+                                                  <term>Mathematical equation of the light cone:</term> 
+                                                   Recall the spacetime interval:
+                                                  <md>
+                                                      ds^{2}=c^{2}dt^{2}-dx^{2}-dy^{2}-dz^{2}
+                                                  </md>
+                                                  For light, the spacetime interval is zero:
+                                                  <md>
+                                                      \boxed{ds^2=0}
+                                                  </md>
+                                                  Therefore,
+                                                  <md>
+                                                      c^{2}dt^{2}=dx^{2}+dy^{2}+dz^{2}
+                                                  </md>
+                                                  This equation defines the light cone.
+                                              </p>
+                       
+                                              <p>
+                                                  It tells us that light follows a path with a zero spacetime interval, called
+                                                  a null or lightlike path.
+                                              </p>
+                                              <p>
+                                                                                                The light cone establishes the causal structure of the universe.
+                                                                                            </p>
+                                              
+                                                                                            <p>
+                                                                                                Consider an event A and another event B.
+                                                                                                <ul>
+                                                                                                    <li>
+                                                                                                        <p>
+                                                                                                            If B lies inside the future light cone of A, A can influence B.
+                                                                                                        </p>
+                                                                                                    </li>
+                                              
+                                                                                                    <li>
+                                                                                                        <p>
+                                                                                                            If B lies inside the past light cone of A, B can influence A.
+                                                                                                        </p>
+                                                                                                    </li>
+                                              
+                                                                                                    <li>
+                                                                                                        <p>
+                                                                                                            If B lies outside the light cone of A, neither event can
+                                                                                                            causally influence the other.
+                                                                                                            This is important because no information or physical signal can
+                                                                                                            travel faster than light.
+                                                                                                        </p>
+                                                                                                    </li>
+                                                                                                </ul>
+                                                                                            </p>
+                      
+  
+</subsection>
+</section>

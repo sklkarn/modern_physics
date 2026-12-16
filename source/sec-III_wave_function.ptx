@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-III_wave_function" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Wave Function</title>
+
+  <introduction>
+    <p>
+      Wave is a disturbance in a medium that can transfer energy from one point to another without the bulk 
+      transport of matter. Wave is generated due to variation of some physical quantity in the medium. 
+      For example, sound waves are generated due to variations in air pressure, and water waves are generated 
+      due to variations in water surface height. Electromagnetic waves, such as light, are generated due to 
+      variations in electric and magnetic fields in space periodically. The quantity whose variation make up 
+      matter wave is called the wave function, <m>\psi(x,t)</m> and the quantity whose variation make up the 
+      wave is called the wave's amplitude. It has no physical significance by itself; 
+      only the probability density derived from the wave function has a direct physical interpretation. 
+      It is also a state function.  
+    </p>
+  <p> 
+
+    The state of a particle in one dimension is described by a complex function
+        <m>\psi(x,t)</m>.
+        Max Born proposed in 1926 that the probability of finding the particle in an
+        interval <m>[x, x + dx]</m> at time <m>t</m> is
+        <md>
+            P(x,t)\,dx = |\psi(x,t)|^{2}\,dx
+        </md>
+        This is the Born rule. Under the Born rule, the probability of finding a particle in a small interval
+                around position <m>x</m> is proportional to
+                <m>\vert{}\psi(x)\vert{}^{2} = \psi^{*}(x)\psi(x)</m>, where <m>\psi^{*}</m> is
+                the complex conjugate.
+        The wave function itself is not a measurable quantity; it is a probability
+        amplitude, and it is the squared magnitude that corresponds to a probability.
+      </p> 
+      <p>
+        The physical acceptable properties of a wave function include being 
+        <ol>
+          <li>
+            <p>
+              <m>\psi</m> is finite: The wave function must have a finite value at each point in space and time.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\psi</m> is single-valued: The wave function must have a unique value at each point in space and time.
+            </p>
+          </li>
+          <li>
+            <p>
+              continuous: The wave function must be continuous and smooth, without any abrupt jumps or discontinuities. hence, <m>\frac{\partial \psi}{\partial x}</m>, 
+              <m>\frac{\partial \psi}{\partial y}</m>, and <m>\frac{\partial \psi}{\partial z}</m> must also be continuous, finite, and single-valued.
+            </p>
+          </li>
+          <li>
+            <p>
+              normalizable: The wave function must be normalizable so that the total probability of finding the 
+              particle is 1. That is, 
+               <md>
+            \int_{-\infty}^{\infty}|\psi(x,t)|^{2}\,dx = 1
+        </md>
+            </p>
+          </li>
+        </ol>
+         </p>
+      <p>
+        
+        The phase of <m>\psi</m> carries no direct probability information, but it
+        matters for interference, and it determines the momentum of the state, as shown
+        below.
+          </p>
+         <sidebyside widths="40% 40%">
+          <image source="prob_density.jpeg" /> 
+          <image source = "wave_packet.png" />
+         </sidebyside>
+        
+     
+
+  <example>
+    <p>
+      Free particle: Represented by a plane wave or localized
+           wave packet, trading sharp position localization for a broader spread in
+           momentum via the Heisenberg uncertainty principle. 
+    </p>
+    <p>
+           Particle in a box: Confined to
+           a region of length <m>L</m>, yielding discrete standing-wave solutions
+           <m>\psi_{n}(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right)</m> for
+           <m>n = 1, 2, 3, \dots</m>. 
+      </p>
+      <p>
+         Quantum harmonic oscillator: Models near-equilibrium
+           vibrations (such as diatomic bonds or lattice modes), producing evenly spaced
+           energy levels and Hermite-Gaussian wave functions. 
+          </p>
+          <p>
+             Hydrogen-like orbitals: 
+           Three-dimensional wave functions indexed by quantum numbers <m>(n, l, m)</m>,
+           determining electron density clouds and chemical bonding geometry.
+          </p>
+  </example>
+
+  </introduction>
+
+  <subsection xml:id="subsec-expectation_values_and_operators">
+    <title>Expectation Values and Operators</title>
+    <p>
+      The average position of a particle in state <m>\psi</m> is
+            <md>
+                \langle x \rangle = \int_{-\infty}^{\infty}\psi^{*}(x,t)\,x\,\psi(x,t)\,dx
+            </md>
+            Quantum mechanics associates each observable with an operator.
+            Position is represented by multiplication by <m>x</m>.
+            Momentum is represented by the differential operator
+            <md>
+                \hat{p}= -i\hbar\frac{\partial}{\partial x}
+            </md>
+            so that
+            <md>
+                \langle p \rangle = \int_{-\infty}^{\infty}\psi^{*}\left(-i\hbar\frac{\partial\psi}{\partial x}\right)dx
+            </md>
+            The spread of a measurement is measured by the standard deviation.
+            For position,
+            <md>
+                \Delta x = \sqrt{\langle x^{2}\rangle - \langle x\rangle^{2}}
+            </md>
+            and similarly for <m>\Delta p</m>.
+            To check that <m>\hat{p}</m> gives the momentum of a plane wave, take
+            <m>\psi = e^{ikx}</m>.
+            Then <m>\hat{p}\,\psi = \hbar k\,\psi</m>, so the momentum is <m>\hbar k</m>,
+            consistent with the de Broglie relation.
+    </p>
+      <p>
+    The wave function evolves according to
+        <md>
+            i\hbar\frac{\partial\psi}{\partial t}= \hat{H}\psi, \qquad \hat{H}= -\frac{\hbar^{2}}{2m}\frac{\partial^{2}}{\partial x^{2}}+ V(x)
+        </md>
+        This equation is first order in time, which means that the state at one moment
+        determines the state at all later times.
+        It is linear in <m>\psi</m>, so any superposition of solutions is also a
+        solution.
+        This linearity underlies interference.
+        A few features follow directly.
+        If <m>\psi</m> is normalized at <m>t = 0</m>, it remains normalized, because the
+        Hamiltonian is Hermitian.
+        The expectation value of position obeys
+        <md>
+            \frac{d\langle x\rangle}{dt}= \frac{\langle p\rangle}{m}
+        </md>
+        which is Ehrenfest's theorem.
+        Averages of quantum quantities follow classical equations of motion, although
+        the individual outcomes are probabilistic.
+  </p>
+  </subsection>
+
+
+  <subsection xml:id="subsec-superposition">
+  <title>Superposition of Stationary States</title>
+  <p>
+    If a particle is in a superposition <m>\psi = c_{1}\phi_{1} + c_{2}\phi_{2}</m>
+        of two stationary states with energies <m>E_{1}</m> and <m>E_{2}</m>, a
+        measurement of energy yields <m>E_{1}</m> with probability <m>|c_{1}|^{2}</m>
+        and <m>E_{2}</m> with probability <m>|c_{2}|^{2}</m>, provided <m>\phi_{1}</m>
+        and <m>\phi_{2}</m> are normalized and the coefficients satisfy
+        <m>|c_{1}|^{2} + |c_{2}|^{2} = 1</m>.
+        Immediately after measurement, the state is found to be <m>\phi_{1}</m> or
+        <m>\phi_{2}</m> according to the outcome.
+        This projection, sometimes called collapse, is an additional postulate of the
+        theory, and its physical interpretation remains a subject of debate.
+        The mathematics of the postulate is unambiguous.
+  </p>
+</subsection> 
+
+
+<subsection xml:id="subsec-free_particle">
+  <title>A Free Particle and Its Plane Waves</title>
+  <p>
+    For a free particle, <m>V = 0</m>, and the time-independent equation has the
+        solutions
+        <md>
+            \phi(x) = A\,e^{ikx}+ B\,e^{-ikx}, \qquad E = \frac{\hbar^{2}k^{2}}{2m}
+        </md>
+        The state <m>e^{ikx}</m> has momentum <m>+\hbar k</m> and the state
+        <m>e^{-ikx}</m> has momentum <m>-\hbar k</m>.
+        These are not normalizable, because <m>|e^{ikx}|^{2} = 1</m> everywhere, so
+        <m>\int|\psi|^{2}dx</m> diverges.
+        Physical particles are described by superpositions of plane waves with a range
+        of <m>k</m> values.
+  </p>
+</subsection>
+
+
+</section>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_uncertainty_p" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Uncertainty Principle</title>
+
+  <introduction>
+ 
+  <p>
+    The Heisenberg Uncertainty Principle is one of the fundamental principles of quantum mechanics. 
+    It states that certain pairs of physical quantities cannot simultaneously be known with arbitrary precision. 
+    These pairs of quantities are called canonically conjugate variables (or conjugate observables). 
+    <fn>if the product of two physical quantities whose dimension is Joule second is known as <em>
+      canonically conjugate </em>, then the Heisenberg Uncertainty Principle applies to them.</fn>
+    Let's understand both concepts step by step. Werner Heisenberg showed in 1927 that the position and momentum 
+    of a particle cannot both be specified with arbitrary precision. For position <m>x</m> and momentum <m>p_{x}</m>, 
+    the standard deviations  <m>\Delta x</m> and <m>\Delta p_{x}</m> satisfy
+       <md>
+           \Delta x\,\Delta p_{x} \ge \frac{\hbar}{2}
+       </md>
+       Where: <m>\Delta x</m> = uncertainty in position, <m>\Delta p_{x}</m> = uncertainty in momentum, and 
+        <m>\hbar = =\frac{h}{2\pi} = 1.055 \times 10^{-34}\ \text{J s}</m> = reduced Planck constant.
+           Suppose we try to measure the position of an electron very accurately. 
+           The uncertainty in position (<m>\Delta x</m>) becomes very small but 
+           the uncertainty in momentum (<m>\Delta p_{x}</m>) must increase. 
+           Similarly, if we determine the momentum very accurately, the uncertainty in position increases.  
+             A localized wave packet necessarily contains a range of wavenumbers, and hence of momenta.
+       The uncertainty relation is not a statement about measurement disturbance, although it is often explained that way.
+       It reflects a property of the quantum state itself.
+       <em>A particle does not have a precisely defined position and momentum at the same time.</em>
+  </p>
+  <image source="hp.jpeg" width="40%"/>
+    
+  <p>
+    <em>Energy-Time Uncertainty:</em> A similar relation holds for energy and time:
+        <md>
+            \Delta E\,\Delta t \ge \frac{\hbar}{2}
+        </md>
+        This relation has a different character, because time is a parameter in quantum
+        mechanics rather than an observable with a corresponding operator.
+        It is nonetheless useful.
+        A state with lifetime <m>\Delta t</m> has an energy spread
+        <m>\Delta E \sim \hbar/\Delta t</m>.
+        This explains the natural linewidth of spectral lines.
+       
+  </p>
+  <p>
+    The uncertainty principle explains why the electron does not collapse into the  nucleus.
+    </p>
+
+  <example>
+    <p>
+      Take <m>\Delta x \approx 0.1\ \text{nm}</m> as a typical atomic dimension.
+            The minimum momentum spread is
+            <md>
+                \Delta p \approx \frac{\hbar}{2\Delta x}= \frac{1.055 \times 10^{-34}}{2 \times 10^{-10}}\approx 5 \times 10^{-25}\ \text{kg m s}^{-1}
+            </md>
+            The corresponding kinetic energy is
+            <m>(\Delta p)^{2}/2m_{e} \approx 1.5\ \text{eV}</m>, which is of the same order
+            as the binding energies of valence electrons, as expected.
+    </p>
+  </example>
+
+  </introduction>
+<subsection xml:id="subsec-derivation_hup">
+  <title>Derivation of the Heisenberg Uncertainty Principle</title>
+ 
+    <p>  Consider a simple wave packet that can be illustrated by the superposition of two waves having slightly different 
+    frequencies and wave numbers. The resulting wave consists of a rapidly oscillating carrier wave modulated by a 
+    slowly varying envelope. 
+            The equation contains two important parts:
+            <md>
+                y= \underbrace{2a\sin(\omega t-kx)}_{\text{Carrier wave}}\underbrace{\cos(\Delta\omega t-\Delta kx)}_{\text{Envelope}}
+            </md>
+            <ol>
+              <li>
+                <p>
+                  <term>Carrier wave</term>
+            <md>
+                y_{c}=2a\sin(\omega t-kx)
+            </md>
+            This represents the rapidly oscillating component of the resultant wave. 
+            Its amplitude is modulated by the second term.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <term>Wave envelope</term>
+            <md>
+                A(x,t)=2a\cos(\Delta\omega t-\Delta kx)
+            </md>
+            This represents the slowly varying amplitude of the resultant wave.
+                </p>
+              </li>
+            </ol>
+               
+    The width of the envelope in space and time determines the uncertainties in position and momentum 
+    (or energy and time) for the wave packet. A narrower envelope in space corresponds to a larger spread 
+    in momentum, illustrating the Heisenberg uncertainty principle qualitatively.
+  </p>
+  <image source="wave_packet_1.png" width="60%"/>
+  <p>
+    At node <m>x_1</m> and <m>x_2</m> the amplitude of wave oscillations is zero, i.e., where the envelope function crosses zero.
+   
+    <md>
+      \cos(\Delta\omega t-\Delta kx) =0 =\cos\left((2n+1)\frac{\pi}{2}\right), \quad n \in \mathbb{Z}
+    </md>
+    Now at node <m>x_1</m>, we have 
+    <md>
+      \Delta\omega t-\Delta k x_1 = \frac{\pi}{2}
+    </md>
+    Similarly, at node <m>x_2</m>, we have 
+    <md>
+      \Delta\omega t-\Delta k x_2 = \frac{3\pi}{2}
+    </md>
+    The distance between two consecutive nodes is given by 
+    <md>
+      x_2 - x_1 = \Delta x = \frac{\pi}{\Delta k}
+    </md>
+    Also, wave number, <md>\Delta k = \frac{2\pi}{\lambda_{\text{envelope}}}</md>, 
+    gives the spatial frequency of the envelope. From de Broglie's relation, 
+    <md>
+      \lambda_{\text{de Broglie}} = \frac{h}{p}
+    </md>
+    Hence, 
+    <md>
+      \Delta k \sim \frac{2\pi}{\lambda_{\text{de Broglie}}} = \frac{2\pi \Delta p}{h} \\
+          </md>
+         Now substituting this into the expression for the distance between two consecutive nodes, we get 
+         <md>
+           \Delta x  \sim \frac{\pi}{\Delta k} \sim \frac{\pi h}{2\pi \Delta p} = \frac{h}{2 \Delta p} \\
+          \therefore \, \Delta x \Delta p \sim \frac{h}{2}
+         </md>
+         Which is Heisenberg uncertainty principle.
+  </p>
+
+
+<note>
+  <p>
+    The two wave equations are 
+    <md>
+      y_1=a\sin(\omega_1 t-k_1x) \\
+      \text{ and } \, y_2=a\sin(\omega_2 t-k_2x) 
+    </md>
+    
+    From principle of superposition, 
+    <md>
+      y=y_1+y_2 = a\sin(\omega_1 t-k_1x) + a\sin(\omega_2 t-k_2x) \\
+      = 2a\left[\sin\left(\frac{\omega_1 t-k_1x+\omega_2 t-k_2x}{2}\right)\cos\left(\frac{\omega_1 t-k_1x-\omega_2 t+k_2x}{2}\right)\right] \\
+      =2a\left[\sin\left(\frac{\omega_1+\omega_2}{2} t-\frac{k_1+k_2}{2}x\right)\cos\left(\frac{\omega_1-\omega_2}{2} t-\frac{k_1-k_2}{2}x\right)\right] \\
+      = 2a\sin\left(\omega t-k \, x\right)\cos\left(\Delta\omega t-\Delta k \,x\right)
+    </md>
+    Here the second term of the equation represents the slowly varying envelope of the wave packet, 
+    while the first term represents the rapidly oscillating carrier wave. The velocity envelope gives the 
+    group velocity of the wave packet and velocity of the carrier wave gives the phase velocity.
+  </p>
+</note>
+  
+</subsection>
+
+
+
+</section>

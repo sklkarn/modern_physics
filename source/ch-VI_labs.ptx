@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-VI_labs" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Laboratory Experiments</title>
+
+  <introduction>
+    <p> 
+      <ol>
+        <li>
+          <p>
+             <url href="https://sklkarn.github.io/Lab_anim/light_speed.html">Light Speed Lab</url>
+          </p>
+        </li>
+        <li>
+          <p>
+             <url href="https://sklkarn.github.io/Lab_anim/blackbody_rad_lab.html.html">Blackbody Radiation Lab</url>
+          </p>
+        </li>
+        <li>
+          <p>
+              <url href="https://sklkarn.github.io/Lab_anim/length_contract_lab.html">Length Contraction Lab</url> 
+          </p>
+        </li>
+        <li>
+          <p>
+              <url href="https://sklkarn.github.io/Lab_anim/x-ray_lab.html">X-Ray Lab</url>
+          </p>
+        </li>
+        <li>
+          <p>
+              <url href="https://sklkarn.github.io/Lab_anim/compton_lab.html">Compton Lab</url>
+          </p>
+        </li>
+        <li>
+          <p>
+              <url href="https://sklkarn.github.io/Lab_anim/pee_lab.html">Photoelectric Effect Lab</url> 
+          </p>
+        </li>
+      </ol>    
+          </p>
+  </introduction>
+
+
+  <!-- include sections -->
+  <!-- 
+   <xi:include href="sec-section-name.ptx" />
+  -->
+
+</chapter>

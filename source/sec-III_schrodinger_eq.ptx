@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-III_schrodinger_eq" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Schrodinger Equation</title>
+
+<introduction>
+  <p>
+    The Schrödinger equation is the central dynamical equation of non-relativistic
+        quantum mechanics.
+        Where Newton's second law (<m>F = ma</m>) tracks the deterministic path of a
+        classical particle, the Schrodinger equation governs how the wave function
+        <m>\Psi(\mathbf{r}, t)</m> evolves in space and time, encoding probability
+        amplitudes rather than exact trajectories.
+  </p>
+
+  <p>
+      From the 1D Classical Wave Equation: 
+     Consider a disturbance <m>\Psi(x, t)</m> propagating in one dimension with phase
+           speed <m>v</m>:
+           <md>
+               \frac{\partial^{2} \Psi}{\partial x^{2}}= \frac{1}{v^{2}}\frac{\partial^{2} \Psi}{\partial t^{2}}
+           </md>
+
+    A harmonic plane wave traveling along <m>+x</m> with angular wavenumber
+          <m>k = \frac{2\pi}{\lambda}</m> and angular frequency <m>\omega = 2\pi f</m> has
+          the complex form:
+          <md>
+              \Psi(x, t) = A e^{i(kx - \omega t)}
+          </md>
+          Differentiating gives the standard wave identities:
+          <md>
+              \frac{\partial \Psi}{\partial x}= ik\Psi, \qquad \frac{\partial^{2} \Psi}{\partial x^{2}}= -k^{2}\Psi
+          </md>
+          <md>
+              \frac{\partial \Psi}{\partial t}= -i\omega\Psi, \qquad \frac{\partial^{2} \Psi}{\partial t^{2}}= -\omega^{2}\Psi
+          </md>
+          Substituting these back into the classical wave equation recovers the dispersion
+          relation <m>\omega = vk</m>.
+    </p>
+
+    <p>
+      From Quantum Energy and Momentum Relations: 
+      For a non-relativistic particle of mass
+            <m>m</m> in a potential <m>V(x)</m>, total mechanical energy is kinetic plus
+            potential energy:
+            <md>
+                E = \frac{p^{2}}{2m}+ V(x)
+            </md>
+            Apply the de Broglie relation (<m>p = \hbar k</m>, where
+            <m>\hbar = \frac{h}{2\pi}</m>) and the Planck--Einstein relation
+            (<m>E = \hbar \omega</m>):
+            <md>
+                \hbar \omega = \frac{\hbar^{2} k^{2}}{2m}+ V(x)
+            </md>
+          
+    </p>
+
+    <p>
+      From our plane-wave derivatives above:
+            <md>
+                k\Psi = -i\frac{\partial \Psi}{\partial x}\implies p\Psi = \hbar k\Psi = -i\hbar\frac{\partial \Psi}{\partial x}
+            </md>
+            <md>
+                -\omega\Psi = -i\frac{\partial \Psi}{\partial t}\implies E\Psi = \hbar\omega\Psi = i\hbar\frac{\partial \Psi}{\partial t}
+            </md>
+            Multiplying the energy equation
+            <m>\hbar\omega = \frac{\hbar^{2} k^{2}}{2m}+ V(x)</m> through by
+            <m>\Psi(x, t)</m> and substituting these differential equivalents yields the 1D
+            Time-Dependent Schrodinger Equation:
+            <md>
+                i\hbar\frac{\partial \Psi(x, t)}{\partial t}= -\frac{\hbar^{2}}{2m}\frac{\partial^{2} \Psi(x, t)}{\partial x^{2}}+ V(x)\Psi(x, t)
+            </md>
+    </p>
+
+    <p>
+      Time-Independent Form and 3D Generalization: 
+      When the potential <m>V(x)</m> does
+            not depend on time, try a separable state of definite energy <m>E</m>:
+            <md>
+                \Psi(x, t) = \psi(x)e^{-iEt/\hbar}
+            </md>
+            Substituting this into the time-dependent equation cancels the time factor
+            <m>e^{-iEt/\hbar}</m> on both sides, giving the 1D Time-Independent Schrodinger
+            Equation:
+            <md>
+                -\frac{\hbar^{2}}{2m}\frac{d^{2}\psi(x)}{dx^{2}}+ V(x)\psi(x) = E\psi(x)
+            </md>
+            Extending the spatial second derivative
+            <m>\frac{\partial^{2}}{\partial x^{2}}</m> to the three-dimensional Laplacian
+            <m>\nabla^{2} = \frac{\partial^{2}}{\partial x^{2}}+ \frac{\partial^{2}}{\partial y^{2}}+ \frac{\partial^{2}}{\partial z^{2}}</m>
+            and potential <m>V(\mathbf{r})</m> gives 
+           
+            the corresponding 3D Time-Independent Schrodinger Equation as:
+            <md>
+                -\frac{\hbar^{2}}{2m}\nabla^{2}\psi(\mathbf{r})+ V(\mathbf{r})\psi(\mathbf{r}) = E\psi(\mathbf{r})
+            </md>
+            The Time-Dependent Schrodinger Equation (TDSE) governs how a quantum state evolves continuously in time.
+     Whereas the time-independent equation used for the hydrogen atom finds stationary energy eigenstates, the 
+     TDSE describes dynamics: how superpositions beat in time, how wave packets spread or tunnel, and how systems 
+     respond to time-varying fields.
+    </p>
+    <p>
+      <em>Why It Produces Quantization:</em>
+      In classical mechanics, a particle bound inside a potential well can generally
+            take any energy above the well bottom.
+            In quantum mechanics, requiring a wave function to be single-valued, continuous,
+            and normalizable and to satisfy boundary conditions such as vanishing outside
+            an infinite well restricts solutions to discrete wavelengths and quantized
+            energy levels (<m>E_{1}, E_{2}, E_{3}, \dots</m>).
+            <em>Bound states:</em> Confined particles (electrons in atoms, particles in potential wells) form standing-wave
+            patterns with discrete allowed energies and spatial nodes where probability
+            density drops to zero. 
+            <em>Scattering and tunneling states:</em> Unbound particles or
+            those encountering finite potential barriers have continuous energy spectra and
+            can partially transmit through classically forbidden barriers.
+    </p>
+</introduction>
+
+
+  <subsection xml:id="subsec-stationary_states">
+    <title>Stationary States</title>
+    <p>
+      Separating variables, <m>\psi(x,t) = \phi(x)\,e^{-iEt/\hbar}</m>, gives the
+            time-independent Schrodinger equation
+            <md>
+                -\frac{\hbar^{2}}{2m}\frac{d^{2}\phi}{dx^{2}}+ V(x)\phi = E\,\phi
+            </md>
+            Solutions with definite energy <m>E</m> are called stationary states, because
+            <m>|\psi|^{2}</m> does not depend on time.
+            The chapters on the hydrogen atom and the harmonic oscillator are built on this
+            equation.
+    </p>
+  </subsection>
+
+
+
+</section>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-V_binding_energy" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Binding Energy</title>
+
+  <p>
+    The binding energy of a nucleus determines its stability against disintegration. 
+       The larger the binding energy, the more stable is the nucleus and vice a versa. The binding energy 
+       per nucleon, BE/A is the ratio of <em>Binding energy </em> of the nucleus to the 
+       <em> total number of nucleons </em>. It is found that 
+       the binding energy per nucleon varies from element to element. 
+        The binding energy per nucleon increases sharply with mass number A upto 20. 
+       It increases slowly after <m>A = 20</m>. The curve becomes almost flat for mass number between 40 and 120. 
+       Beyond 120, it decreases slowly as A increases. The  binding  energy  per  nucleon  reaches  a  
+       maximum at A=56, corresponding to the iron nucleus (<m>{}_{26}^{56}Fe</m>). Hence, iron has the most stable nucleus.
+       At the lower end of the curve, smaller nuclei have relatively lower binding energy per nucleon 
+       compared to larger nuclei. This is because the attractive strong nuclear force, which holds the 
+       nucleons together, decreases rapidly with increasing distance between the nucleons. As a result, 
+       small nuclei tend to be less stable and more likely to undergo nuclear reactions, such as beta decay. 
+       At the higher end of the curve, larger nuclei have relatively lower binding energy per nucleon 
+       compared to smaller nuclei. This is because the repulsive electromagnetic force between the 
+       positively charged protons in the nucleus increases with increasing number of protons. 
+       This repulsive force limits the size of the nucleus and causes it to become less stable.
+       Therefore, nuclei with intermediate mass numbers, around iron, tend to be the most stable. 
+       This concept is crucial in understanding nuclear fusion and fission processes, where energy 
+       is released due to changes in binding energy. 
+  </p>
+       <p>
+        A bound nucleus weighs less than the sum of its individual free protons and
+                neutrons.
+                That missing mass is the mass defect (<m>\Delta m</m>):
+                <md>
+                    \Delta m = Z m_{p} + N m_{n} - M_{\text{nucleus}}
+                </md>
+                By Einstein's mass--energy equivalence, the binding energy (<m>B</m>) is the
+                energy required to separate the nucleus completely into constituent nucleons
+                (equivalently, the energy released when a bound nucleus forms from free
+                nucleons):
+                <md>
+                    B = (\Delta m)c^{2} = \left[Z m_{p} + N m_{n} - M_{\text{nucleus}}\right]c^{2}
+                </md>
+                In nuclear physics, masses are often expressed in atomic mass units
+                (<m>\text{u}</m>), where <m>1\,\text{u}c^{2} \approx 931.5\text{ MeV}</m>.
+      </p>
+      <image source="be.jpeg" width="40%"/>
+      
+      <p>
+        Binding Energy per Nucleon (<m>B/A</m>):  Comparing total binding energy across
+                nuclei is less informative than binding energy per nucleon (<m>B/A</m>), which
+                measures how tightly each nucleon is held on average: Light nuclei
+                (<m>A &lt; 56</m>): <m>B/A</m> rises steeply as more neighboring nucleons
+                experience attractive strong-force interactions; nuclear fusion of very light
+                nuclei (such as hydrogen isotopes) increases <m>B/A</m> and releases energy.Peak
+                stability (<m>\sim{}^{56}\text{Fe}</m> and <m>{}^{62}\text{Ni}</m>): <m>B/A</m>
+                reaches a maximum around <m>\sim 8.8\text{ MeV}</m> per nucleon.Heavy nuclei
+                (<m>A &gt; 62</m>): Long-range Coulomb repulsion among many protons gradually
+                lowers <m>B/A</m>; nuclear fission of heavy nuclei (such as
+                <m>^{235}\text{U}</m>) splits into lighter fragments with higher <m>B/A</m>,
+                releasing energy.
+      </p>
+
+
+      <example>
+        <statement>
+          <p>
+            Calculate the binding energy per nucleon for a nucleus with mass number <m>A = 56</m> 
+            and total binding energy <m>B = 492\text{ MeV}</m>.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            The binding energy per nucleon is calculated as:
+            <md>
+                \frac{B}{A} = \frac{492\text{ MeV}}{56} \approx 8.79\text{ MeV}
+            </md>
+          </p>
+        </solution>
+      </example>
+
+      <example>
+        <statement>
+          <p>
+           Calculate the mass defect and the binding energy of the deuteron. The mass of the deuteron is <m>M_{\text{deuteron}} = 1875.613\text{ MeV/c}^{2}</m>.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            The mass defect (<m>\Delta m</m>) is calculated as:
+            <md>
+                \Delta m = Z m_{p} + N m_{n} - M_{\text{deuteron}} = 1 \cdot 938.272\text{ MeV/c}^{2} + 1 \cdot 939.565\text{ MeV/c}^{2} - 1875.613\text{ MeV/c}^{2} \approx 2.224\text{ MeV/c}^{2}
+            </md>
+            By Einstein's mass--energy equivalence, the binding energy is:
+            <md>
+                B = (\Delta m)c^{2} \approx 2.224\text{ MeV}
+            </md>
+          </p>
+        </solution>
+      </example>
+
+      <example>
+        <statement>
+          <p>
+           Calculate the binding energy per nucleon of an <m>\alpha</m> particle, i.e., a <m>^{4}\text{He}</m> nucleus.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            For an <m>\alpha</m> particle, we have <m>Z=N=2.</m>
+            The total binding energy is 
+            <md>
+                    B =  \left[Z m_{p} + N m_{n} - M_{\text{nucleus}}\right]c^{2} \\
+                    \left[2 m_{p} + 2 m_{n} - M_{^{4}\text{He}}\right]c^{2}  \\
+                    = \left[2 \cdot 938.272\text{ MeV/c}^{2} + 2 \cdot 939.565\text{ MeV/c}^{2} - 3727.379\text{ MeV/c}^{2}\right]c^{2} \approx 28.3\text{ MeV}
+                </md>
+            The binding energy per nucleon is then:
+            <md>
+                \frac{B}{A} = \frac{B}{4} = \frac{28.3\text{ MeV}}{4} \approx 7.08\text{ MeV} 
+            </md> 
+          </p>
+        </solution>
+      </example>
+      
+</section>

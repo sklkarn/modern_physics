@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_II" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 2 </title>
+  
+    
+  <exercise>
+    <statement>
+      <p>
+        In the Rayleigh-Jeans law for cavity radiation, what causes the predicted spectral energy density 
+       to diverge as wavelength approaches zero?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Treating electromagnetic modes as continuous classical oscillators with average energy <m>k_{B} T</m>.</p>
+        </statement>
+        <feedback>
+          <p>Exactly!Equipartition assigns <m>k_{B} T</m> to each high-frequency mode, 
+            causing energy density to grow as <m>\lambda^{-4}</m> at short wavelengths.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Assuming cavity walls absorb all incident radiation regardless of temperature.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The divergence is not due to the absorption properties of the cavity walls.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Neglecting the quantization of electromagnetic energy, which becomes significant at short wavelengths.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The classical Rayleigh-Jeans law fails at short wavelengths because it does not account for the quantization of energy.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Explain why the ultraviolet catastrophe predicted by the Rayleigh-Jeans law does not occur in reality.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Because electromagnetic energy is quantized, high-frequency modes do not receive infinite energy.</p>
+        </statement>
+        <feedback>
+          <p>Exactly! Planck's quantization of energy resolves the ultraviolet catastrophe by limiting the energy of high-frequency modes.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Because the cavity walls do not absorb all incident radiation at high frequencies.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The ultraviolet catastrophe is resolved by the quantization of energy, not the absorption properties of the cavity walls.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Describe the main idea behind Planck's solution to the ultraviolet catastrophe.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Energy is quantized in discrete units of <m>h\nu</m>, preventing infinite energy at high frequencies.</p>
+        </statement>
+        <feedback>
+          <p>Exactly! Planck introduced the concept of quantized energy levels, which resolved the ultraviolet catastrophe.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Electromagnetic waves are absorbed differently at various frequencies by the cavity walls.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The resolution of the ultraviolet catastrophe is due to energy quantization, not the absorption properties of the cavity walls.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+ 
+  <exercise>
+    <statement> 
+      <p>
+        In the photoelectric effect, classical wave theory predicts that increasing light intensity while 
+        keeping frequency below the threshold frequency should eventually eject electrons because:
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Increasing light intensity should provide enough energy to overcome the work function and eject electrons, regardless of frequency.</p>
+        </statement>
+        <feedback>
+          <p>Correct. Classical wave theory predicts that increasing light intensity should eventually eject electrons, but experiments show that electrons are only ejected if the light frequency is above the threshold frequency. This discrepancy led to the development of the photon theory of light.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Increasing intensity increases the kinetic energy of individual wave crests above the work function.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity. This phenomenon is explained by the quantization of light into photons.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Explain why the photoelectric effect cannot be explained by classical wave theory.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The photoelectric effect demonstrates that light must have a minimum frequency to eject electrons, which classical wave theory cannot account for. This led to the concept of photons and the quantization of light energy.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Classical wave theory predicts that electrons are ejected only at low frequencies.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. Classical wave theory predicts that increasing light intensity should eventually eject electrons, regardless of frequency. The actual observation contradicts this prediction.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        What is the significance of the threshold frequency in the photoelectric effect?
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The threshold frequency is the minimum frequency of light required to eject electrons from a material. Light below this frequency, regardless of intensity, cannot cause the photoelectric effect.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The threshold frequency represents the minimum energy needed to overcome the work function of the material. This concept is crucial in understanding the quantization of light energy and the photon theory of light.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The threshold frequency is the frequency at which light intensity has no effect on the photoelectric effect.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The threshold frequency is related to the minimum energy required to eject electrons, not the intensity of light. Light below this frequency cannot cause the photoelectric effect, regardless of intensity.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Describe the relationship between the work function of a material and the kinetic energy of ejected electrons in the photoelectric effect.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>The kinetic energy of ejected electrons is equal to the energy of the incident photons minus the work function of the material. The work function represents the minimum energy required to release an electron from the material.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The photoelectric effect can be described by the equation \(K.E. = hf - \phi\), where \(K.E.\) is the kinetic energy of the ejected electron, \(hf\) is the energy of the incident photon, and \(\phi\) is the work function of the material.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>The kinetic energy of ejected electrons is independent of the work function of the material.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The kinetic energy of ejected electrons depends on both the energy of the incident photons and the work function of the material. The work function determines the minimum energy required to release an electron.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Explain why increasing the intensity of light below the threshold frequency does not result in the emission of photoelectrons.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p>Increasing the intensity of light below the threshold frequency does not provide enough energy to overcome the work function of the material, so no photoelectrons are emitted.</p>
+        </statement>
+        <feedback>
+          <p>Correct. The photoelectric effect requires photons with energy equal to or greater than the work function of the material. Light below the threshold frequency has insufficient energy, regardless of its intensity.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p>Increasing the intensity of light below the threshold frequency will eventually cause the emission of photoelectrons.</p>
+        </statement>
+        <feedback>
+          <p>Incorrect. No matter how intense the light is, if its frequency is below the threshold frequency, it cannot provide the necessary energy to release electrons from the material.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+  
+   <exercise>
+    <statement>
+      <p>
+        <ol marker="a.">
+          <li>
+            <p>
+             Using Wien's displacement law, estimate the peak wavelength of radiation 
+             from the Sun, whose surface temperature is about 5800 K. In what part of the spectrum does it lie?
+            </p>
+          </li>
+          <li>
+            <p>
+              Show that the Planck formula reduces to the Rayleigh-Jeans law when
+                            <m>hf \ll kT</m>, and find the leading correction at high temperature.
+            </p>
+          </li>
+          <li>
+            <p>
+             Light of wavelength <m>300 \,nm</m> falls on a metal with a work function of <m>4.0 \,eV</m>. 
+             Calculate the maximum kinetic energy of the emitted electrons and the stopping potential.
+            </p>
+          </li>
+             <li>
+            <p>
+              An X-ray photon of wavelength <m>0.0500 \,nm</m> scatters through <m>180^o</m> from a free electron. 
+              Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.
+            </p>
+          </li>
+             <li>
+            <p>
+              Explain why an interference pattern disappears when a detector is placed at one of the two 
+              slits to determine which path each particle takes, and state how this illustrates complementarity.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        Monochromatic light of wavelength <m>\lambda = 400\text{ nm}</m> is incident on
+                a metal surface.
+                Given <m>h = 6.63 \times 10^{-34}\text{ J}\cdot\text{s}</m> and
+                <m>c = 3.00 \times 10^{8}\text{ m/s}</m>, what is the energy of each incident
+                photon in electron-volts (<m>1\text{ eV}= 1.60 \times 10^{-19}\text{ J}</m>)? 
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>3.11\text{ eV}</m></p>
+        </statement>
+        <feedback>
+          <p>Exactly! The energy of each incident photon is <m>E = \frac{hc}{\lambda}</m>. 
+            Substituting the given values, we get <m>E = \frac{(6.63 \times 10^{-34})(3.00 \times 10^{8})}{400 \times 10^{-9}} \text{ J} \approx 4.97 \times 10^{-19} \text{ J}</m>, which is approximately <m>3.11 \text{ eV}</m>.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>4.97 \times 10^{-19} \text{ J}</m></p>
+        </statement>
+        <feedback>
+          <p>Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>3.11\text{ eV}</m></p>
+        </statement>
+        <feedback>
+          <p>Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+
+  <exercise>
+    <statement> 
+      <p>
+        Calculate the threshold frequency for the photoelectric effect for a metal with work function <m>\phi = 2.3 \text{ eV}</m>. Use <m>h = 6.63 \times 10^{-34}\text{ J}\cdot\text{s}</m> and <m>1\text{ eV}= 1.60 \times 10^{-19}\text{ J}</m>.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>\nu_\text{threshold} = \frac{\phi}{h} \approx 5.53 \times 10^{14} \text{ Hz}</m></p>
+        </statement>
+        <feedback>
+          <p>Exactly! The threshold frequency is given by <m>\nu_\text{threshold} = \frac{\phi}{h}</m>. Substituting the given values, we get <m>\nu_\text{threshold} = \frac{2.3 \times 1.60 \times 10^{-19}}{6.63 \times 10^{-34}} \text{ Hz} \approx 5.53 \times 10^{14} \text{ Hz}</m>.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>4.97 \times 10^{-19} \text{ J}</m></p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The threshold frequency should be calculated in hertz, not joules.</p>
+        </feedback>
+      </choice>
+    </choices>
+  </exercise>
+  
+ <exercise>
+    <statement>
+      <p>
+        If light of frequency <m>\nu = 6.0 \times 10^{14} \text{ Hz}</m> shines on the same metal with work function <m>\phi = 2.3 \text{ eV}</m>, what is the maximum kinetic energy of the ejected electrons? Use <m>h = 6.63 \times 10^{-34}\text{ J}\cdot\text{s}</m> and <m>1\text{ eV}= 1.60 \times 10^{-19}\text{ J}</m>.
+      </p>
+    </statement>
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement>
+          <p><m>K_\text{max} = h\nu - \phi \approx 0.7 \text{ eV}</m></p>
+        </statement>
+        <feedback>
+          <p>Exactly! The maximum kinetic energy of the ejected electrons is given by <m>K_\text{max} = h\nu - \phi</m>. Substituting the given values, we get <m>K_\text{max} = (6.63 \times 10^{-34})(6.0 \times 10^{14}) - (2.3 \times 1.60 \times 10^{-19}) \text{ J} \approx 1.12 \times 10^{-19} \text{ J} \approx 0.7 \text{ eV}</m>.</p>
+        </feedback>
+      </choice>
+      <choice>
+        <statement>
+          <p><m>0 \text{ eV}</m></p>
+        </statement>
+        <feedback>
+          <p>Incorrect. The frequency of the incident light is above the threshold frequency, so electrons are ejected with nonzero kinetic energy.</p>
+        </feedback>
+      </choice>
+    </choices>
+ </exercise>
+
+ <exercise>
+  <statement>
+    <p>
+      In a photoelectric experiment, the stopping potential required to halt the
+            fastest photoelectrons is <m>V_{s} = 1.45\text{ V}</m>.
+            What is the maximum kinetic energy of these electrons in joules?
+            (Use <m>e = 1.60 \times 10^{-19}\text{ C}</m>.)
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>K_\text{max} = eV_s \approx 2.32 \times 10^{-19} \text{ J}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! The maximum kinetic energy of the electrons is given by <m>K_\text{max} = eV_s</m>. 
+          Substituting the given values, we get <m>K_\text{max} = (1.60 \times 10^{-19})(1.45) \text{ J} \approx 2.32 \times 10^{-19} \text{ J}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>1.45 \text{ J}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Remember to multiply the stopping potential by the elementary charge to get the kinetic energy in joules.</p>
+      </feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise>
+  <statement>
+    <p>
+     Photoelectrons are emitted from a metal with a maximum speed of
+           <m>v_{\max}= 8.0 \times 10^{5}\text{ m/s}</m>.
+           What is the stopping potential <m>V_{s}</m>?
+           (Use <m>m_{e} = 9.11 \times 10^{-31}\text{ kg}</m> and
+           <m>e = 1.60 \times 10^{-19}\text{ C}</m>.) 
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>V_s = \frac{1}{2}\frac{m_e v_{\max}^2}{e} \approx 1.83 \text{ V}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! The stopping potential is related to the maximum kinetic energy of the photoelectrons by <m>eV_s = \frac{1}{2} m_e v_{\max}^2</m>. Substituting the given values, we get <m>V_s = \frac{1}{2} \frac{(9.11 \times 10^{-31})(8.0 \times 10^5)^2}{1.60 \times 10^{-19}} \text{ V} \approx 1.83 \text{ V}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>V_s = 8.0 \times 10^5 \text{ V}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Remember to use the relation <m>eV_s = \frac{1}{2} m_e v_{\max}^2</m> to find the stopping potential.</p>
+      </feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise>
+  <statement>
+    <p>
+   A metal exhibits a threshold wavelength of <m>\lambda_{0} = 550\text{ nm}</m>.
+         What is its work function in electron-volts?
+         (Use <m>hc \approx 1240\text{ eV}\cdot\text{nm}</m>.)
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>\phi = \frac{hc}{\lambda_0} \approx 2.25 \text{ eV}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! The work function is related to the threshold wavelength by <m>\phi = \frac{hc}{\lambda_0}</m>. 
+          Substituting the given values, we get <m>\phi = \frac{1240\text{ eV}\cdot\text{nm}}{550\text{ nm}} \approx 2.25 \text{ eV}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>\phi = 550 \text{ eV}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Remember to use the relation <m>\phi = \frac{hc}{\lambda_0}</m> to find the work function in electron-volts.</p>
+      </feedback>
+    </choice>
+  </choices>
+</exercise>
+
+
+<exercise>
+  <statement>
+    <p>
+      An X-ray photon of wavelength <m>0.0500 \, 𝑛⁢𝑚</m> scatters through <m>180^o</m> from a free electron. 
+      Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>\lambda' = \lambda + \frac{h}{m_e c}(1 - \cos \theta) \approx 0.0501 \, \text{nm}</m></p>
+        <p><m>E' = \frac{hc}{\lambda'} \approx 24.7 \text{ keV}</m></p>
+        <p><m>K_e = E - E' \approx 0.247 \text{ keV}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! Use the Compton formula <m>\lambda' = \lambda + \frac{h}{m_e c}(1 - \cos \theta)</m> to find the scattered wavelength. Then, calculate the energy of the scattered photon and the kinetic energy of the recoiling electron.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>\lambda' = 0.0500 \, \text{nm}, \quad E' = 24.8 \text{ keV}, \quad K_e = 0 \text{ keV}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Remember that the photon scatters through 180 degrees, so the wavelength changes according to the Compton formula.</p>
+      </feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise>
+  <statement>
+    <p> 
+      Calculate the de Broglie wavelength of a proton with kinetic energy <m>1.0 \,MeV</m>. 
+      Use the non-relativistic formula and check that it is valid. 
+      Compare the result with the size of a nucleus, about <m>10-15 \,m</m>.
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>\lambda = \frac{h}{\sqrt{2 m_p K}} \approx 9.1 \times 10^{-14} \, \text{m}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! Use the non-relativistic de Broglie formula <m>\lambda = \frac{h}{\sqrt{2 m_p K}}</m> to find the wavelength. 
+          The result is smaller than the size of a nucleus, which is about <m>10^{-15} \, \text{m}</m>.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>\lambda \approx 1.0 \times 10^{-12} \, \text{m}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Make sure to use the correct non-relativistic formula for the de Broglie wavelength of a particle 
+          with kinetic energy <m>K</m>. </p>
+      </feedback>
+    </choice>
+  </choices>
+</exercise>
+
+<exercise>
+  <statement>
+    <p>
+     A particle is confined to a region of width <m>0.20 \, \text{nm}</m>. 
+     Use the uncertainty principle to estimate its minimum kinetic energy for (a) an electron and (b) a proton. 
+     Comment on the result in relation to atomic energies.
+    </p>
+  </statement>
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p><m>K_e \approx \frac{\hbar^2}{2 m_e (\Delta x)^2} \approx 9.5 \, \text{eV}, \quad K_p \approx \frac{\hbar^2}{2 m_p (\Delta x)^2} \approx 0.0052 \, \text{eV}</m></p>
+      </statement>
+      <feedback>
+        <p>Exactly! Use the uncertainty principle <m>\Delta x \Delta p \gtrsim \hbar/2</m> to estimate the minimum momentum, and then calculate the kinetic energy <m>K = \frac{p^2}{2m}</m> for both the electron and the proton. The electron's energy is comparable to atomic energies, while the proton's is much smaller.</p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p><m>K_e \approx 0.1 \, \text{eV}, \quad K_p \approx 0.001 \, \text{eV}</m></p>
+      </statement>
+      <feedback>
+        <p>Incorrect. Make sure to correctly apply the uncertainty principle and calculate the kinetic energy for both particles.</p>
+      </feedback>
+    </choice>
+  </choices> 
+</exercise>
+ </exercises>
+

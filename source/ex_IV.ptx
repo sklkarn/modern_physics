@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_IV" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 4 </title>
+  
+   <exercise>
+    <statement>
+      <p>
+        <ol>
+          <li>
+            <p>
+              Calculate the wavelength of the photon emitted when a hydrogen electron falls from 
+              <m>n = 4</m> to <m>n = 2</m>. In what region of the spectrum does it lie?
+            </p>
+          </li>
+          <li>
+            <p>
+              Show that the Bohr radius a₀ follows from equating the Coulomb force with the centripetal force 
+              and applying the quantization condition <m>mvr = n\hbar</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+             Write the complete electron configuration for chlorine (<m>Z = 17</m>) and identify its valence electrons.
+            </p>
+          </li>
+          <li>
+            <p>
+              How many orbitals exist in the <m>n = 3</m> shell? How many electrons can it hold?
+            </p>
+          </li>
+          <li>
+            <p>
+              Explain why the <m>2s</m> and <m>2p</m> states of hydrogen are degenerate in the simple Schrodinger 
+              model but not in a many-electron atom such as lithium.
+            </p>
+          </li>
+          <li>
+            <p>
+              The ionization energy of hydrogen is <m>13.6 \,eV</m>. What wavelength of light is needed to ionize a 
+              hydrogen atom from the ground state? Which part of the electromagnetic spectrum is this?
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        <ol>
+          <li>
+            <p>
+               Show that the classical magnetic moment of a charge <m>q</m> in a circular orbit
+                                satisfies <m>\mu = (q/2m)L</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              Calculate the orbital magnetic moment magnitude of an electron in a <m>3d</m> state (<m>\ell = 2</m>).
+                            Express the result in units of <m>\mu_B</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+               The Bohr magneton is <m>\mu_B = 9.274 \times 10^{-24} \, J/T</m>.  Verify this from <m>e, \hbar,</m> and <m>m_e</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              An atom in a <m>2p</m> state is placed in a <m>0.5 \,T</m> magnetic field. Calculate the energy shifts of the three Zeeman 
+              components relative to the unperturbed level, in units of <m>eV</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              Explain why the orbital magnetic moment of a 1s electron in 
+                            hydrogen is zero, and discuss whether this implies that the
+                            hydrogen ground state is non-magnetic.
+            </p>
+          </li>
+          <li>
+            <p>
+              Derive the Lande g-factor expression for the case <m>s = \frac{1}{2}, |\ell|= 1, j = \frac{3}{2}</m>, 
+              and evaluate it.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+  
+ 
+ </exercises>
+

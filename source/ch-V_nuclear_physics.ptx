@@ -61,6 +61,7 @@ the same mass, but protons carry one unit of positive charge and neutrons carry 
    <xi:include href="sec-V_binding_energy.ptx" />
     <xi:include href="sec-V_radioactivity.ptx" />
        <xi:include href="sec-V_nuclear_reaction.ptx" />
+         <xi:include href="./ex_V.ptx" />
  
 
 </chapter>

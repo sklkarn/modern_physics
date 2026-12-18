@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_V" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise 5 </title>
+  
+  <exercise>
+  
+    <p>
+      <ol>
+        <li>
+          <p>
+            What is a nuclear reaction? 
+            Explain the difference between a nuclear reaction and a chemical reaction.
+          </p>
+        </li>
+        <li>
+          <p>
+            Complete the following nuclear reactions by identifying the missing
+            particles: 
+            <ol marker="a.">
+              <li>
+                <p>
+                   <md>
+                {}^{14}_{7}N+{}^{4}_{2}He\rightarrow{}^{17}_{8}O+?
+            </md>
+                </p>
+              </li>
+              <li>
+                <p>
+                   <md>
+                {}^{9}_{4}Be+{}^{4}_{2}He\rightarrow{}^{12}_{6}C+?
+            </md>
+                </p>
+              </li>
+              <li>
+                <p>
+                  <md>
+                {}^{27}_{13}Al+{}^{4}_{2}He\rightarrow{}^{30}_{15}P+?
+            </md>
+                </p>
+              </li>
+            </ol>
+          </p>
+          </li>
+        <li>
+          <p>
+            Write the nuclear reaction equations for the following processes: 
+            <ol marker="a.">
+              <li>
+                <p>
+                  Alpha decay of uranium-238.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Beta-minus decay of carbon-14.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Beta-plus decay of sodium-22.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Electron capture by beryllium-7.
+                </p>
+              </li>
+            </ol>
+          </p>
+           </li>
+           <li>
+            <p>
+              Identify the missing nucleus in each reaction: 
+              <ol marker="a.">
+                <li>
+                  <p>
+                     <md>
+                    {}^{235}_{92}U+{}^{1}_{0}n \rightarrow{}^{141}_{56}Ba+{}^{92}_{36}Kr+?
+                </md>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                     <md>
+                    {}^{2}_{1}H+{}^{3}_{1}H \rightarrow{}^{4}_{2}He+?
+                </md>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                      <md>
+                      {}^{14}_{7}N+{}^{1}_{0}n \rightarrow{}^{14}_{6}C+?  
+                    </md> 
+                  </p>
+                </li>
+              </ol>
+            </p>
+           </li>
+           <li>
+            <p>
+               State the conservation laws applicable to nuclear reactions.
+            </p>
+           </li>
+           <li>
+            <p>
+               Verify the conservation of mass number and atomic number in the following
+                reaction:
+                <md>
+                    {}^{27}_{13}Al+{}^{4}_{2}He \rightarrow{}^{30}_{15}P+{}^{1}_{0}n
+                </md>
+            </p>
+           </li>
+           <li>
+            <p>
+               Determine whether the following nuclear reaction is possible based on
+                conservation of mass number and atomic number:
+                <md>
+                    {}^{12}_{6}C+{}^{1}_{1}H \rightarrow{}^{12}_{7}N+{}^{1}_{0}n
+                </md>
+            </p>
+           </li>
+           <li>
+            <p>
+              A nucleus undergoes alpha decay followed by two successive beta-minus
+                decays.
+                If the original nucleus is uranium-238, determine the final mass number and
+                atomic number.
+            </p>
+           </li>
+           <li>
+           <p>
+           Use the following equation:
+           <md>
+               \boxed{\Delta m=Zm_p+(A-Z)m_n-M}
+           </md>
+           where: <m>Z</m> = atomic number; <m>A</m> = mass number; <m>m_{p}</m> =
+           proton mass; <m>m_{n}</m> = neutron mass; <m>M</m> = nuclear mass.
+           The binding energy is:
+           <md>
+               \boxed{BE=\Delta mc^2}
+           </md>
+           Useful conversion:
+           <md>
+               1\,u=931.5\,MeV/c^{2}
+           </md>
+       </p>
+           </li>
+           <li>
+            <p>
+              Calculate the mass defect and total binding energy of a helium-4 nucleus using: 
+            Proton mass = 1.007276 u;  Neutron mass =
+           1.008665 u;  Helium-4 nuclear mass = 4.001506 u.  
+            </p>
+             </li>
+            <li>
+            <p>
+               Calculate the binding energy per nucleon of an iron-56 nucleus if its total
+           binding energy is 492 MeV.
+            </p>
+           </li>
+           <li>
+            <p>
+               The mass of a carbon-12 nucleus is 11.996709 u.
+           Calculate its mass defect and total binding energy.
+            </p>
+            <p>
+               Use:
+           <md>
+               m_{p}=1.007276\,u
+           </md>
+           <md>
+               m_{n}=1.008665\,u
+           </md>
+            </p>
+           </li>
+           <li>
+             <p>
+             Why is iron considered one of the most stable nuclei?
+           Explain using the concept of binding energy per nucleon.
+       </p>
+           </li>
+           <li>
+               <p>
+                                Calculate the energy released when 1 kg of uranium-235 undergoes complete
+                                fission, assuming each fission releases 200 MeV.
+                            </p>
+              
+                            <p>
+                                Given:
+                                <md>
+                                    N_{A}=6.022\times10^{23}\ mol^{-1}
+                                </md>
+                                <md>
+                                    1\,eV=1.602\times10^{-19}\ J
+                                </md>
+                            </p>
+                       </li>
+                       <li>
+                        <p>
+                          Calculate the wavelength of a gamma-ray photon produced by a nuclear 
+                          reaction if its energy is 2 MeV.
+                        </p>
+                       </li>
+      </ol>
+          </p>
+   
+  </exercise>
+
+
+ </exercises>
+

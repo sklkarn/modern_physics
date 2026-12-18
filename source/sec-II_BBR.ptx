@@ -4,7 +4,12 @@
   <title>Blackbody Radiation</title>
   <introduction>
 
- <image source = "bbr2.png" width ="40%"/>
+    <sidebyside widths="50% 50%">
+       <image source = "bbr_1.png" />
+       <image source = "bbr_2.png"/>
+    </sidebyside>
+    
+
 
   <p> 
     Every object above absolute zero emits electromagnetic radiation. A blackbody is an idealized body that absorbs 
@@ -39,7 +44,7 @@
       <li>
          <image source = "bbr.png" width="40%"/>
         <p>
-          The Classical Failure (''Ultraviolet Catastrophe''): A blackbody is an idealized
+          The Classical Failure (<em>Ultraviolet Catastrophe</em>): A blackbody is an idealized
                     object that absorbs all incident electromagnetic radiation and emits thermal
                     radiation depending only on its temperature <m>T</m>. Treating the radiation 
                     inside a heated cavity as classical electromagnetic waves
@@ -50,13 +55,13 @@
                     </md>
                     At high frequencies (ultraviolet), this predicts energy density diverging as
                     <m>\nu^{2}</m>,  contradicting experimental curves that peak at a
-                    temperature-dependent frequency (Wien's displacement law) and fall back toward
+                    temperature-dependent frequency (<alert>Wien's displacement law</alert>) and fall back toward
                     zero at high frequency.
         </p>
       </li>
       <li>
         <p>
-          <em>Planck's Quantization &amp; The Birth of Photons:</em> In 1900, Max Planck fit the
+          <alert>Planck's Quantization &amp; The Birth of Photons:</alert> In 1900, Max Planck fit the
                     experimental spectrum across all frequencies by restricting oscillator energies
                     to discrete multiples of <m>h\nu</m>:
                     <md>
@@ -69,7 +74,7 @@
                     <em>At low frequencies (<m>h\nu \ll k_{B} T</m>):</em> 
                     Expanding
                     <md>e^{h\nu/(k_B T)}- 1 \approx \frac{h\nu}{k_{B} T}</md> recovers the classical
-                    Rayleigh-Jeans law showing why classical wave physics works in the low-energy
+                    <term>Rayleigh-Jeans law</term> showing why classical wave physics works in the low-energy
                     limit. At high frequencies (<m>h\nu \gg k_{B} T</m>): The exponential suppression
                     <md>e^{-h\nu/(k_B T)}</md> cuts off high-energy modes because thermal energy
                     <m>k_{B} T</m> is usually too small to excite a single quantum <m>h\nu</m>,

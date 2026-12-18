@@ -166,56 +166,67 @@
                         </ol>
                         </p>
                        <p>
-                                                  <term>Mathematical equation of the light cone:</term> 
-                                                   Recall the spacetime interval:
-                                                  <md>
-                                                      ds^{2}=c^{2}dt^{2}-dx^{2}-dy^{2}-dz^{2}
-                                                  </md>
-                                                  For light, the spacetime interval is zero:
-                                                  <md>
-                                                      \boxed{ds^2=0}
-                                                  </md>
-                                                  Therefore,
-                                                  <md>
-                                                      c^{2}dt^{2}=dx^{2}+dy^{2}+dz^{2}
-                                                  </md>
-                                                  This equation defines the light cone.
-                                              </p>
+                     <term>Mathematical equation of the light cone:</term> 
+                       Recall the spacetime interval:
+                  <md>
+                      ds^{2}=c^{2}dt^{2}-dx^{2}-dy^{2}-dz^{2}
+                    </md>
+                    For light, the spacetime interval is zero:
+              <md>
+               \boxed{ds^2=0} \\
+               \therefore \, c^{2}dt^{2}=dx^{2}+dy^{2}+dz^{2}
+               </md>
+                   This equation defines the light cone.
+                  </p>
                        
-                                              <p>
-                                                  It tells us that light follows a path with a zero spacetime interval, called
-                                                  a null or lightlike path.
-                                              </p>
-                                              <p>
-                                                                                                The light cone establishes the causal structure of the universe.
-                                                                                            </p>
+                  <p>
+         It tells us that light follows a path with a zero spacetime interval, called
+              a null or lightlike path.
+          </p>
+              <p>
+           The light cone establishes the causal structure of the universe.
+        </p>
                                               
-                                                                                            <p>
-                                                                                                Consider an event A and another event B.
-                                                                                                <ul>
-                                                                                                    <li>
-                                                                                                        <p>
-                                                                                                            If B lies inside the future light cone of A, A can influence B.
-                                                                                                        </p>
-                                                                                                    </li>
+       <p>
+         Consider an event A and another event B.
+         <ul>
+         <li>
+        <p>
+       If B lies inside the future light cone of A, A can influence B.
+           </p>
+        </li>
                                               
-                                                                                                    <li>
-                                                                                                        <p>
-                                                                                                            If B lies inside the past light cone of A, B can influence A.
-                                                                                                        </p>
-                                                                                                    </li>
+       <li>
+        <p>
+        If B lies inside the past light cone of A, B can influence A.
+          </p>
+           </li>
                                               
-                                                                                                    <li>
-                                                                                                        <p>
-                                                                                                            If B lies outside the light cone of A, neither event can
-                                                                                                            causally influence the other.
-                                                                                                            This is important because no information or physical signal can
-                                                                                                            travel faster than light.
-                                                                                                        </p>
-                                                                                                    </li>
-                                                                                                </ul>
-                                                                                            </p>
-                      
+          <li>
+          <p>
+          If B lies outside the light cone of A, neither event can causally influence the other.
+            This is important because no information or physical signal can travel faster than light.
+                                         </p>
+                                          </li>
+                                      </ul>
+                                      </p>
+                                      <image source="causality.png" width="60%"/>
+                       <p>
+                     <term>Causality: </term>  Suppose we have a magical bullet that can travel 
+                     faster than light and flashes a signal every time either get fired or hit a target. 
+                     Now also suppose there are a person <m>A</m> who fires the bullet and a person <m>B</m> 
+                     who get hit by the bullet and a third person <m>C</m> who is observing all this event. 
+                     All of them are in a straight line one after another. If the bullet travels faster than light, 
+                     then person <m>C</m> can see the bullet hit person <m>B</m> before person <m>A</m> fires it. 
+                     Because the bullet is traveling faster than light, it can reach <m>B</m> before the light 
+                     from <m>A</m> firing the bullet reaches <m>C</m>. Since flashlights of bullet travel 
+                     at the speed of light, the flash of bullet hitting <m>B</m> will reach <m>C</m> before the 
+                     flash of bullet being fired by <m>A</m>.  
+                     This violates causality because the effect (bullet hitting <m>B</m>) occurs before the cause 
+                     (bullet fired by <m>A</m>). Therefore, faster-than-light travel would lead to paradoxes and 
+                     is not allowed in our universe. This even must be ocucuring in elswhere region in the lightcone of 
+                     <m>A</m> and <m>B</m> because the bullet is traveling faster than light.
+                </p>      
   
 </subsection>
 </section>

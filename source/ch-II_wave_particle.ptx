@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <chapter xml:id="ch-II_wave_particle" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Wave-Particle Duality</title>
+  <title>Matter Waves</title>
 
   <introduction>
   <p>
@@ -114,6 +114,7 @@
    <xi:include href="sec-II_photo_ee.ptx" />
     <xi:include href="sec-II_compton_e.ptx" />
      <xi:include href="sec-II_matter_waves.ptx" />
+        <xi:include href="sec-II_pair_production.ptx" />
        <xi:include href="sec-II_uncertainty_p.ptx" />
    <xi:include href="./ex_II.ptx" />
 

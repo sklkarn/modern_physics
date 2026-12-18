@@ -40,7 +40,7 @@
                 This is important in radiation dosimetry and medical imaging, where Compton
                 scattering is a major source of energy deposition in tissue.
       </p>
-        <image source="compton_effect-2.jpeg" width="50%"/>
+        <image source="compton_effect.png" width="50%"/>
       <p>
         <term>Derivation of the Compton Formula:</term> 
         The Compton effect derivation treats scattering as a relativistic collision

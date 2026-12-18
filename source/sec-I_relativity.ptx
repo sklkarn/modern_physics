@@ -48,6 +48,15 @@
         by three spatial coordinates <m>(x, y, z)</m> identifying where it happens and one time coordinate <m>t</m> identifying 
         when it happens.
            </p>
+           <p>
+            <term>Simultaneity:</term> Two events are simultaneous if they occur at the same time in a given frame of reference. 
+            However, simultaneity is relative: two events that are simultaneous in one inertial frame may not be 
+            simultaneous in another inertial frame moving relative to the first. This relativity of 
+            simultaneity is a fundamental aspect of special relativity. For example, consider two 
+            lightning strikes occurring at opposite ends of a moving train. An observer on the train 
+            may see the strikes as simultaneous, while an observer on the ground may see one strike 
+            before the other due to the relative motion of the train. 
+           </p>
     
   </introduction>
           <subsection xml:id="subsec-gallilian_transform">
@@ -427,148 +436,7 @@
                                       </p>
       </subsubsection>
 
-    <subsubsection xml:id="subsubsec-special_relativity">
-      <title>Special Relativity</title>
-      <p>
-        At the end of the <m>19^{th}</m> century, physics had two well-established theories: 
-        Newtonian mechanics and Maxwell's electromagnetism that did not appear to agree. 
-        Light, known to be an electromagnetic phenomenon, did not obey the same velocity-addition rules of Newtonian 
-        mechanics as matter, as indicated by the Michelson-Morley experiment and the constancy of the speed of light. 
-        Lorentz proposed that the apparatus contracted along its direction of motion to explain the null result, while 
-        Poincare explored the notion of local time and relativity of motion. Einstein later postulated that the laws of 
-        physics and the speed of light in vacuum are the same for all inertial (uniformly moving) observers. 
-        For this to hold, space and time cannot be strictly independent; instead, measurements of space and time 
-        transform together across inertial frames leading to length contraction and time dilation forming the basis of 
-        special relativity ("special" referring to uniform, non-accelerating motion).
-      </p>
-    </subsubsection>
-      </subsection>
-
-    <subsection xml:id="subsec-relativistic_energy">
-      <title>Relativistic Energy and Momentum</title>
-      <p>
-        In special relativity, rest mass <m>m_{0}</m> (commonly written simply as
-                <m>m</m> in modern relativistic physics) is the mass of a body as measured by an
-                observer at rest relative to it. It is a <em>Lorentz invariant:</em> all inertial observers agree 
-                on its value, even though they disagree on the particle's speed, kinetic energy, and momentum.
-      </p>
-      <p>
-       In special relativity, relativistic energy generalizes classical kinetic energy
-               so that the laws of conservation of energy and momentum hold across all inertial
-               frames at speeds approaching the speed of light <m>c</m>.
-               <ul>
-                <li>
-                  <p>
-                     <term>Total relativistic energy:</term>
-                     <md>
-                       \mathbf{p}= \gamma m_{0} \mathbf{v}, \qquad E = \gamma m_{0} c^{2}
-                       </md>
-                       where the Lorentz factor is
-                              <md>
-                                 \gamma = \frac{1}{\sqrt{1 - \frac{v^{2}}{c^{2}}}}
-                              </md>
-                              here <m>m_0</m> is the invariant (rest) mass of the particle and <m>v</m> is its speed. 
-                               </p>
-                               <p>
-                                  <term>Rest energy (<m>v = 0</m>, <m>\gamma = 1</m>)</term>:
-                              <md>
-                                  E_{0} = m_0 c^{2}
-                              </md>
-                              Mass itself represents an intrinsic form of energy even when an object is at rest.
-                               </p>
-                </li>
-                <li>
-                  <p>
-                    <term>Relativistic kinetic energy:</term>
-                              <md>
-                                  K = E - E_{0} = (\gamma - 1) m_0 c^{2}
-                              </md>
-                              At low speeds (<m>v \ll c</m>), expanding <m>\gamma</m> gives
-                              <m>K \approx \frac{1}{2}m_0v^{2}</m>, recovering Newtonian kinetic energy. 
-                                  </p>
-                </li>
-                <li>
-                  <p>
-                      <term>Energy momentum relation:</term>
-                              <md>
-                                  E^{2} = (pc)^{2} + (m_0c^{2})^{2}
-                              </md>
-                              For a massless particle (<m>m = 0</m>, such as a photon), this simplifies to
-                              <md>E = pc</md>.
-                  </p>
-                </li>
-               </ul>            
-      </p>
-      <p>
-        Unlike classical mechanics where kinetic energy and mass are treated separately 
-        relativistic energy unites rest mass and motion into a single quantity <m>E</m>. 
-         As a massive particle's speed <m>v</m> approaches <m>c</m>,
-                <m>\gamma \to \infty</m>, meaning an unbounded amount of energy would be
-                required to accelerate it to <m>c</m>.
-      </p>
-      <p>
-        <ul>
-          <li>
-            <p>
-              Deriving the Energy-Momentum Relation: <md>E^{2} = (pc)^{2} + (m_0c^{2})^{2}</md> 
-        In special relativity, relativistic momentum is:
-                <md>
-                    p = \gamma m_0 v
-                </md>
-                Starting from the total energy <m>E = \gamma m_0 c^{2}</m> and momentum magnitude
-                <m>p = \gamma m_0 v</m>, square both and relate them using
-                <m>\gamma^{2} - \gamma^{2}\beta^{2} = 1</m> (where <m>\beta = v/c</m>):
-                <md>
-                    \begin{aligned} E^{2} - (pc)^{2} &amp;= (\gamma m_0 c^{2})^{2} - (\gamma m_0 v c)^{2} \\ &amp;= \gamma^{2} m_0^{2} c^{4} \left(1 - \frac{v^2}{c^2}\right)\end{aligned}
-                </md>
-                Since <m>\gamma^{2} = \dfrac{1}{1 - v^2/c^2}</m>, the factor
-                <m>\gamma^{2}\left(1 - \dfrac{v^2}{c^2}\right)</m> equals <m>1</m>:
-                <md>
-                    E^{2} - (pc)^{2} = (m_0c^{2})^{2} \implies E^{2} = (pc)^{2} + (m_0c^{2})^{2}
-                </md>
-            </p>
-          </li>
-          <li>
-            <p>
-               Low-speed limit (<m>p \approx m_0v \ll m_0c</m>): 
-               Expanding
-                <md>\sqrt{(pc)^{2} + (m_0c^{2})^{2}} = m_0c^{2}\sqrt{1 + \frac{p^{2}}{m_0^{2} c^{2}}}</md>
-                gives
-                <md>E \approx m_0c^{2} + \frac{p^{2}}{2m_0}= m_0c^{2} + \frac{1}{2}m_0v^{2}</md>. 
-                Massless limit (<m>m_0 = 0</m>):  
-                <md>E = pc</md>, which matches photons in electromagnetism.
-            </p>
-          </li>
-        </ul>    
-      </p>
-
-      <example>
-        <p>
-         Electron at <m>v = 0.8c</m>Take an electron with rest mass 
-                    <m>m_0 = 9.11 \times 10^{-31}\text{ kg}</m> (rest energy
-                    <m>E_{0} = m_0c^{2} \approx 0.511\text{ MeV}</m>) moving at
-                    <m>v = 0.8c</m>:
-                    Lorentz factor:
-                    <md>
-                        \gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{\sqrt{0.36}}= \frac{1}{0.6}\approx 1.667
-                    </md>
-                    Total energy:
-                    <md>
-                        E = \gamma E_{0} \approx 1.667 \times 0.511\text{ MeV}\approx 0.852\text{ MeV}
-                    </md>
-                    Relativistic kinetic energy:
-                    <md>
-                        K = E - E_{0} \approx 0.852\text{ MeV}- 0.511\text{ MeV}= 0.341\text{ MeV}
-                    </md>
-                    (By contrast, the non-relativistic formula
-                    <m>\frac{1}{2}m_0v^{2} = \frac{1}{2}\beta^{2} m_0c^{2} = 0.5 \times 0.64 \times 0.511\text{ MeV}\approx 0.164\text{ MeV}</m>
-                    underestimates the kinetic energy by more than a factor of two at
-                    <m>0.8c</m>.) 
-                    Momentum (in natural units of <m>\text{MeV}/c</m>):
-                    <md>
-                        pc = \sqrt{E^{2} - (m_0c^{2})^{2}}= \gamma\beta m_0c^{2} \approx 1.667 \times 0.8 \times 0.511\text{ MeV}\approx 0.681\text{ MeV}
-                    </md>
-        </p>
-      </example>
+  
+    
     </subsection>
 </section>

@@ -4,7 +4,7 @@
   <title>Nuclear Reactions</title>
 
   <introduction>
-     <image source="Nfis.png" width="70%"/>
+     <image source="Nfis.png" width="50%"/>
     <p>
       Nuclear reactions are the process in which nucleus of an atom changes. 
       These changes can be either decay processes, in which the nucleus of an atom 
@@ -25,11 +25,9 @@
         </li> 
         </ol> 
        </p>
-       <sidebyside widths="50% 40%">
-         <image source="nucfusionrxt.png" />
-    <image source="Nfuse.png" />
-       </sidebyside>
-        
+      
+    <image source="Nfuse.png" width="70%" />
+    
     <p>
     In both types of reactions, the sum of the atomic numbers of the reactants must 
     equal the sum of the atomic numbers of the products, and the total mass of the 
@@ -50,7 +48,7 @@
 <subsection>
     <title>Effects of Radiation</title>
    
-      <image source="radexps.png" width="70%"/>
+      <image source="radexps.png" width="40%"/>
    
     <p>
      In nuclear reaction emits alpha, beta, and other high enegy waves or particles 

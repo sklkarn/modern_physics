@@ -598,5 +598,285 @@
   </exercise>
 
 
+  <exercise>
+    <p>
+      Part A: Conceptual Questions 
+      <ol>
+        <li>
+          <p>
+             What are the two fundamental postulates of Einstein's Special Theory of
+            Relativity?
+          </p>
+        </li>
+        <li>
+          <p>
+            Why is the speed of light in vacuum considered constant for all inertial
+            observers?
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain the meaning of an inertial reference frame.
+          </p>
+        </li>
+        <li>
+          <p>
+            What is meant by time dilation?
+            Why does a moving clock appear to run slower to a stationary observer?
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain length contraction and discuss the direction in which it occurs.
+          </p>
+        </li>
+        <li>
+          <p>
+            What is the physical significance of the Lorentz factor?
+          </p>
+        </li>
+        <li>
+          <p>
+             Why can a material particle with nonzero rest mass never reach the speed of
+            light?
+          </p>
+        </li>
+        <li>
+          <p>
+             Distinguish between proper time and dilated time.
+          </p>
+        </li>
+        <li>
+          <p>
+             What is the difference between relativistic mass-energy and rest energy?
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain the physical significance of Einstein's mass-energy equivalence
+            equation, <m>E=mc^{2}</m>.
+          </p>
+        </li>
+      </ol>
+        </p>
+  </exercise>
+
+
+  <exercise>
+    <p>
+      Part B: Numerical Problems on Time Dilation
+      <ol>
+        <li>
+          <p>
+             A spaceship travels at a velocity of <m>0.8c</m> relative to Earth.
+                If an astronaut measures a time interval of 2 hours inside the spaceship,
+                calculate the time interval measured by an observer on Earth.
+          </p>
+        </li>
+        <li>
+          <p>
+             A clock is moving relative to an observer with a velocity of <m>0.6c</m>.
+                If the observer measures a time interval of 10 seconds, calculate the proper
+                time interval.
+          </p>
+        </li>
+        <li>
+          <p>
+            A spacecraft travels at <m>0.95c</m>.
+                Calculate its Lorentz factor and determine how much time passes on Earth
+                when 1 hour passes on the spacecraft.
+          </p>
+        </li>
+        <li>
+          <p>
+            An unstable elementary particle has a proper lifetime of <m>2.2\ \mu s</m>.
+                If it travels at <m>0.99c</m>, calculate its lifetime as measured by a
+                laboratory observer.
+          </p>
+        </li>
+      </ol>
+      </p>
+  </exercise>
+
+  <exercise>
+    <p>
+       Part C: Numerical Problems on Length Contraction
+      <ol>
+        <li>
+          <p>
+            A spaceship has a proper length of 100 m.
+                Calculate its observed length when it travels at <m>0.8c</m> relative to an
+                observer on Earth.
+          </p>
+        </li>
+        <li>
+          <p>
+            A rod moving parallel to its length has an observed length of 60 cm.
+                If its velocity is <m>0.8c</m>, determine its proper length.
+          </p>
+        </li>
+        <li>
+          <p>
+            A spacecraft has a proper length of 200 m.
+                At what velocity must it travel so that an observer measures its length to
+                be 120 m?
+          </p>
+        </li>
+        <li>
+          <p>
+             A particle travels at <m>0.95c</m>.
+                If its proper length is 5 m, calculate its contracted length along the
+                direction of motion.
+          </p>
+        </li>
+      </ol>
+       </p>
+  </exercise>
+
+  <exercise>
+    <p>
+       Part D: Relativistic Energy and Momentum 
+       <ol>
+        <li>
+          <p>
+            An electron moves with a velocity of <m>0.8c</m>.
+                Calculate:
+                <ol marker="a.">
+                  <li>
+                    <p>
+                      Lorentz factor.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Relativistic momentum.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                       Rest energy.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Total relativistic energy.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Relativistic kinetic energy.
+                    </p>
+                  </li>
+                </ol> 
+                Take electron mass:
+                <md>
+                    m_{e}=9.11\times10^{-31}\ \text{kg}
+                </md>
+          </p>
+        </li>
+        <li>
+          <p>
+             A proton moves with a velocity of <m>0.9c</m>.
+                Calculate its relativistic momentum and total energy. Take proton mass:
+                <md>
+                    m_{p}=1.67\times10^{-27}\ \text{kg}
+                </md>
+          </p>
+        </li>
+        <li>
+          <p>
+            The kinetic energy of an electron is equal to twice its rest energy.
+                Calculate its velocity as a fraction of the speed of light.
+          </p>
+        </li>
+        <li>
+          <p>
+            A particle has a total energy of 10 GeV and a rest energy of 2 GeV.
+                Calculate its relativistic momentum in GeV/c.
+          </p>
+        </li>
+        <li>
+          <p>
+            Calculate the kinetic energy of a proton moving at <m>0.99c</m>.
+                Express your answer in MeV.
+          </p>
+        </li>
+        <li>
+          <p>
+             A particle has a momentum of <m>3\times10^{-19}\ \text{kg m/s}</m> and a
+                rest mass of <m>9.11\times10^{-31}\ \text{kg}</m>.
+                Calculate its total relativistic energy.
+          </p>
+        </li>
+       </ol>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+      Part E: Lorentz Transformation and Relativity of Simultaneity
+      <ol>
+        <li>
+          <p>
+            Two events occur at positions <m>x=100\ \text{m}</m> and
+                <m>x=300\ \text{m}</m> in an inertial reference frame.
+                Both events occur simultaneously in this frame.
+                Calculate the time difference between the events as measured by an observer
+                moving at <m>0.6c</m> along the positive x-direction.
+          </p>
+        </li>
+        <li>
+          <p>
+            An event occurs at <m>x=500\ \text{m}</m> and <m>t=2\ \mu s</m> in reference
+                frame S.
+                Calculate its coordinates in reference frame S′ moving at <m>0.8c</m>
+                relative to S.
+          </p>
+        </li>
+        <li>
+          <p>
+            Two lightning strikes occur simultaneously at two locations separated by 600
+                m. An observer moves at <m>0.8c</m> parallel to the line joining the two
+                locations. Determine the time difference between the strikes in the observer's
+                reference frame.
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain why two events that are simultaneous in one inertial reference frame
+                may not be simultaneous in another inertial reference frame.
+          </p>
+        </li>
+      </ol>
+      </p>
+  </exercise>
+
+  <exercise>
+    <p>
+      Part F: Conceptual Questions on Relativistic Energy and Momentum
+      <ol>
+        <li>
+          <p>
+            What is the difference between relativistic momentum and classical momentum?
+          </p>
+        </li>
+        <li>
+          <p>
+            Explain the concept of relativistic kinetic energy and how it differs from classical kinetic energy.
+          </p>
+        </li>
+        <li>
+          <p>
+            How does the total energy of a particle relate to its rest energy and kinetic energy in special relativity?
+          </p>
+        </li>
+        <li>
+          <p>
+            Discuss the significance of Einstein's mass-energy equivalence principle in the context of nuclear reactions.
+          </p>
+        </li>
+      </ol>
+    </p>
+  </exercise>
  </exercises>
 

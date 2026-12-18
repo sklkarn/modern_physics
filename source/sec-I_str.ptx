@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-I_str" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Special Theory of Relativity</title>
+
+  <introduction>
+   
+      <p>
+        At the end of the <m>19^{th}</m> century, physics had two well-established theories: 
+        Newtonian mechanics and Maxwell's electromagnetism that did not appear to agree. 
+        Light, known to be an electromagnetic phenomenon, did not obey the same velocity-addition rules of Newtonian 
+        mechanics as matter, as indicated by the Michelson-Morley experiment and the constancy of the speed of light. 
+        Lorentz proposed that the apparatus contracted along its direction of motion to explain the null result, while 
+        Poincare explored the notion of local time and relativity of motion. Einstein later postulated that the laws of 
+        physics and the speed of light in vacuum are the same for all inertial (uniformly moving) observers. 
+        For this to hold, space and time cannot be strictly independent; instead, measurements of space and time 
+        transform together across inertial frames leading to length contraction and time dilation forming the basis of 
+        special relativity (<term>special</term> referring to uniform, non-accelerating motion).
+      </p>
+      <p>
+        Special relativity has been experimentally verified in many ways, including time dilation of moving particles, 
+        length contraction, and the relativistic Doppler effect. It also predicts that mass and energy are equivalent, 
+        as expressed in the famous equation <term><m>E = mc^{2}</m></term>. This equivalence has been confirmed through nuclear 
+        reactions and particle physics experiments. Special relativity is a cornerstone of modern physics, underlying 
+        much of quantum field theory and the Standard Model of particle physics. 
+      </p>
+      <p>
+        Special relativity has profound implications for our understanding of space, time, and causality. 
+        It shows that simultaneity is relative: two events that appear simultaneous in one frame may not be simultaneous in another. 
+        It also leads to the concept of spacetime, where space and time are intertwined into a four-dimensional continuum. 
+        The theory has been extended to include acceleration and gravity in Einstein's general theory of relativity, 
+        which describes how mass and energy curve spacetime, leading to phenomena such as gravitational time dilation and black holes. 
+        For example, GPS satellites must account for both special and general relativistic effects 
+        to provide accurate positioning information on Earth. 
+      </p>
+      <p>
+        <term>Why is time not absolute?</term> In special relativity, time is not absolute because it depends 
+        on the relative motion of observers. The time interval between two events can vary for 
+        observers in different inertial frames. Suppose a tower clock counts a blink of light pulse as 
+        1 unit of time, an observer at rest with respect to the tower measures the 
+        time interval between 10 blinks as 10 units of time but the observer moving with respect to 
+        the tower measures a different time interval because the light pulse travels a longer 
+        path to reach at the observer. Hence the moving observer measures a longer time interval 
+        than the observer at rest with respect to the tower. Which means time is not absolute 
+        and depends on the relative motion of observers.
+        </p>
+   
+   
+  </introduction>
+
+    <subsection xml:id="subsec-relativistic_energy">
+      <title>Relativistic Energy and Momentum</title>
+      <p>
+        In special relativity, rest mass <m>m_{0}</m> (commonly written simply as
+                <m>m</m> in modern relativistic physics) is the mass of a body as measured by an
+                observer at rest relative to it. It is a <em>Lorentz invariant:</em> all inertial observers agree 
+                on its value, even though they disagree on the particle's speed, kinetic energy, and momentum.
+      </p>
+      <p>
+       In special relativity, relativistic energy generalizes classical kinetic energy
+               so that the laws of conservation of energy and momentum hold across all inertial
+               frames at speeds approaching the speed of light <m>c</m>.
+               <ul>
+                <li>
+                  <p>
+                     <term>Total relativistic energy:</term>
+                     For a moving particle,
+                     <md>
+                       \mathbf{p}= \gamma m \mathbf{v}, \qquad E = \gamma m c^{2}
+                       </md>
+                       where the Lorentz factor is
+                              <md>
+                                 \gamma = \frac{1}{\sqrt{1 - \frac{v^{2}}{c^{2}}}}
+                              </md>
+                              here <m>m</m> is the invariant (rest) mass of the particle and <m>v</m> is its speed. 
+                               </p>
+                               <p>
+                                  <term>Rest energy (<m>v = 0</m>, <m>\gamma = 1</m>)</term>:
+                              <md>
+                                  E_{0} = m c^{2}
+                              </md>
+                              Mass itself represents an intrinsic form of energy even when an object is at rest.
+                               </p>
+                </li>
+                <li>
+                  <p>
+                    <term>Relativistic kinetic energy:</term>
+                              <md>
+                                  K = E - E_{0} = (\gamma - 1) m c^{2}
+                              </md>
+                              This is the relativistic kinetic energy equation.
+                              At low speeds (<m>v \ll c</m>), expanding <m>\gamma</m> gives
+                              <m>K \approx \frac{1}{2}mv^{2}</m>, recovering Newtonian kinetic energy. 
+                                  </p>
+                </li>
+                <li>
+                  <p>
+                      <term>Energy-momentum relation:</term>
+                     
+                                                One of the most important results in relativistic mechanics is the
+                                                relationship between total energy and momentum.
+                                            </p>
+                      
+                                            <p>
+                                                We start with
+                                                <md>
+                                                    E=\gamma mc^{2}
+                                                </md>
+                                                and
+                                                <md>
+                                                    p=\gamma mv
+                                                </md>
+                                                Squaring the energy equation,
+                                                <md>
+                                                    E^{2}=\gamma^{2}m^{2}c^{4}
+                                                </md>
+                                                Multiplying the momentum equation by <m>c^{2}</m>,
+                                                <md>
+                                                    p^{2}c^{2}=\gamma^{2}m^{2}v^{2}c^{2}
+                                                </md>
+                                                Subtracting,
+                                                <md>
+                                                    E^{2}-p^{2}c^{2} =\gamma^{2}m^{2}c^{2}(c^{2}-v^{2})
+                                                </md>
+                                                Rearranging,
+                                                <md>
+                                                    E^{2}-p^{2}c^{2} =\gamma^{2}m^{2}c^{4} \left(1-\frac{v^{2}}{c^{2}}\right)
+                                                </md>
+                                                But we know that
+                                                <md>
+                                                    \gamma^{2}=\frac{1}{1-\frac{v^{2}}{c^{2}}}
+                                                </md>
+                                                Therefore,
+                                                <md>
+                                                    \boxed{E^2=p^2c^2+m^2c^4} \\
+                                                  or, \,   E^{2} = (pc)^{2} + (mc^{2})^{2}
+                              </md>
+                                              This is the relativistic energy-momentum relation.
+                                            </p>
+                      
+                                            <p>
+                                                It is one of the fundamental equations of special relativity.
+                      
+                  </p>
+                </li>
+               </ul>            
+      </p>
+      <p>
+        Unlike classical mechanics where kinetic energy and mass are treated separately 
+        relativistic energy unites rest mass and motion into a single quantity <m>E</m>. 
+         As a massive particle's speed <m>v</m> approaches <m>c</m>,
+                <m>\gamma \to \infty</m>, meaning an unbounded amount of energy would be
+                required to accelerate it to <m>c</m>.
+      </p>
+      <p>
+        <ul>
+         <li>
+            <p>
+               Low-speed limit (<m>p \approx mv \ll mc</m>): 
+                 <md>E \approx mc^{2} + \frac{p^{2}}{2m}= mc^{2} + \frac{1}{2}mv^{2}</md>
+                  After expanding
+                <md>\sqrt{(pc)^{2} + (mc^{2})^{2}} = mc^{2}\sqrt{1 + \frac{p^{2}}{m^{2} c^{2}}}</md> 
+                Massless limit (<m>m = 0</m>):  
+                <md>E = pc</md>, which matches photons in electromagnetism.
+            </p>
+          </li>
+        </ul>    
+      </p>
+
+      <example>
+        <p>
+         Take an electron with rest mass 
+                    <m>m_0 = 9.11 \times 10^{-31}\text{ kg}</m> (rest energy
+                    <m>E_{0} = m_0c^{2} \approx 0.511\text{ MeV}</m>) moving at
+                    <m>v = 0.8c</m>.
+        </p>
+        <p>
+                    Lorentz factor:
+                    <md>
+                        \gamma = \frac{1}{\sqrt{1 - 0.8^{2}}}= \frac{1}{\sqrt{0.36}}= \frac{1}{0.6}\approx 1.667
+                    </md>
+                    Total energy:
+                    <md>
+                        E = \gamma E_{0} \approx 1.667 \times 0.511\text{ MeV}\approx 0.852\text{ MeV}
+                    </md>
+                    Relativistic kinetic energy:
+                    <md>
+                        K = E - E_{0} \approx 0.852\text{ MeV}- 0.511\text{ MeV}= 0.341\text{ MeV}
+                    </md>
+                    (By contrast, the non-relativistic formula
+                    <md>\frac{1}{2}m_0v^{2} = \frac{1}{2}\beta^{2} m_0c^{2} = 0.5 \times 0.64 \times 0.511\text{ MeV}\approx 0.164\text{ MeV}</md>
+                    underestimates the kinetic energy by more than a factor of two at
+                    <m>0.8c</m>.) 
+                     </p>
+                     <p>
+                       Momentum (in natural units of <m>\text{MeV}/c</m>):
+                    <md>
+                        pc = \sqrt{E^{2} - (m_0c^{2})^{2}}= \gamma\beta m_0c^{2} \approx 1.667 \times 0.8 \times 0.511\text{ MeV}\approx 0.681\text{ MeV}
+                    </md>
+                     </p>
+      </example>
+      </subsection> 
+
+</section>

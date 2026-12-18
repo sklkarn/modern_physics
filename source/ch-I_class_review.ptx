@@ -66,6 +66,7 @@
   <!-- include sections -->
   <xi:include href="sec-I_review.ptx" />
     <xi:include href="sec-I_relativity.ptx" />
+     <xi:include href="sec-I_str.ptx" />
     <xi:include href="sec-I_spacetime.ptx" />
   <xi:include href="./ex_I.ptx" />
 </chapter>

@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-II_pair_production" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Pair Production</title>
+
+  <introduction>
+   
+    <p>
+            Pair production is a process in which a high-energy photon (gamma-ray
+            photon) is converted into a particle-antiparticle pair, usually an electron
+            and a positron.
+        </p>
+        <p>
+          We have seen in the photoelectric effect that when a photon (typically
+                    ultraviolet or soft X-ray light, generally
+                    <m>E_{\text{photon}}= h\nu \lesssim 0.1\text{ MeV}</m>, depending on the
+                    material) is absorbed by an atom in a metal surface, an electron is ejected.
+                    Similarly, when a photon (an X-ray or <m>\gamma</m> ray, often roughly
+                    <m>0.1\text{-}1\text{ MeV}</m> in introductory contexts, though overlapping
+                    with other processes) scatters off an electron in an atom, the Compton effect is
+                    observed.
+                    In the Compton effect, the photon transfers part of its energy to the electron
+                    and has a longer wavelength after scattering.
+                    However, if a <m>\gamma</m>-ray photon with energy
+                    <m>E_{\text{photon}}\ge 1.022\text{ MeV}</m> interacts in the electric field of
+                    a nucleus (or, less commonly, an electron), an electron (<m>e^{-}</m>) and a
+                    positron (<m>e^{+}</m>) can be produced.
+                    This process is known as pair production.
+        </p>
+   <remark>
+   <p>
+        <em>Note:</em> The photon energy ranges mentioned above are provided only for intuitive 
+        understanding and should not be considered strict limits for these processes. 
+        The photoelectric effect can also occur at higher photon energies, although its 
+        probability generally decreases as photon energy increases. Similarly, Compton 
+        scattering is not restricted to the energy range mentioned above and can occur over 
+        a much wider range of photon energies. The probability of each interaction depends 
+        on the photon energy and the properties of the interacting material.
+        </p>
+   </remark>
+    <image source="pair_prod.png" width="50%"/>
+     
+        <p>
+            In this process, the energy of the photon is transformed into the rest-mass
+            energy and kinetic energy of the two particles.  The reaction can be represented as:
+            <md>
+                \boxed{\gamma \rightarrow e^-+e^+}
+            </md>
+            Where: <m>\gamma</m> = high-energy gamma-ray photon; <m>e^{-}</m> =
+            electron; <m>e^{+}</m> = positron (antiparticle of the electron). 
+        </p>
+    
+        <p>
+            Pair production is an important example of the conversion of energy into matter.
+            Here no conservation laws are violated, 
+            but this process is not possible without the presence of nucleus due to conservation of linear momentum.
+        </p>
+ 
+  </introduction>
+ 
+  <subsection xml:id="subsec-pair_prod_cond">
+    <title>Conditions for Pair Production</title>
+    <introduction>
+     
+    <p>
+            Pair production cannot occur in empty space with only one photon because
+            both energy and momentum must be conserved.
+        </p>
+    
+        <p>
+            Therefore, pair production generally takes place in the presence of a nearby
+            nucleus.
+        </p>
+    
+        <p>
+            The nucleus absorbs some recoil momentum, allowing the conservation laws to
+            be satisfied.
+        </p>
+    
+        <p>
+            The process is:
+            <md>
+                \boxed{\gamma+Z\rightarrow e^-+e^++Z}
+            </md>
+            Here, <m>Z</m> represents the nucleus, which remains unchanged but recoils
+            slightly.
+        </p>
+    </introduction>
+
+        <subsubsection xml:id="subsubsec-energy_requir_pair">
+          <title>Minimum Energy Required</title>
+          <p>
+                        According to Einstein's mass-energy equivalence relation,
+                        <md>
+                            E=mc^{2}
+                        </md>
+                        The rest-mass energy of an electron is:
+                        <md>
+                            m_{e}c^{2}=0.511\ MeV
+                        </md>
+                        Since pair production creates an electron and a positron, the minimum energy
+                        required is:
+                        <md>
+                            E_{\min}=m_{e}c^{2}+m_{e}c^{2}
+                        </md>
+                        Therefore,
+                        <md>
+                            E_{\min}=2m_{e}c^{2}
+                        </md>
+                        <md>
+                            \boxed{E_{\min}=1.022\ MeV}
+                        </md>
+                        Thus, the minimum photon energy required for electron-positron pair
+                        production is approximately 1.022 MeV.
+                    </p>
+          
+                    <p>
+                        In practice, slightly more energy is required because the recoiling nucleus
+                        also receives some kinetic energy.
+                    </p>
+        </subsubsection>
+
+        <subsubsection xml:id="subsubsec-mechanism_pair_prod">
+          <title>Mechanism of Pair Production</title>
+          <p>
+                        The process occurs in the following steps:
+          <ol>
+            <li>
+              <p>
+                 A high-energy gamma-ray photon approaches a nucleus.
+              </p>
+            </li>
+            <li>
+              <p>
+                 The photon interacts with the electromagnetic field of the nucleus.
+              </p>
+            </li>
+            <li>
+              <p>
+                The photon disappears, and its energy is converted into an electron and a
+                        positron.
+              </p>
+            </li>
+            <li>
+              <p>
+                The nucleus recoils to conserve momentum.
+                        The energy of the incident photon is distributed as:
+                        <md>
+                            E_{\gamma}=2m_{e}c^{2}+K_{e^-}+K_{e^+}+K_{N}
+                        </md>
+                        Where: <m>K_{e^-}</m> = kinetic energy of the electron.
+                         <m>K_{e^+}</m> = kinetic energy of the positron.
+                         <m>K_{N}</m> = recoil kinetic energy of the nucleus.
+              </p>
+            </li>
+          </ol>
+             If the photon energy is much greater than <m>1.022 \, MeV</m>, the excess energy
+                        appears mainly as kinetic energy of the electron and positron.
+                    </p>
+        </subsubsection>
+
+        <subsubsection xml:id="subsubsec-propert_pair_prod">
+          <title>Properties of Pair Production</title>
+          <p>
+                        The important properties are:
+                        <ol>
+                            <li>
+                                <p>
+                                    It occurs when a high-energy photon interacts with the
+                                    electromagnetic field of a nucleus.
+                                </p>
+                            </li>
+          
+                            <li>
+                                <p>
+                                    An electron and a positron are produced.
+                                </p>
+                            </li>
+          
+                            <li>
+                                <p>
+                                    The minimum energy required is 1.022 MeV.
+                                </p>
+                            </li>
+          
+                            <li>
+                                <p>
+                                    The nucleus helps conserve momentum by recoiling.
+                                </p>
+                            </li>
+          
+                            <li>
+                                <p>
+                                    Energy, momentum, electric charge, and other relevant
+                                    conservation laws must be satisfied.
+                                </p>
+                            </li>
+          
+                            <li>
+                                <p>
+                                    Pair production is more probable in the presence of high
+                                    atomic-number materials.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+        </subsubsection>
+  </subsection>
+
+
+  <subsection xml:id="subsec-pair_annihil">
+    <title>Pair Annihiliation</title>
+    <p>
+            The positron produced during pair production is the antiparticle of the
+            electron.
+        </p>
+    
+        <p>
+            When an electron and positron come together, they can annihilate each other,
+            converting their mass into electromagnetic radiation.
+        </p>
+     <image source="pair_annihil.png" width="50%"/>
+        <p>
+            The reaction is:
+            <md>
+                \boxed{e^-+e^+\rightarrow 2\gamma}
+            </md>
+            Usually, when an electron and positron annihilate approximately at rest, two
+            gamma-ray photons are produced.
+        </p>
+    
+        <p>
+            Each photon has an energy of:
+            <md>
+                E_{\gamma}=m_{e}c^{2}
+            </md>
+            <md>
+                \boxed{E_\gamma=0.511\ MeV}
+            </md>
+            The two photons travel in approximately opposite directions to conserve
+            momentum.
+        </p>
+
+        <note>
+          <p>
+            Rest mass of an electron = <m>m_0 = 9.1\times 10^{-31} \, kg \approx 0.511 \, MeV</m>
+          </p>
+          <p>
+            so, in pair annihilation 
+            <md>
+              h\nu =m_0c^2+KE_{+}+ m_0c^2+KE_{-} = 2m_0c^2+ KE_{+} + KE_{-} =1.02 \, MeV + energy
+            </md>
+            That is the minimum energy of photon needed during pair annihilation is <m>1.02 \, MeV.</m>
+          </p>
+        </note>
+
+
+
+  <example>
+    <statement>
+      <p>
+        Calculate the minimum energy required to produce an electron-positron pair.
+      </p>
+    </statement>
+    <solution>
+      <p>
+        Given:
+                <md>
+                    m_{e}c^{2}=0.511\ MeV
+                </md>
+      </p>
+      <p>
+                Minimum energy:
+                <md>
+                    E_{\min}=2m_{e}c^{2}
+                </md>
+                <md>
+                    =2\times0.511
+                </md>
+                <md>
+                    \boxed{E_{\min}=1.022\ MeV}
+                </md>
+            </p>
+    </solution>
+  </example>
+
+
+  <example>
+    <statement>
+      <p>
+        A gamma-ray photon has an energy of 3 MeV. Calculate the kinetic energy 
+        available to the electron and positron after pair production, neglecting nuclear recoil.
+      </p>
+    </statement>
+    <solution>
+      <p>
+                Given:
+                <md>
+                    E_{\gamma}=3\ MeV
+                </md>
+                Rest-mass energy required:
+                <md>
+                    E_{0}=1.022\ MeV
+                </md>
+            </p>
+            <p>
+                            Available kinetic energy:
+                            <md>
+                                K=E_{\gamma}-E_{0}
+                            </md>
+                            <md>
+                                K=3-1.022
+                            </md>
+                            <md>
+                                \boxed{K=1.978\ MeV}
+                            </md>
+                        </p>
+    </solution>
+  </example>
+
+  </subsection>
+
+
+
+</section>

@@ -26,7 +26,7 @@
         </md>
         This is the Born rule. Under the Born rule, the probability of finding a particle in a small interval
                 around position <m>x</m> is proportional to
-                <m>\vert{}\psi(x)\vert{}^{2} = \psi^{*}(x)\psi(x)</m>, where <m>\psi^{*}</m> is
+                <md>\vert{}\psi(x)\vert{}^{2} = \psi^{*}(x)\psi(x)</md>, where <m>\psi^{*}</m> is
                 the complex conjugate.
         The wave function itself is not a measurable quantity; it is a probability
         amplitude, and it is the squared magnitude that corresponds to a probability.
@@ -102,6 +102,78 @@
 
   <subsection xml:id="subsec-expectation_values_and_operators">
     <title>Expectation Values and Operators</title>
+    <p>
+       In quantum mechanics, operators and expectation values are two fundamental concepts used to 
+        describe and calculate the physical properties of microscopic particles, such as electrons,
+        protons, and photons. To understand these concepts, we first need to understand how quantum 
+        mechanics describes a particle. In classical mechanics, a particle's position and momentum can 
+        be precisely determined at any given time. However, in quantum mechanics, the particle's 
+        state is described by a wave function, which contains information about probabilities of 
+        finding the particle in different positions and with different momenta.
+    </p>
+
+    <p>
+            An <term>operator</term> is a mathematical instruction that acts on a wavefunction and
+            produces another mathematical function.
+        </p>
+    
+        <p>
+            We represent an operator using a capital letter with a hat:
+            <md>
+                \hat{A}
+            </md>
+            When an operator acts on a wavefunction:
+            <md>
+                \boxed{\hat{A}\Psi=A\Psi}
+            </md>
+            Here: <m>\hat{A}</m> = operator;  <m>\Psi</m> = wavefunction; 
+            <m>A\Psi</m> = result of applying the operator to the wavefunction.
+             </p>
+             <p>
+               In quantum mechanics, every measurable physical quantity (observable) is
+            associated with a Hermitian operator. 
+             </p>
+  <p>
+        An <term>expectation value</term> is the average value of a physical observable obtained
+        from many measurements performed on identically prepared quantum systems.
+    </p>
+  
+    <p>
+        In quantum mechanics, we generally cannot predict the exact result of a
+        single measurement unless the system is in an eigenstate of the measured
+        observable.
+    </p>
+  
+    <p>
+        However, we can calculate the average result of many measurements.
+    </p>
+  
+    <p>
+        This average is called the expectation value.
+    </p>
+  
+    <p>
+        We represent the expectation value of an observable <m>A</m> as:
+        <md>
+            \langle A\rangle
+        </md>
+        The general expression is:
+        <md>
+            \boxed{ \langle A\rangle= \int_{-\infty}^{+\infty} \Psi^*(x)\hat{A}\Psi(x)\,dx }
+        </md>
+        Here: <m>\langle A\rangle</m> = expectation value; <m>\Psi(x)</m> =
+        normalized wavefunction; <m>\Psi^{*}(x)</m> = complex conjugate of the
+        wavefunction; <m>\hat{A}</m> = operator corresponding to observable
+        <m>A</m>; <m>dx</m> = infinitesimal position interval.
+        Important: The wavefunction must be normalized:
+        <md>
+            \boxed{ \int_{-\infty}^{+\infty}|\Psi(x)|^2dx=1 }
+        </md>
+        If the wavefunction is not normalized, the expectation value is:
+        <md>
+            \boxed{ \langle A\rangle= \frac{\int_{-\infty}^{+\infty}\Psi^{*}\hat{A}\Psi\,dx}{\int_{-\infty}^{+\infty}|\Psi|^{2}dx} }
+        </md>
+    </p>
     <p>
       The average position of a particle in state <m>\psi</m> is
             <md>

@@ -631,11 +631,56 @@ var ptx_lunr_docs = [
   "body": "Diffraction of Single Particles "
 },
 {
+  "id": "sec-II_pair_production",
+  "level": "1",
+  "url": "sec-II_pair_production.html",
+  "type": "Section",
+  "number": "2.5",
+  "title": "Pair Production",
+  "body": " Pair Production   Pair production is a process in which a high-energy photon (gamma-ray photon) is converted into a particle-antiparticle pair, usually an electron and a positron.  We have seen in the photoelectric effect that when a photon (typically ultraviolet or soft X-ray light, generally , depending on the material) is absorbed by an atom in a metal surface, an electron is ejected. Similarly, when a photon (an X-ray or ray, often roughly in introductory contexts, though overlapping with other processes) scatters off an electron in an atom, the Compton effect is observed. In the Compton effect, the photon transfers part of its energy to the electron and has a longer wavelength after scattering. However, if a -ray photon with energy interacts in the electric field of a nucleus (or, less commonly, an electron), an electron ( ) and a positron ( ) can be produced. This process is known as pair production.    Note: The photon energy ranges mentioned above are provided only for intuitive understanding and should not be considered strict limits for these processes. The photoelectric effect can also occur at higher photon energies, although its probability generally decreases as photon energy increases. Similarly, Compton scattering is not restricted to the energy range mentioned above and can occur over a much wider range of photon energies. The probability of each interaction depends on the photon energy and the properties of the interacting material.    In this process, the energy of the photon is transformed into the rest-mass energy and kinetic energy of the two particles. The reaction can be represented as: Where: = high-energy gamma-ray photon; = electron; = positron (antiparticle of the electron).  Pair production is an important example of the conversion of energy into matter. Here no conservation laws are violated, but this process is not possible without the presence of nucleus due to conservation of linear momentum.    Conditions for Pair Production   Pair production cannot occur in empty space with only one photon because both energy and momentum must be conserved.  Therefore, pair production generally takes place in the presence of a nearby nucleus.  The nucleus absorbs some recoil momentum, allowing the conservation laws to be satisfied.  The process is: Here, represents the nucleus, which remains unchanged but recoils slightly.    Minimum Energy Required  According to Einstein's mass-energy equivalence relation, The rest-mass energy of an electron is: Since pair production creates an electron and a positron, the minimum energy required is: Therefore,  Thus, the minimum photon energy required for electron-positron pair production is approximately 1.022 MeV.  In practice, slightly more energy is required because the recoiling nucleus also receives some kinetic energy.    Mechanism of Pair Production  The process occurs in the following steps:   A high-energy gamma-ray photon approaches a nucleus.    The photon interacts with the electromagnetic field of the nucleus.    The photon disappears, and its energy is converted into an electron and a positron.    The nucleus recoils to conserve momentum. The energy of the incident photon is distributed as: Where: = kinetic energy of the electron. = kinetic energy of the positron. = recoil kinetic energy of the nucleus.   If the photon energy is much greater than , the excess energy appears mainly as kinetic energy of the electron and positron.    Properties of Pair Production  The important properties are:   It occurs when a high-energy photon interacts with the electromagnetic field of a nucleus.    An electron and a positron are produced.    The minimum energy required is 1.022 MeV.    The nucleus helps conserve momentum by recoiling.    Energy, momentum, electric charge, and other relevant conservation laws must be satisfied.    Pair production is more probable in the presence of high atomic-number materials.        Pair Annihiliation  The positron produced during pair production is the antiparticle of the electron.  When an electron and positron come together, they can annihilate each other, converting their mass into electromagnetic radiation.   The reaction is: Usually, when an electron and positron annihilate approximately at rest, two gamma-ray photons are produced.  Each photon has an energy of:  The two photons travel in approximately opposite directions to conserve momentum.   Rest mass of an electron =   so, in pair annihilation That is the minimum energy of photon needed during pair annihilation is      Calculate the minimum energy required to produce an electron-positron pair.    Given:   Minimum energy:         A gamma-ray photon has an energy of 3 MeV. Calculate the kinetic energy available to the electron and positron after pair production, neglecting nuclear recoil.    Given: Rest-mass energy required:   Available kinetic energy:        "
+},
+{
+  "id": "sec-II_pair_production-2-3",
+  "level": "2",
+  "url": "sec-II_pair_production.html#sec-II_pair_production-2-3",
+  "type": "Remark",
+  "number": "2.5.1",
+  "title": "",
+  "body": "  Note: The photon energy ranges mentioned above are provided only for intuitive understanding and should not be considered strict limits for these processes. The photoelectric effect can also occur at higher photon energies, although its probability generally decreases as photon energy increases. Similarly, Compton scattering is not restricted to the energy range mentioned above and can occur over a much wider range of photon energies. The probability of each interaction depends on the photon energy and the properties of the interacting material.  "
+},
+{
+  "id": "subsec-pair_annihil-7",
+  "level": "2",
+  "url": "sec-II_pair_production.html#subsec-pair_annihil-7",
+  "type": "Note",
+  "number": "2.5.2",
+  "title": "",
+  "body": " Rest mass of an electron =   so, in pair annihilation That is the minimum energy of photon needed during pair annihilation is   "
+},
+{
+  "id": "subsec-pair_annihil-8",
+  "level": "2",
+  "url": "sec-II_pair_production.html#subsec-pair_annihil-8",
+  "type": "Example",
+  "number": "2.5.3",
+  "title": "",
+  "body": "  Calculate the minimum energy required to produce an electron-positron pair.    Given:   Minimum energy:      "
+},
+{
+  "id": "subsec-pair_annihil-9",
+  "level": "2",
+  "url": "sec-II_pair_production.html#subsec-pair_annihil-9",
+  "type": "Example",
+  "number": "2.5.4",
+  "title": "",
+  "body": "  A gamma-ray photon has an energy of 3 MeV. Calculate the kinetic energy available to the electron and positron after pair production, neglecting nuclear recoil.    Given: Rest-mass energy required:   Available kinetic energy:      "
+},
+{
   "id": "sec-II_uncertainty_p",
   "level": "1",
   "url": "sec-II_uncertainty_p.html",
   "type": "Section",
-  "number": "2.5",
+  "number": "2.6",
   "title": "Uncertainty Principle",
   "body": " Uncertainty Principle   The Heisenberg Uncertainty Principle is one of the fundamental principles of quantum mechanics. It states that certain pairs of physical quantities cannot simultaneously be known with arbitrary precision. These pairs of quantities are called canonically conjugate variables (or conjugate observables). if the product of two physical quantities whose dimension is Joule second is known as canonically conjugate , then the Heisenberg Uncertainty Principle applies to them. Let's understand both concepts step by step. Werner Heisenberg showed in 1927 that the position and momentum of a particle cannot both be specified with arbitrary precision. For position and momentum , the standard deviations and satisfy Where: = uncertainty in position, = uncertainty in momentum, and = reduced Planck constant. Suppose we try to measure the position of an electron very accurately. The uncertainty in position ( ) becomes very small but the uncertainty in momentum ( ) must increase. Similarly, if we determine the momentum very accurately, the uncertainty in position increases. A localized wave packet necessarily contains a range of wavenumbers, and hence of momenta. The uncertainty relation is not a statement about measurement disturbance, although it is often explained that way. It reflects a property of the quantum state itself. A particle does not have a precisely defined position and momentum at the same time.     Energy-Time Uncertainty: A similar relation holds for energy and time: This relation has a different character, because time is a parameter in quantum mechanics rather than an observable with a corresponding operator. It is nonetheless useful. A state with lifetime has an energy spread . This explains the natural linewidth of spectral lines.  The uncertainty principle explains why the electron does not collapse into the nucleus.   Take as a typical atomic dimension. The minimum momentum spread is The corresponding kinetic energy is , which is of the same order as the binding energies of valence electrons, as expected.     Derivation of the Heisenberg Uncertainty Principle  Consider a simple wave packet that can be illustrated by the superposition of two waves having slightly different frequencies and wave numbers. The resulting wave consists of a rapidly oscillating carrier wave modulated by a slowly varying envelope. The equation contains two important parts:     Carrier wave  This represents the rapidly oscillating component of the resultant wave. Its amplitude is modulated by the second term.     Wave envelope  This represents the slowly varying amplitude of the resultant wave.   The width of the envelope in space and time determines the uncertainties in position and momentum (or energy and time) for the wave packet. A narrower envelope in space corresponds to a larger spread in momentum, illustrating the Heisenberg uncertainty principle qualitatively.   At node and the amplitude of wave oscillations is zero, i.e., where the envelope function crosses zero. Now at node , we have Similarly, at node , we have The distance between two consecutive nodes is given by Also, wave number, , gives the spatial frequency of the envelope. From de Broglie's relation, Hence, Now substituting this into the expression for the distance between two consecutive nodes, we get Which is Heisenberg uncertainty principle.   The two wave equations are From principle of superposition, Here the second term of the equation represents the slowly varying envelope of the wave packet, while the first term represents the rapidly oscillating carrier wave. The velocity envelope gives the group velocity of the wave packet and velocity of the carrier wave gives the phase velocity.    "
 },
@@ -644,7 +689,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-II_uncertainty_p.html#sec-II_uncertainty_p-2-5",
   "type": "Example",
-  "number": "2.5.1",
+  "number": "2.6.1",
   "title": "",
   "body": " Take as a typical atomic dimension. The minimum momentum spread is The corresponding kinetic energy is , which is of the same order as the binding energies of valence electrons, as expected.  "
 },
@@ -662,7 +707,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-II_uncertainty_p.html#subsec-derivation_hup-5",
   "type": "Note",
-  "number": "2.5.2",
+  "number": "2.6.2",
   "title": "",
   "body": " The two wave equations are From principle of superposition, Here the second term of the equation represents the slowly varying envelope of the wave packet, while the first term represents the rapidly oscillating carrier wave. The velocity envelope gives the group velocity of the wave packet and velocity of the carrier wave gives the phase velocity.  "
 },
@@ -671,7 +716,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "ex_II.html",
   "type": "Exercises",
-  "number": "2.6",
+  "number": "2.7",
   "title": "Exercise 2",
   "body": "  Exercise 2    In the Rayleigh-Jeans law for cavity radiation, what causes the predicted spectral energy density to diverge as wavelength approaches zero?      Treating electromagnetic modes as continuous classical oscillators with average energy .    Exactly!Equipartition assigns to each high-frequency mode, causing energy density to grow as at short wavelengths.      Assuming cavity walls absorb all incident radiation regardless of temperature.    Incorrect. The divergence is not due to the absorption properties of the cavity walls.      Neglecting the quantization of electromagnetic energy, which becomes significant at short wavelengths.    Incorrect. The classical Rayleigh-Jeans law fails at short wavelengths because it does not account for the quantization of energy.        Explain why the ultraviolet catastrophe predicted by the Rayleigh-Jeans law does not occur in reality.      Because electromagnetic energy is quantized, high-frequency modes do not receive infinite energy.    Exactly! Planck's quantization of energy resolves the ultraviolet catastrophe by limiting the energy of high-frequency modes.      Because the cavity walls do not absorb all incident radiation at high frequencies.    Incorrect. The ultraviolet catastrophe is resolved by the quantization of energy, not the absorption properties of the cavity walls.        Describe the main idea behind Planck's solution to the ultraviolet catastrophe.      Energy is quantized in discrete units of , preventing infinite energy at high frequencies.    Exactly! Planck introduced the concept of quantized energy levels, which resolved the ultraviolet catastrophe.      Electromagnetic waves are absorbed differently at various frequencies by the cavity walls.    Incorrect. The resolution of the ultraviolet catastrophe is due to energy quantization, not the absorption properties of the cavity walls.        In the photoelectric effect, classical wave theory predicts that increasing light intensity while keeping frequency below the threshold frequency should eventually eject electrons because:      Increasing light intensity should provide enough energy to overcome the work function and eject electrons, regardless of frequency.    Correct. Classical wave theory predicts that increasing light intensity should eventually eject electrons, but experiments show that electrons are only ejected if the light frequency is above the threshold frequency. This discrepancy led to the development of the photon theory of light.      Increasing intensity increases the kinetic energy of individual wave crests above the work function.    Incorrect. Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity. This phenomenon is explained by the quantization of light into photons.        Explain why the photoelectric effect cannot be explained by classical wave theory.      Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity.    Correct. The photoelectric effect demonstrates that light must have a minimum frequency to eject electrons, which classical wave theory cannot account for. This led to the concept of photons and the quantization of light energy.      Classical wave theory predicts that electrons are ejected only at low frequencies.    Incorrect. Classical wave theory predicts that increasing light intensity should eventually eject electrons, regardless of frequency. The actual observation contradicts this prediction.        What is the significance of the threshold frequency in the photoelectric effect?      The threshold frequency is the minimum frequency of light required to eject electrons from a material. Light below this frequency, regardless of intensity, cannot cause the photoelectric effect.    Correct. The threshold frequency represents the minimum energy needed to overcome the work function of the material. This concept is crucial in understanding the quantization of light energy and the photon theory of light.      The threshold frequency is the frequency at which light intensity has no effect on the photoelectric effect.    Incorrect. The threshold frequency is related to the minimum energy required to eject electrons, not the intensity of light. Light below this frequency cannot cause the photoelectric effect, regardless of intensity.        Describe the relationship between the work function of a material and the kinetic energy of ejected electrons in the photoelectric effect.      The kinetic energy of ejected electrons is equal to the energy of the incident photons minus the work function of the material. The work function represents the minimum energy required to release an electron from the material.    Correct. The photoelectric effect can be described by the equation \\(K.E. = hf - \\phi\\), where \\(K.E.\\) is the kinetic energy of the ejected electron, \\(hf\\) is the energy of the incident photon, and \\(\\phi\\) is the work function of the material.      The kinetic energy of ejected electrons is independent of the work function of the material.    Incorrect. The kinetic energy of ejected electrons depends on both the energy of the incident photons and the work function of the material. The work function determines the minimum energy required to release an electron.        Explain why increasing the intensity of light below the threshold frequency does not result in the emission of photoelectrons.      Increasing the intensity of light below the threshold frequency does not provide enough energy to overcome the work function of the material, so no photoelectrons are emitted.    Correct. The photoelectric effect requires photons with energy equal to or greater than the work function of the material. Light below the threshold frequency has insufficient energy, regardless of its intensity.      Increasing the intensity of light below the threshold frequency will eventually cause the emission of photoelectrons.    Incorrect. No matter how intense the light is, if its frequency is below the threshold frequency, it cannot provide the necessary energy to release electrons from the material.           Using Wien's displacement law, estimate the peak wavelength of radiation from the Sun, whose surface temperature is about 5800 K. In what part of the spectrum does it lie?    Show that the Planck formula reduces to the Rayleigh-Jeans law when , and find the leading correction at high temperature.    Light of wavelength falls on a metal with a work function of . Calculate the maximum kinetic energy of the emitted electrons and the stopping potential.    An X-ray photon of wavelength scatters through from a free electron. Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.    Explain why an interference pattern disappears when a detector is placed at one of the two slits to determine which path each particle takes, and state how this illustrates complementarity.         Monochromatic light of wavelength is incident on a metal surface. Given and , what is the energy of each incident photon in electron-volts ( )?         Exactly! The energy of each incident photon is . Substituting the given values, we get , which is approximately .         Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.         Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.        Calculate the threshold frequency for the photoelectric effect for a metal with work function . Use and .         Exactly! The threshold frequency is given by . Substituting the given values, we get .         Incorrect. The threshold frequency should be calculated in hertz, not joules.        If light of frequency shines on the same metal with work function , what is the maximum kinetic energy of the ejected electrons? Use and .         Exactly! The maximum kinetic energy of the ejected electrons is given by . Substituting the given values, we get .         Incorrect. The frequency of the incident light is above the threshold frequency, so electrons are ejected with nonzero kinetic energy.        In a photoelectric experiment, the stopping potential required to halt the fastest photoelectrons is . What is the maximum kinetic energy of these electrons in joules? (Use .)         Exactly! The maximum kinetic energy of the electrons is given by . Substituting the given values, we get .         Incorrect. Remember to multiply the stopping potential by the elementary charge to get the kinetic energy in joules.        Photoelectrons are emitted from a metal with a maximum speed of . What is the stopping potential ? (Use and .)         Exactly! The stopping potential is related to the maximum kinetic energy of the photoelectrons by . Substituting the given values, we get .         Incorrect. Remember to use the relation to find the stopping potential.        A metal exhibits a threshold wavelength of . What is its work function in electron-volts? (Use .)         Exactly! The work function is related to the threshold wavelength by . Substituting the given values, we get .         Incorrect. Remember to use the relation to find the work function in electron-volts.        An X-ray photon of wavelength scatters through from a free electron. Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.           Exactly! Use the Compton formula to find the scattered wavelength. Then, calculate the energy of the scattered photon and the kinetic energy of the recoiling electron.         Incorrect. Remember that the photon scatters through 180 degrees, so the wavelength changes according to the Compton formula.        Calculate the de Broglie wavelength of a proton with kinetic energy . Use the non-relativistic formula and check that it is valid. Compare the result with the size of a nucleus, about .         Exactly! Use the non-relativistic de Broglie formula to find the wavelength. The result is smaller than the size of a nucleus, which is about .         Incorrect. Make sure to use the correct non-relativistic formula for the de Broglie wavelength of a particle with kinetic energy .        A particle is confined to a region of width . Use the uncertainty principle to estimate its minimum kinetic energy for (a) an electron and (b) a proton. Comment on the result in relation to atomic energies.         Exactly! Use the uncertainty principle to estimate the minimum momentum, and then calculate the kinetic energy for both the electron and the proton. The electron's energy is comparable to atomic energies, while the proton's is much smaller.         Incorrect. Make sure to correctly apply the uncertainty principle and calculate the kinetic energy for both particles.      "
 },
@@ -680,7 +725,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-2",
   "type": "Exercise",
-  "number": "2.6.1",
+  "number": "2.7.1",
   "title": "",
   "body": "  In the Rayleigh-Jeans law for cavity radiation, what causes the predicted spectral energy density to diverge as wavelength approaches zero?      Treating electromagnetic modes as continuous classical oscillators with average energy .    Exactly!Equipartition assigns to each high-frequency mode, causing energy density to grow as at short wavelengths.      Assuming cavity walls absorb all incident radiation regardless of temperature.    Incorrect. The divergence is not due to the absorption properties of the cavity walls.      Neglecting the quantization of electromagnetic energy, which becomes significant at short wavelengths.    Incorrect. The classical Rayleigh-Jeans law fails at short wavelengths because it does not account for the quantization of energy.     "
 },
@@ -689,7 +734,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-3",
   "type": "Exercise",
-  "number": "2.6.2",
+  "number": "2.7.2",
   "title": "",
   "body": "  Explain why the ultraviolet catastrophe predicted by the Rayleigh-Jeans law does not occur in reality.      Because electromagnetic energy is quantized, high-frequency modes do not receive infinite energy.    Exactly! Planck's quantization of energy resolves the ultraviolet catastrophe by limiting the energy of high-frequency modes.      Because the cavity walls do not absorb all incident radiation at high frequencies.    Incorrect. The ultraviolet catastrophe is resolved by the quantization of energy, not the absorption properties of the cavity walls.     "
 },
@@ -698,7 +743,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-4",
   "type": "Exercise",
-  "number": "2.6.3",
+  "number": "2.7.3",
   "title": "",
   "body": "  Describe the main idea behind Planck's solution to the ultraviolet catastrophe.      Energy is quantized in discrete units of , preventing infinite energy at high frequencies.    Exactly! Planck introduced the concept of quantized energy levels, which resolved the ultraviolet catastrophe.      Electromagnetic waves are absorbed differently at various frequencies by the cavity walls.    Incorrect. The resolution of the ultraviolet catastrophe is due to energy quantization, not the absorption properties of the cavity walls.     "
 },
@@ -707,7 +752,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-5",
   "type": "Exercise",
-  "number": "2.6.4",
+  "number": "2.7.4",
   "title": "",
   "body": "  In the photoelectric effect, classical wave theory predicts that increasing light intensity while keeping frequency below the threshold frequency should eventually eject electrons because:      Increasing light intensity should provide enough energy to overcome the work function and eject electrons, regardless of frequency.    Correct. Classical wave theory predicts that increasing light intensity should eventually eject electrons, but experiments show that electrons are only ejected if the light frequency is above the threshold frequency. This discrepancy led to the development of the photon theory of light.      Increasing intensity increases the kinetic energy of individual wave crests above the work function.    Incorrect. Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity. This phenomenon is explained by the quantization of light into photons.     "
 },
@@ -716,7 +761,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-6",
   "type": "Exercise",
-  "number": "2.6.5",
+  "number": "2.7.5",
   "title": "",
   "body": "  Explain why the photoelectric effect cannot be explained by classical wave theory.      Classical wave theory cannot explain why electrons are only ejected if the light frequency is above the threshold frequency, regardless of intensity.    Correct. The photoelectric effect demonstrates that light must have a minimum frequency to eject electrons, which classical wave theory cannot account for. This led to the concept of photons and the quantization of light energy.      Classical wave theory predicts that electrons are ejected only at low frequencies.    Incorrect. Classical wave theory predicts that increasing light intensity should eventually eject electrons, regardless of frequency. The actual observation contradicts this prediction.     "
 },
@@ -725,7 +770,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-7",
   "type": "Exercise",
-  "number": "2.6.6",
+  "number": "2.7.6",
   "title": "",
   "body": "  What is the significance of the threshold frequency in the photoelectric effect?      The threshold frequency is the minimum frequency of light required to eject electrons from a material. Light below this frequency, regardless of intensity, cannot cause the photoelectric effect.    Correct. The threshold frequency represents the minimum energy needed to overcome the work function of the material. This concept is crucial in understanding the quantization of light energy and the photon theory of light.      The threshold frequency is the frequency at which light intensity has no effect on the photoelectric effect.    Incorrect. The threshold frequency is related to the minimum energy required to eject electrons, not the intensity of light. Light below this frequency cannot cause the photoelectric effect, regardless of intensity.     "
 },
@@ -734,7 +779,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-8",
   "type": "Exercise",
-  "number": "2.6.7",
+  "number": "2.7.7",
   "title": "",
   "body": "  Describe the relationship between the work function of a material and the kinetic energy of ejected electrons in the photoelectric effect.      The kinetic energy of ejected electrons is equal to the energy of the incident photons minus the work function of the material. The work function represents the minimum energy required to release an electron from the material.    Correct. The photoelectric effect can be described by the equation \\(K.E. = hf - \\phi\\), where \\(K.E.\\) is the kinetic energy of the ejected electron, \\(hf\\) is the energy of the incident photon, and \\(\\phi\\) is the work function of the material.      The kinetic energy of ejected electrons is independent of the work function of the material.    Incorrect. The kinetic energy of ejected electrons depends on both the energy of the incident photons and the work function of the material. The work function determines the minimum energy required to release an electron.     "
 },
@@ -743,7 +788,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-9",
   "type": "Exercise",
-  "number": "2.6.8",
+  "number": "2.7.8",
   "title": "",
   "body": "  Explain why increasing the intensity of light below the threshold frequency does not result in the emission of photoelectrons.      Increasing the intensity of light below the threshold frequency does not provide enough energy to overcome the work function of the material, so no photoelectrons are emitted.    Correct. The photoelectric effect requires photons with energy equal to or greater than the work function of the material. Light below the threshold frequency has insufficient energy, regardless of its intensity.      Increasing the intensity of light below the threshold frequency will eventually cause the emission of photoelectrons.    Incorrect. No matter how intense the light is, if its frequency is below the threshold frequency, it cannot provide the necessary energy to release electrons from the material.     "
 },
@@ -752,7 +797,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-10",
   "type": "Exercise",
-  "number": "2.6.9",
+  "number": "2.7.9",
   "title": "",
   "body": "     Using Wien's displacement law, estimate the peak wavelength of radiation from the Sun, whose surface temperature is about 5800 K. In what part of the spectrum does it lie?    Show that the Planck formula reduces to the Rayleigh-Jeans law when , and find the leading correction at high temperature.    Light of wavelength falls on a metal with a work function of . Calculate the maximum kinetic energy of the emitted electrons and the stopping potential.    An X-ray photon of wavelength scatters through from a free electron. Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.    Explain why an interference pattern disappears when a detector is placed at one of the two slits to determine which path each particle takes, and state how this illustrates complementarity.      "
 },
@@ -761,7 +806,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-11",
   "type": "Exercise",
-  "number": "2.6.10",
+  "number": "2.7.10",
   "title": "",
   "body": "  Monochromatic light of wavelength is incident on a metal surface. Given and , what is the energy of each incident photon in electron-volts ( )?         Exactly! The energy of each incident photon is . Substituting the given values, we get , which is approximately .         Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.         Incorrect. While this is the energy of the photon in joules, the question asks for the energy in electron-volts.     "
 },
@@ -770,7 +815,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-12",
   "type": "Exercise",
-  "number": "2.6.11",
+  "number": "2.7.11",
   "title": "",
   "body": "  Calculate the threshold frequency for the photoelectric effect for a metal with work function . Use and .         Exactly! The threshold frequency is given by . Substituting the given values, we get .         Incorrect. The threshold frequency should be calculated in hertz, not joules.     "
 },
@@ -779,7 +824,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-13",
   "type": "Exercise",
-  "number": "2.6.12",
+  "number": "2.7.12",
   "title": "",
   "body": "  If light of frequency shines on the same metal with work function , what is the maximum kinetic energy of the ejected electrons? Use and .         Exactly! The maximum kinetic energy of the ejected electrons is given by . Substituting the given values, we get .         Incorrect. The frequency of the incident light is above the threshold frequency, so electrons are ejected with nonzero kinetic energy.     "
 },
@@ -788,7 +833,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-14",
   "type": "Exercise",
-  "number": "2.6.13",
+  "number": "2.7.13",
   "title": "",
   "body": "  In a photoelectric experiment, the stopping potential required to halt the fastest photoelectrons is . What is the maximum kinetic energy of these electrons in joules? (Use .)         Exactly! The maximum kinetic energy of the electrons is given by . Substituting the given values, we get .         Incorrect. Remember to multiply the stopping potential by the elementary charge to get the kinetic energy in joules.     "
 },
@@ -797,7 +842,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-15",
   "type": "Exercise",
-  "number": "2.6.14",
+  "number": "2.7.14",
   "title": "",
   "body": "  Photoelectrons are emitted from a metal with a maximum speed of . What is the stopping potential ? (Use and .)         Exactly! The stopping potential is related to the maximum kinetic energy of the photoelectrons by . Substituting the given values, we get .         Incorrect. Remember to use the relation to find the stopping potential.     "
 },
@@ -806,7 +851,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-16",
   "type": "Exercise",
-  "number": "2.6.15",
+  "number": "2.7.15",
   "title": "",
   "body": "  A metal exhibits a threshold wavelength of . What is its work function in electron-volts? (Use .)         Exactly! The work function is related to the threshold wavelength by . Substituting the given values, we get .         Incorrect. Remember to use the relation to find the work function in electron-volts.     "
 },
@@ -815,7 +860,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-17",
   "type": "Exercise",
-  "number": "2.6.16",
+  "number": "2.7.16",
   "title": "",
   "body": "  An X-ray photon of wavelength scatters through from a free electron. Calculate the wavelength and energy of the scattered photon, and the kinetic energy of the recoiling electron.           Exactly! Use the Compton formula to find the scattered wavelength. Then, calculate the energy of the scattered photon and the kinetic energy of the recoiling electron.         Incorrect. Remember that the photon scatters through 180 degrees, so the wavelength changes according to the Compton formula.     "
 },
@@ -824,7 +869,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-18",
   "type": "Exercise",
-  "number": "2.6.17",
+  "number": "2.7.17",
   "title": "",
   "body": "  Calculate the de Broglie wavelength of a proton with kinetic energy . Use the non-relativistic formula and check that it is valid. Compare the result with the size of a nucleus, about .         Exactly! Use the non-relativistic de Broglie formula to find the wavelength. The result is smaller than the size of a nucleus, which is about .         Incorrect. Make sure to use the correct non-relativistic formula for the de Broglie wavelength of a particle with kinetic energy .     "
 },
@@ -833,7 +878,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_II.html#ex_II-19",
   "type": "Exercise",
-  "number": "2.6.18",
+  "number": "2.7.18",
   "title": "",
   "body": "  A particle is confined to a region of width . Use the uncertainty principle to estimate its minimum kinetic energy for (a) an electron and (b) a proton. Comment on the result in relation to atomic energies.         Exactly! Use the uncertainty principle to estimate the minimum momentum, and then calculate the kinetic energy for both the electron and the proton. The electron's energy is comparable to atomic energies, while the proton's is much smaller.         Incorrect. Make sure to correctly apply the uncertainty principle and calculate the kinetic energy for both particles.     "
 },
